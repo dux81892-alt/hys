@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>思想坐标 · 开发者后台</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1f2d25;--muted:#64756b;--green:#24543d;--line:#dce6dc;--pale:#eaf2e9;--bg:#f6f9f4;--danger:#a83b3b;--amber:#9a6b17}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;min-width:1120px}
+button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.55;cursor:default}
+[hidden]{display:none!important}:focus-visible{outline:2px solid #408466;outline-offset:2px}
+.login{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(135deg,#eaf3ea,#f7faf6);z-index:99}
+.login-box{width:420px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:36px;box-shadow:0 22px 60px #173f2d1a}
+.login-box h1{font:700 27px/1.4 "Songti SC",SimSun,serif;margin:0 0 6px}.login-box p{color:var(--muted);margin:0 0 24px}
+.login-box input{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:9px;margin:8px 0 14px}
+.login-box button{width:100%;padding:11px;border:0;border-radius:9px;background:var(--green);color:#fff;font-weight:600}
+.err{color:var(--danger);font-size:13px;min-height:20px}
+.shell{display:grid;grid-template-columns:238px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;background:#173f2d;color:#e9f4eb;padding:22px 14px;display:flex;flex-direction:column}
+.brand{padding:4px 10px 20px;border-bottom:1px solid #ffffff1c}.brand strong{display:block;font:700 21px/1.3 "Songti SC",SimSun,serif;letter-spacing:.05em}.brand span{font-size:11px;letter-spacing:.16em;color:#9ec4aa}
+.navlist{display:grid;gap:3px;margin-top:18px}.navlist button{border:0;background:transparent;color:#cfe2d4;text-align:left;padding:9px 12px;border-radius:8px;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+.navlist button:hover{background:#ffffff12}.navlist button.on{background:#ffffff1e;color:#fff;font-weight:600}.navlist button .badge{font-size:11px;background:#ffffff1c;padding:1px 7px;border-radius:9px}
+.sidefoot{margin-top:auto;border-top:1px solid #ffffff1c;padding:13px 10px 0;font-size:12px;color:#9ec4aa}.sidefoot a{color:#cfe2d4}
+.main{min-width:0;display:flex;flex-direction:column}
+.topbar{height:58px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 26px;position:sticky;top:0;z-index:5}
+.topbar h2{font-size:16px;margin:0;font-weight:650}.topright{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px}
+.dot{width:8px;height:8px;border-radius:50%;background:#3c9b62;display:inline-block;margin-right:5px}
+.view{padding:24px 26px 44px;max-width:1500px;width:100%}
+.card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:18px 20px;margin-bottom:16px;min-width:0}
+.card h3{margin:0 0 13px;font-size:15px;display:flex;align-items:center;justify-content:space-between}
+.card h3 small{font-weight:400;color:var(--muted);font-size:12px}
+.grid{display:grid;gap:16px}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.metric{font-size:29px;font-weight:700;line-height:1.2;margin:6px 0 2px}.metric.g{color:var(--green)}.meta{color:var(--muted);font-size:12px}
+.btn{border:1px solid var(--line);background:#fff;color:var(--green);border-radius:8px;padding:6px 12px;font-size:13px}.btn:hover{background:var(--pale)}.btn.primary{background:var(--green);color:#fff;border-color:var(--green)}.btn.primary:hover{background:#1c4633}.btn.danger{color:var(--danger);border-color:#e6c9c9}.btn.sm{padding:3px 9px;font-size:12px}
+input,textarea,select{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#fff;color:var(--ink);max-width:100%}
+textarea{resize:vertical;width:100%}.field{display:grid;gap:5px;margin-bottom:12px}.field label{font-size:12px;color:var(--muted)}
+.toolbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.toolbar input,.toolbar select{padding:6px 10px}.spacer{flex:1}
+table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;color:var(--muted);font-weight:500;font-size:12px;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:9px 10px;border-bottom:1px solid #eef2ed;vertical-align:top}tr:last-child td{border-bottom:0}.ellip{max-width:410px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;background:var(--pale);color:var(--green);font-size:11px}.tag.direct{background:#e2f0e5;color:#226c3f}.tag.general{background:#e9eef7;color:#3a5588}.tag.retrieval{background:#f3ede2;color:#8a6320}.tag.llm{background:#efe7f5;color:#6b4587}.tag.empty{background:#f0f0f0;color:#777}
+.bars{display:flex;align-items:flex-end;gap:9px;height:116px;padding-top:8px}.barcol{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;height:100%;justify-content:flex-end}.bar{width:100%;max-width:42px;background:linear-gradient(#4b8b67,#24543d);border-radius:4px 4px 0 0;min-height:2px}.barcol span{font-size:10px;color:var(--muted);white-space:nowrap}
+.list{list-style:none;margin:0;padding:0}.list li{padding:8px 0;border-bottom:1px solid #eef2ed;display:flex;gap:10px;align-items:baseline}.list li:last-child{border-bottom:0}
+.studio{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:16px;align-items:start}
+.framebox{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}.framebar{display:flex;align-items:center;gap:8px;padding:7px 10px;background:#f4f8f3;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+iframe{width:100%;height:660px;border:0;display:block;background:#fff}
+.code{width:100%;height:430px;font:12px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:11px;border:1px solid var(--line);border-radius:9px;background:#fbfdfa;color:#263a2e}
+.swatches{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.swatches input[type=color]{width:42px;height:32px;padding:1px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.tabs{display:flex;gap:5px;border-bottom:1px solid var(--line);margin-bottom:14px}.tabs button{border:0;background:transparent;padding:7px 13px;color:var(--muted);border-bottom:2px solid transparent}.tabs button.on{color:var(--green);border-color:var(--green);font-weight:600}
+.note{background:#f2f7f0;border-left:3px solid #83ab8b;padding:9px 12px;border-radius:0 7px 7px 0;font-size:12px;color:#4a6152;margin-bottom:13px}
+.flash{position:fixed;right:26px;bottom:26px;background:#173f2d;color:#fff;padding:11px 17px;border-radius:9px;box-shadow:0 10px 30px #173f2d33;z-index:50;font-size:13px}
+.qa-ol{padding-left:20px;margin:8px 0}.qa-ol li{margin-bottom:6px}
+pre{white-space:pre-wrap;word-break:break-word;background:#f7faf6;padding:10px;border-radius:8px;font-size:12px;max-height:260px;overflow:auto}
+.mini{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div id="login" class="login">
+  <div class="login-box">
+    <h1>思想坐标 · 开发者后台</h1>
+    <p>仅开发者可用，与读者访问口令相互独立。</p>
+    <div class="field"><label>开发者口令</label><input id="devCode" type="password" placeholder="请输入开发者口令" autocomplete="off"></div>
+    <div id="loginErr" class="err"></div>
+    <button id="loginBtn">进入后台</button>
+  </div>
+</div>
+
+<div id="app" class="shell" hidden>
+  <aside>
+    <div class="brand"><strong>思想坐标</strong><span>DEVELOPER CONSOLE</span></div>
+    <div class="navlist" id="nav">
+      <button data-view="overview" class="on">总览 <span class="badge">实时</span></button>
+      <button data-view="studio">页面工作台 <span class="badge">编辑</span></button>
+      <button data-view="users">使用者管理</button>
+      <button data-view="history">提问记录</button>
+      <button data-view="usage">Token 用量</button>
+      <button data-view="content">语料与答案</button>
+      <button data-view="debug">调试台</button>
+      <button data-view="settings">系统设置</button>
+    </div>
+    <div class="sidefoot">
+      <div>服务状态：<span id="sideStatus">检测中</span></div>
+      <div style="margin-top:6px"><a href="/" target="_blank">打开读者页面 ↗</a></div>
+      <div style="margin-top:6px"><button class="btn sm" id="logout" style="color:#cfe2d4;border-color:#ffffff30">退出登录</button></div>
+    </div>
+  </aside>
+  <div class="main">
+    <div class="topbar"><h2 id="viewTitle">总览</h2><div class="topright"><span><i class="dot"></i><span id="tick">刚刚刷新</span></span><button class="btn sm" id="refreshBtn">刷新数据</button></div></div>
+    <main class="view">
+
+      <section data-panel="overview">
+        <div class="grid g4" id="metrics"></div>
+        <div class="grid g2">
+          <div class="card"><h3>近 7 日提问量 <small>按北京时间</small></h3><div class="bars" id="bars"></div></div>
+          <div class="card"><h3>回答模式分布</h3><div id="modes"></div></div>
+        </div>
+        <div class="grid g2">
+          <div class="card"><h3>最近提问 <small>实时</small></h3><ul class="list" id="recentList"></ul></div>
+          <div class="card"><h3>用量靠前的使用者</h3><ul class="list" id="topList"></ul></div>
+        </div>
+      </section>
+
+      <section data-panel="studio" hidden>
+        <div class="note">左侧是当前线上页面的实时预览；右侧可直接改外观参数或编辑源码，保存后点「刷新预览」即可看到效果。每次保存都会自动生成备份，可一键回滚。</div>
+        <div class="studio">
+          <div class="card">
+            <h3>线上页面实时预览 <small id="pageUpdated"></small></h3>
+            <div class="framebox">
+              <div class="framebar">
+                <span>sixiang-philosophy · 读者视图</span><span class="spacer"></span>
+                <button class="btn sm" id="reloadFrame">刷新预览</button>
+                <button class="btn sm" id="openFrame">新窗口打开</button>
+              </div>
+              <iframe id="previewFrame" title="线上页面预览"></iframe>
+            </div>
+          </div>
+          <div>
+            <div class="card">
+              <h3>外观快捷调整 <small>只改配色变量，不触碰正文</small></h3>
+              <div class="swatches" id="swatches"></div>
+              <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+                <button class="btn primary" id="saveTheme">应用并保存</button>
+                <button class="btn" id="loadPage">重新读取源码</button>
+              </div>
+              <div class="field" style="margin-top:15px"><label>页面标题</label><input id="pageTitle"></div>
+              <div class="field"><label>侧栏品牌名</label><input id="brandName"></div>
+              <button class="btn" id="saveTexts">保存标题与品牌名</button>
+            </div>
+            <div class="card">
+              <h3>公益赞助人公示 <small>只填名字，每行一位</small></h3>
+              <div class="note" style="margin-bottom:10px">保存后读者页面「公益」栏目立即更新，无需改源码、无需重启。</div>
+              <textarea id="supporterEdit" style="height:150px" placeholder="每行一位名字，例如：&#10;张三&#10;某某工作室"></textarea>
+              <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+                <button class="btn primary" id="saveSupporters">保存并公示</button>
+                <button class="btn" id="reloadSupporters">重新读取</button>
+              </div>
+              <div id="supporterCount" class="mini" style="margin-top:8px"></div>
+            </div>
+            <div class="card">
+              <h3>源码编辑 <small id="codeChars"></small></h3>
+              <textarea id="codeEditor" class="code" spellcheck="false"></textarea>
+              <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+                <button class="btn primary" id="savePageBtn">保存页面</button>
+                <button class="btn" id="discardPage">放弃修改</button>
+              </div>
+            </div>
+            <div class="card"><h3>历史备份 <small>回滚前会自动再备份一次</small></h3><div id="backups"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section data-panel="users" hidden>
+        <div class="card"><h3>使用者管理 <small id="userCount"></small></h3>
+          <div class="toolbar"><input id="userSearch" placeholder="搜索昵称或 uid"><span class="spacer"></span><button class="btn" id="userReload">刷新</button></div>
+          <table><thead><tr><th>使用者</th><th>uid</th><th>首次访问</th><th>最近活跃</th><th>提问</th><th>Token</th><th>额度</th><th>操作</th></tr></thead><tbody id="userRows"></tbody></table>
+        </div>
+      </section>
+
+      <section data-panel="history" hidden>
+        <div class="card"><h3>提问记录 <small id="historyCount"></small></h3>
+          <div class="toolbar"><input id="histSearch" placeholder="搜索问题"><input id="histUid" placeholder="按 uid 筛选"><select id="histMode"><option value="">全部模式</option><option value="direct">直答</option><option value="general">综合</option><option value="retrieval">检索</option><option value="llm">模型</option><option value="empty">未命中</option></select><button class="btn" id="histSearchBtn">查询</button><span class="spacer"></span><button class="btn danger" id="histClear">清空全部</button></div>
+          <table><thead><tr><th>ID</th><th>使用者</th><th>问题</th><th>模式</th><th>Token</th><th>时间</th><th></th></tr></thead><tbody id="histRows"></tbody></table>
+          <div class="toolbar" style="margin:12px 0 0"><button class="btn sm" id="histPrev">上一页</button><span id="histPage" class="mini"></span><button class="btn sm" id="histNext">下一页</button></div>
+        </div>
+        <div class="card" id="histDetail" hidden><h3>记录详情</h3><div id="histDetailBody"></div></div>
+      </section>
+
+      <section data-panel="usage" hidden>
+        <div class="card"><h3>模型调用汇总</h3><table><thead><tr><th>模型</th><th>调用次数</th><th>输入 token</th><th>输出 token</th><th>合计</th><th>刊例估算</th></tr></thead><tbody id="usageAgg"></tbody></table></div>
+        <div class="card"><h3>调用明细 <small>最新 200 条</small></h3><table><thead><tr><th>ID</th><th>使用者</th><th>关联记录</th><th>模型</th><th>输入</th><th>输出</th><th>合计</th><th>时间</th></tr></thead><tbody id="usageRows"></tbody></table></div>
+      </section>
+
+      <section data-panel="content" hidden>
+        <div class="card">
+          <h3>语料目录与既有答案</h3>
+          <div class="tabs"><button class="on" data-tab="corpus">105 项语料目录</button><button data-tab="q70">87 题既有答案</button></div>
+          <div class="toolbar"><input id="contentSearch" placeholder="搜索标题 / 编号 / 关键词"><button class="btn" id="contentSearchBtn">搜索</button><span class="spacer"></span><button class="btn" id="reloadEngine">重载检索引擎</button></div>
+          <div id="contentBody"></div>
+        </div>
+      </section>
+
+      <section data-panel="debug" hidden>
+        <div class="card"><h3>问答调试台 <small>直接走服务端回答引擎，不消耗读者额度</small></h3>
+          <div class="toolbar"><input id="debugQ" style="flex:1" placeholder="输入一个问题，检查命中与证据"><button class="btn primary" id="debugBtn">运行</button></div>
+          <div id="debugOut"></div>
+        </div>
+      </section>
+
+      <section data-panel="settings" hidden>
+        <div class="grid g2">
+          <div class="card"><h3>站点配置</h3>
+            <div class="field"><label>读者访问口令（修改后立即生效）</label><input id="cfgAccess"></div>
+            <div class="field"><label>开发者口令</label><input id="cfgDev"></div>
+            <div class="field"><label>公告文字</label><input id="cfgNotice"></div>
+            <div class="field"><label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="cfgDemo" style="width:auto"> 演示支付模式</label></div>
+            <button class="btn primary" id="saveCfg">保存配置</button>
+          </div>
+          <div class="card"><h3>数据维护</h3>
+            <div class="row" style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="/api/admin/download-db" id="dbLink">下载数据库</a><button class="btn" id="exportBtn">导出全量 JSON</button></div>
+            <p class="mini" style="margin-top:12px">导出的 JSON 包含全部使用者、提问、token 记录与配置，请妥善保管。</p>
+            <details><summary class="mini" style="cursor:pointer">危险操作</summary><div style="margin-top:10px"><button class="btn danger" id="clearLogs">清空操作日志</button></div></details>
+          </div>
+        </div>
+        <div class="card"><h3>操作日志 <small id="logCount"></small></h3><table><thead><tr><th>时间</th><th>动作</th><th>详情</th></tr></thead><tbody id="logRows"></tbody></table></div>
+      </section>
+
+    </main>
+  </div>
+</div>
+<div id="flash" class="flash" hidden></div>
+
+<script>
+const TOKEN_KEY = "hysDevToken";
+const SHARECODE = new URLSearchParams(location.search).get("sharecode") || "";
+let token = sessionStorage.getItem(TOKEN_KEY) || "";
+let currentView = "overview";
+let histPage = 0;
+let pageSource = "";
+
+function withShare(path){
+  if(!SHARECODE) return path;
+  return path + (path.includes("?") ? "&" : "?") + "sharecode=" + encodeURIComponent(SHARECODE);
+}
+function flash(msg){
+  const el = document.getElementById("flash");
+  el.textContent = msg; el.hidden = false;
+  clearTimeout(flash.t); flash.t = setTimeout(()=>el.hidden = true, 2600);
+}
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+async function api(path, opts={}){
+  const headers = Object.assign({"X-Dev-Token": token, "Content-Type": "application/json"}, opts.headers || {});
+  const res = await fetch(withShare(path), Object.assign({}, opts, {headers}));
+  if(res.status === 401){
+    sessionStorage.removeItem(TOKEN_KEY); token = "";
+    document.getElementById("login").hidden = false;
+    document.getElementById("app").hidden = true;
+    throw new Error("登录已过期，请重新进入");
+  }
+  const data = await res.json().catch(()=>({error:"返回内容不是 JSON"}));
+  if(!res.ok || data.error) throw new Error(data.error || "请求失败（" + res.status + "）");
+  return data;
+}
+function get(path){ return api(path); }
+function post(path, body){ return api(path, {method:"POST", body: JSON.stringify(body || {})}); }
+
+async function doLogin(){
+  const code = document.getElementById("devCode").value.trim();
+  const err = document.getElementById("loginErr"); err.textContent = "";
+  if(!code){ err.textContent = "请输入口令"; return; }
+  try{
+    const r = await fetch(withShare("/api/admin/login"), {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({code})});
+    const d = await r.json();
+    if(!r.ok || d.error){ err.textContent = d.error || "登录失败"; return; }
+    token = d.token; sessionStorage.setItem(TOKEN_KEY, token);
+    document.getElementById("login").hidden = true;
+    document.getElementById("app").hidden = false;
+    enter();
+  }catch(e){ err.textContent = "连接失败：" + e.message; }
+}
+document.getElementById("loginBtn").onclick = doLogin;
+document.getElementById("devCode").addEventListener("keydown", e => { if(e.key === "Enter") doLogin(); });
+document.getElementById("logout").onclick = () => {
+  sessionStorage.removeItem(TOKEN_KEY); token = "";
+  document.getElementById("app").hidden = true;
+  document.getElementById("login").hidden = false;
+};
+async function enter(){
+  await buildPreview();
+  const iv = new URLSearchParams(location.search).get("view");
+  const btn = iv ? document.querySelector('#nav button[data-view="' + iv + '"]') : null;
+  if(btn) btn.click(); else await loadView(currentView);
+  setInterval(()=>{ if(currentView === "overview") loadOverview(); }, 12000);
+}
+let previewCode = "";
+async function previewQuery(){
+  if(!previewCode){
+    try{ const c = await get("/api/admin/config"); previewCode = c.access_code || ""; }catch(e){}
+  }
+  const parts = [];
+  if(SHARECODE) parts.push("sharecode=" + encodeURIComponent(SHARECODE));
+  if(previewCode) parts.push("code=" + encodeURIComponent(previewCode));
+  parts.push("devtoken=" + encodeURIComponent(token));
+  return "?" + parts.join("&");
+}
+async function buildPreview(){
+  const q = await previewQuery();
+  document.getElementById("previewFrame").src = "/" + q;
+  document.getElementById("openFrame").onclick = () => window.open("/" + q, "_blank");
+  document.getElementById("reloadFrame").onclick = () => refreshFrame();
+}
+document.getElementById("nav").onclick = e => {
+  const b = e.target.closest("button[data-view]"); if(!b) return;
+  currentView = b.dataset.view;
+  document.querySelectorAll("#nav button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll("section[data-panel]").forEach(s => s.hidden = s.dataset.panel !== currentView);
+  const titles = {overview:"总览",studio:"页面工作台",users:"使用者管理",history:"提问记录",usage:"Token 用量",content:"语料与答案",debug:"调试台",settings:"系统设置"};
+  document.getElementById("viewTitle").textContent = titles[currentView];
+  loadView(currentView);
+};
+async function loadView(v){
+  const map = {overview:loadOverview, studio:loadStudio, users:loadUsers, history:loadHistory,
+               usage:loadUsage, content:loadCorpus, settings:loadSettings, debug:()=>{}};
+  try{ await map[v](); document.getElementById("tick").textContent = "刚刚刷新"; }
+  catch(e){ flash(e.message); }
+}
+document.getElementById("refreshBtn").onclick = () => loadView(currentView);
+
+async function loadOverview(){
+  const d = await get("/api/admin/overview");
+  const m = [
+    ["使用者", d.users, "今日活跃 " + d.active_today],
+    ["累计提问", d.questions, "今日 " + d.questions_today],
+    ["模型调用", d.calls, "合计 " + d.tokens.toLocaleString() + " token"],
+    ["今日 token", d.tokens_today.toLocaleString(), "平均 " + d.avg_tokens + " token / 题"]
+  ];
+  document.getElementById("metrics").innerHTML = m.map(x =>
+    '<div class="card"><div class="meta">' + x[0] + '</div><div class="metric g">' + x[1] + '</div><div class="meta">' + x[2] + '</div></div>').join("");
+  const max = Math.max(1, ...d.days.map(x => x.questions));
+  document.getElementById("bars").innerHTML = d.days.map(x =>
+    '<div class="barcol"><div class="bar" style="height:' + Math.max(2, Math.round(x.questions/max*90)) + 'px" title="' + x.questions + ' 题 / ' + x.tokens + ' token"></div><span>' + x.date.slice(5) + '</span></div>').join("");
+  document.getElementById("modes").innerHTML = d.modes.length ? d.modes.map(x =>
+    '<div style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #eef2ed"><span class="tag ' + x.mode + '">' + ({direct:"精确直答",general:"跨作品综合",retrieval:"原文检索",llm:"模型回答",empty:"未命中"}[x.mode] || x.mode) + '</span><b>' + x.n + '</b></div>').join("") : '<div class="mini">暂无提问</div>';
+  document.getElementById("recentList").innerHTML = d.recent.length ? d.recent.map(x =>
+    '<li><span class="tag ' + x.mode + '">' + x.mode + '</span><span class="ellip">' + esc(x.question) + '</span><span class="spacer" style="flex:1"></span><span class="mini">' + esc(x.name) + ' · ' + esc(x.created_at.slice(5,16)) + '</span></li>').join("") : '<li class="mini">暂无记录</li>';
+  document.getElementById("topList").innerHTML = d.top.length ? d.top.map(x =>
+    '<li><b>' + esc(x.name) + '</b><span class="mini">' + esc(x.uid) + '</span><span style="flex:1"></span><span class="mini">' + x.n + ' 次 · ' + (x.tokens || 0).toLocaleString() + ' token</span></li>').join("") : '<li class="mini">暂无调用</li>';
+  document.getElementById("sideStatus").textContent = "语料 " + d.system.corpus + " · 答案 " + d.system.q70;
+}
+
+function loadPreviewSource(){
+  return get("/api/admin/page").then(d => {
+    pageSource = d.html;
+    document.getElementById("codeEditor").value = d.html;
+    document.getElementById("codeChars").textContent = d.chars + " 字符";
+    document.getElementById("pageUpdated").textContent = "更新于 " + d.updated;
+    const colors = [
+      ["正文 --ink", "--ink"], ["次要 --muted", "--muted"], ["主色 --green", "--green"],
+      ["边线 --line", "--line"], ["浅底 --pale", "--pale"], ["底色 --bg", "--bg"]
+    ];
+    const root = (d.html.match(/:root\{[^}]+\}/) || [""])[0];
+    document.getElementById("swatches").innerHTML = colors.map(c => {
+      const m = root.match(new RegExp(c[1].replace(/[-]/g,"\\-") + ":(#[0-9a-fA-F]{3,8})"));
+      return '<label style="display:grid;gap:3px;font-size:11px;color:var(--muted)">' + c[0] + '<input type="color" data-var="' + c[1] + '" value="' + (m ? m[1] : "#ffffff") + '"></label>';
+    }).join("");
+    document.getElementById("pageTitle").value = (d.html.match(/<title>([^<]*)<\/title>/) || ["",""])[1];
+    document.getElementById("brandName").value = (d.html.match(/<div class="brand">\s*<strong>([^<]*)<\/strong>/) || ["","思想坐标"])[1];
+    document.getElementById("backups").innerHTML = d.backups.length ? '<ul class="list">' + d.backups.map(f =>
+      '<li><span class="mini">' + esc(f) + '</span><span style="flex:1"></span><button class="btn sm" data-backup="' + esc(f) + '">回滚</button></li>').join("") + '</ul>' : '<div class="mini">暂无备份</div>';
+    document.getElementById("backups").querySelectorAll("button[data-backup]").forEach(b => b.onclick = async () => {
+      if(!confirm("确认回滚到 " + b.dataset.backup + "？当前页面会先自动备份。")) return;
+      await post("/api/admin/page/restore", {file: b.dataset.backup});
+      await loadPreviewSource(); refreshFrame(); flash("已回滚");
+    });
+  });
+}
+async function loadStudio(){
+  await loadPreviewSource();
+  await loadSupporters();
+}
+async function loadSupporters(){
+  const d = await get("/api/admin/config");
+  document.getElementById("supporterEdit").value = (d.supporters || []).join("\n");
+  document.getElementById("supporterCount").textContent = "当前公示 " + (d.supporters || []).length + " 位";
+}
+document.getElementById("reloadSupporters").onclick = async () => { await loadSupporters(); flash("已重新读取名单"); };
+document.getElementById("saveSupporters").onclick = async () => {
+  const raw = document.getElementById("supporterEdit").value.split(/\r?\n/);
+  const names = raw.map(x => x.trim()).filter(Boolean);
+  const r = await post("/api/admin/supporters", {supporters: names});
+  document.getElementById("supporterEdit").value = r.supporters.join("\n");
+  document.getElementById("supporterCount").textContent = "当前公示 " + r.supporters.length + " 位";
+  refreshFrame();
+  flash("公益赞助人已公示");
+};
+async function refreshFrame(){
+  const q = await previewQuery();
+  document.getElementById("previewFrame").src = "/" + q + "&_=" + Date.now();
+}
+document.getElementById("saveTheme").onclick = async () => {
+  let html = pageSource;
+  const vals = {};
+  document.querySelectorAll("#swatches input[data-var]").forEach(i => vals[i.dataset.var] = i.value);
+  html = html.replace(/:root\{([^}]+)\}/, (full, inner) => {
+    let out = inner;
+    Object.keys(vals).forEach(k => {
+      const re = new RegExp(k.replace(/[-]/g,"\\-") + ":#[0-9a-fA-F]{3,8}");
+      out = re.test(out) ? out.replace(re, k + ":" + vals[k]) : out + ";" + k + ":" + vals[k];
+    });
+    return ":root{" + out + "}";
+  });
+  const r = await post("/api/admin/page", {html, note:"外观调整"});
+  pageSource = html; document.getElementById("codeEditor").value = html; refreshFrame(); flash("外观已保存并刷新预览");
+};
+document.getElementById("saveTexts").onclick = async () => {
+  let html = pageSource;
+  html = html.replace(/<title>[^<]*<\/title>/, "<title>" + document.getElementById("pageTitle").value.replace(/</g,"") + "</title>");
+  html = html.replace(/(<div class="brand">\s*<strong>)[^<]*(<\/strong>)/, "$1" + document.getElementById("brandName").value.replace(/</g,"") + "$2");
+  await post("/api/admin/page", {html, note:"标题修改"});
+  pageSource = html; document.getElementById("codeEditor").value = html; refreshFrame(); flash("标题已保存");
+};
+document.getElementById("savePageBtn").onclick = async () => {
+  const html = document.getElementById("codeEditor").value;
+  const r = await post("/api/admin/page", {html, note:"源码编辑"});
+  pageSource = html; document.getElementById("codeChars").textContent = r.chars + " 字符";
+  refreshFrame(); flash("页面已保存，备份：" + r.backup);
+  loadPreviewSource();
+};
+document.getElementById("discardPage").onclick = () => { document.getElementById("codeEditor").value = pageSource; flash("已放弃修改"); };
+document.getElementById("loadPage").onclick = async () => { await loadPreviewSource(); flash("已重新读取源码"); };
+
+async function loadUsers(){
+  const d = await get("/api/admin/users" + (document.getElementById("userSearch").value ? "?q=" + encodeURIComponent(document.getElementById("userSearch").value) : ""));
+  document.getElementById("userCount").textContent = d.total + " 位";
+  document.getElementById("userRows").innerHTML = d.users.length ? d.users.map(u =>
+    '<tr><td><b>' + esc(u.name) + '</b></td><td class="mini">' + esc(u.uid) + '</td><td class="mini">' + esc(u.created_at) + '</td><td class="mini">' + esc(u.last_seen) + '</td><td>' + u.questions + '</td><td>' + u.tokens.toLocaleString() + '</td><td class="mini">' + (u.state.quota || 0) + ' 次</td><td><button class="btn sm" data-edit="' + esc(u.uid) + '">调整</button> <button class="btn sm danger" data-del="' + esc(u.uid) + '">删除</button></td></tr>').join("") : '<tr><td colspan="8" class="mini">没有匹配的使用者</td></tr>';
+  document.querySelectorAll("button[data-edit]").forEach(b => b.onclick = () => {
+    const u = d.users.find(x => x.uid === b.dataset.edit);
+    const pts = prompt("积分（当前 " + u.state.points + "）", u.state.points);
+    if(pts === null) return;
+    const free = prompt("免费额度（当前 " + u.state.free + "）", u.state.free);
+    if(free === null) return;
+    post("/api/admin/user/update", {uid:u.uid, points:Number(pts), free:Number(free)}).then(()=>{loadUsers();flash("已调整");});
+  });
+  document.querySelectorAll("button[data-del]").forEach(b => b.onclick = async () => {
+    if(!confirm("确认删除该使用者及其全部记录？此操作不可撤销。")) return;
+    await post("/api/admin/user/delete", {uid:b.dataset.del}); loadUsers(); flash("已删除");
+  });
+}
+document.getElementById("userSearchBtn") || 0;
+document.getElementById("userSearch").oninput = () => { clearTimeout(loadUsers.t); loadUsers.t = setTimeout(loadUsers, 300); };
+document.getElementById("userReload").onclick = loadUsers;
+
+async function loadHistory(){
+  const q = document.getElementById("histSearch").value.trim();
+  const uid = document.getElementById("histUid").value.trim();
+  const mode = document.getElementById("histMode").value;
+  const d = await get("/api/admin/history?q=" + encodeURIComponent(q) + "&uid=" + encodeURIComponent(uid) + "&mode=" + mode + "&limit=30&offset=" + (histPage*30));
+  document.getElementById("historyCount").textContent = "共 " + d.total + " 条";
+  document.getElementById("histPage").textContent = "第 " + (histPage+1) + " 页";
+  document.getElementById("histRows").innerHTML = d.items.length ? d.items.map(x =>
+    '<tr><td class="mini">' + x.id + '</td><td>' + esc(x.name) + '</td><td><div class="ellip">' + esc(x.question) + '</div><a href="javascript:;" class="mini" data-detail="' + x.id + '">查看详情</a></td><td><span class="tag ' + x.mode + '">' + x.mode + '</span></td><td>' + (x.tokens || 0) + '</td><td class="mini">' + esc(x.created_at) + '</td><td><button class="btn sm danger" data-hdel="' + x.id + '">删</button></td></tr>').join("") : '<tr><td colspan="7" class="mini">没有记录</td></tr>';
+  document.querySelectorAll("a[data-detail]").forEach(a => a.onclick = () => showDetail(a.dataset.detail));
+  document.querySelectorAll("button[data-hdel]").forEach(b => b.onclick = async () => {
+    if(!confirm("删除这条提问记录？")) return;
+    await post("/api/admin/history/delete", {id:Number(b.dataset.hdel)}); loadHistory(); flash("已删除");
+  });
+}
+async function showDetail(id){
+  const d = await get("/api/admin/history/" + id);
+  const it = d.item;
+  const card = it.card || {};
+  document.getElementById("histDetailBody").innerHTML =
+    '<p><b>' + esc(it.question) + '</b> <span class="tag ' + it.mode + '">' + it.mode + '</span></p>' +
+    '<div class="mini">' + esc(it.name) + ' · ' + esc(it.created_at) + '</div>' +
+    '<div style="margin-top:12px">' + (card.answer_html || ("<pre>" + esc(card.lead || card.answer || "") + "</pre>")) + '</div>' +
+    (card.usage ? '<div class="mini" style="margin-top:10px">token：' + card.usage.total_tokens + '</div>' : '') +
+    (it.usage && it.usage.length ? '<div class="mini" style="margin-top:6px">调用记录：' + it.usage.map(u => u.model + " " + u.total_tokens).join("；") + '</div>' : '');
+  document.getElementById("histDetail").hidden = false;
+  document.getElementById("histDetail").scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("histSearchBtn").onclick = () => { histPage = 0; loadHistory(); };
+document.getElementById("histPrev").onclick = () => { if(histPage > 0){ histPage--; loadHistory(); } };
+document.getElementById("histNext").onclick = () => { histPage++; loadHistory(); };
+document.getElementById("histClear").onclick = async () => {
+  if(!confirm("确认清空全部提问与 token 记录？不可撤销。")) return;
+  await post("/api/admin/history/clear", {}); loadHistory(); flash("已清空");
+};
+
+async function loadUsage(){
+  const d = await get("/api/admin/usage");
+  document.getElementById("usageAgg").innerHTML = d.agg.length ? d.agg.map(a =>
+    '<tr><td><b>' + esc(a.model || "未记录") + '</b></td><td>' + a.calls + '</td><td>' + (a.prompt||0).toLocaleString() + '</td><td>' + (a.completion||0).toLocaleString() + '</td><td>' + (a.total||0).toLocaleString() + '</td><td class="mini">约 ¥' + ((a.total||0)*0.00186).toFixed(4) + '</td></tr>').join("") : '<tr><td colspan="6" class="mini">暂无调用</td></tr>';
+  document.getElementById("usageRows").innerHTML = d.items.length ? d.items.map(x =>
+    '<tr><td class="mini">' + x.id + '</td><td>' + esc(x.name) + '</td><td class="mini">' + (x.history_id || "—") + '</td><td>' + esc(x.model) + '</td><td>' + x.prompt_tokens + '</td><td>' + x.completion_tokens + '</td><td><b>' + x.total_tokens + '</b></td><td class="mini">' + esc(x.created_at) + '</td></tr>').join("") : '<tr><td colspan="8" class="mini">暂无调用</td></tr>';
+}
+
+async function loadCorpus(){
+  const q = document.getElementById("contentSearch").value.trim();
+  const tab = document.querySelector(".tabs button.on").dataset.tab;
+  const d = await get("/api/admin/content/" + (tab === "corpus" ? "corpus" : "q70") + (q ? "?q=" + encodeURIComponent(q) : ""));
+  if(tab === "corpus"){
+    document.getElementById("contentBody").innerHTML = '<div class="mini" style="margin-bottom:10px">共 ' + d.total + " 项 · 权重 " + esc(JSON.stringify(d.weights)) + '</div><table><thead><tr><th>编号</th><th>标题</th><th>类别</th><th>时间</th><th>权重</th><th>字数</th><th></th></tr></thead><tbody>' +
+      d.items.map(r => '<tr><td class="mini">' + esc(r.code) + '</td><td>' + esc(r.title) + '</td><td>' + ({new:"新增四篇",book:"著作",article:"文章"}[r.category] || r.category) + '</td><td class="mini">' + esc(r.time_label || r.year) + '</td><td>' + r.weight + '</td><td class="mini">' + (r.chars||0).toLocaleString() + '</td><td><button class="btn sm" data-cedit="' + esc(r.code) + '">编辑</button></td></tr>').join("") + '</tbody></table>';
+    document.querySelectorAll("button[data-cedit]").forEach(b => b.onclick = () => {
+      const r = d.items.find(x => x.code === b.dataset.cedit);
+      const title = prompt("标题", r.title); if(title === null) return;
+      const weight = prompt("权重 1–3（新增四篇 3 / 著作 2 / 文章 1）", r.weight); if(weight === null) return;
+      post("/api/admin/content/corpus", {code:r.code, patch:{title, weight:Number(weight)}}).then(()=>{loadCorpus();flash("已保存，引擎已重载");});
+    });
+  }else{
+    document.getElementById("contentBody").innerHTML = '<div class="mini" style="margin-bottom:10px">共 ' + d.total + " 题 · 分卷 " + d.files.join("、") + '</div><table><thead><tr><th>题号</th><th>问题</th><th>正文预览</th><th></th></tr></thead><tbody>' +
+      d.items.map(r => '<tr><td>' + r.n + '</td><td><b>' + esc(r.title) + '</b></td><td class="mini"><div class="ellip">' + esc(r.body.slice(0,90)) + '</div></td><td><button class="btn sm" data-qedit="' + r.n + '">编辑</button></td></tr>').join("") + '</tbody></table>';
+    document.querySelectorAll("button[data-qedit]").forEach(b => b.onclick = () => {
+      const r = d.items.find(x => x.n === Number(b.dataset.qedit));
+      const box = document.createElement("div");
+      box.className = "card";
+      box.innerHTML = '<h3>编辑第 ' + r.n + " 题：" + esc(r.title) + '</h3><textarea class="code" id="qEditArea" style="height:320px">' + esc(r.body) + '</textarea><div style="margin-top:10px"><button class="btn primary" id="qSave">保存并重载</button> <button class="btn" id="qCancel">取消</button></div>';
+      const host = document.getElementById("contentBody"); host.prepend(box);
+      document.getElementById("qCancel").onclick = () => box.remove();
+      document.getElementById("qSave").onclick = async () => {
+        await post("/api/admin/content/q70", {n:r.n, body:document.getElementById("qEditArea").value});
+        loadCorpus(); flash("答案已保存，引擎已重载");
+      };
+      box.scrollIntoView({behavior:"smooth"});
+    });
+  }
+}
+document.querySelector(".tabs").onclick = e => {
+  const b = e.target.closest("button[data-tab]"); if(!b) return;
+  document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === b));
+  loadCorpus();
+};
+document.getElementById("contentSearchBtn").onclick = loadCorpus;
+document.getElementById("reloadEngine").onclick = async () => { const d = await post("/api/admin/content/reload", {}); flash("引擎已重载：语料 " + d.engine.corpus + "，答案 " + d.engine.q70); };
+
+document.getElementById("debugBtn").onclick = async () => {
+  const q = document.getElementById("debugQ").value.trim();
+  if(!q){ flash("请输入问题"); return; }
+  const d = await post("/api/admin/debug", {question:q});
+  const c = d.card;
+  document.getElementById("debugOut").innerHTML = '<div class="note">耗时 ' + d.ms + ' ms · 模式 <span class="tag ' + c.mode + '">' + c.mode + '</span></div>' +
+    '<h3 style="font-size:16px">' + esc(c.lead || c.title || "（无引导语）") + '</h3>' +
+    (c.answer_html || ("<pre>" + esc(c.answer || c.text || "") + "</pre>")) +
+    (c.citations && c.citations.length ? '<h3 style="font-size:15px;margin-top:16px">引文依据</h3><ol class="qa-ol">' + c.citations.map(x => '<li>' + esc(x.work || "") + ' · ' + esc(x.title || "") + ' · ' + esc(x.location || "") + '</li>').join("") + '</ol>' : "");
+};
+
+async function loadSettings(){
+  const d = await get("/api/admin/config");
+  document.getElementById("cfgAccess").value = d.access_code;
+  document.getElementById("cfgDev").value = d.dev_code;
+  document.getElementById("cfgNotice").value = d.notice;
+  document.getElementById("cfgDemo").checked = d.demo_payment;
+  const l = await get("/api/admin/logs");
+  document.getElementById("logCount").textContent = "共 " + l.total + " 条";
+  document.getElementById("logRows").innerHTML = l.items.length ? l.items.map(x =>
+    '<tr><td class="mini">' + esc(x.ts) + '</td><td>' + esc(x.action) + '</td><td class="mini">' + esc(x.detail) + '</td></tr>').join("") : '<tr><td colspan="3" class="mini">暂无日志</td></tr>';
+}
+document.getElementById("saveCfg").onclick = async () => {
+  await post("/api/admin/config", {access_code:document.getElementById("cfgAccess").value.trim(), dev_code:document.getElementById("cfgDev").value.trim(), notice:document.getElementById("cfgNotice").value, demo_payment:document.getElementById("cfgDemo").checked});
+  flash("配置已保存"); loadSettings();
+};
+document.getElementById("exportBtn").onclick = async () => {
+  const d = await get("/api/admin/export");
+  const blob = new Blob([JSON.stringify(d, null, 2)], {type:"application/json"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+  a.download = "sixiang-export-" + new Date().toISOString().slice(0,10) + ".json"; a.click();
+  URL.revokeObjectURL(a.href); flash("已导出");
+};
+document.getElementById("dbLink").href = withShare("/api/admin/download-db");
+document.getElementById("dbLink").setAttribute("download", "qa.db");
+document.getElementById("clearLogs").onclick = async () => { if(!confirm("确认清空操作日志？")) return; await post("/api/admin/logs/clear", {}); loadSettings(); flash("已清空"); };
+
+const urlToken = new URLSearchParams(location.search).get("devtoken");
+if(urlToken && !token){
+  token = urlToken;
+  sessionStorage.setItem(TOKEN_KEY, token);
+}
+if(token){
+  document.getElementById("login").hidden = true;
+  document.getElementById("app").hidden = false;
+  enter();
+}
+</script>
+</body>
+</html>

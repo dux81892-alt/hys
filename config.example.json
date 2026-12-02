@@ -1,0 +1,13 @@
+{
+  "access_code": "CHANGE_ME_READER_CODE",
+  "identity_secret": "CHANGE_ME_LONG_RANDOM_SECRET",
+  "dev_code": "CHANGE_ME_DEV_CODE",
+  "dev_secret": "CHANGE_ME_LONG_RANDOM_DEV_SECRET",
+  "notice": "演示版 · 语料公开，个人记录按浏览器身份隔离",
+  "demo_payment": true,
+  "supporters": [
+    "黎想国",
+    "生机无限工作室",
+    "任逸"
+  ]
+}

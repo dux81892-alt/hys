@@ -1,0 +1,1957 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>思想坐标 · hys-metaphysic.cn</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#20332a;--muted:#58675e;--green:#24543d;--line:#d9e3da;--pale:#e7efe7;--serif:"Songti SC",SimSun,serif}
+body{margin:0;background:#f8faf6;color:var(--ink);font:16px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+button,input,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.65;cursor:default}
+:focus-visible{outline:2px solid #408466;outline-offset:3px}[hidden]{display:none!important}
+.layout{display:grid;grid-template-columns:222px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;background:#edf2eb;border-right:1px solid var(--line);padding:24px 16px 16px;display:flex;flex-direction:column;gap:18px}
+.brand{padding:0 9px}.brand strong{display:block;font:700 27px/1.35 var(--serif);letter-spacing:.07em}.brand span,.muted{font-size:13px;color:var(--muted)}
+nav,.recent{display:grid;gap:5px}.nav{border:0;border-radius:9px;text-align:left;padding:8px 11px;background:transparent;color:var(--ink)}.nav:hover,.nav[aria-current=page]{background:#dce9dd}.new,.primary{background:var(--green)!important;color:white!important}.divider{border-top:1px solid var(--line);margin-top:7px;padding-top:9px}.recent .muted{padding-left:11px}.recent button{font-size:14px}
+.user{margin-top:auto;border-top:1px solid var(--line);padding-top:11px}.user summary{display:flex;align-items:center;gap:9px;cursor:pointer;padding:4px}.avatar{width:37px;height:37px;display:grid;place-items:center;border-radius:50%;background:#d3e3d5;font-weight:700}.user small{display:block;color:var(--muted)}
+header{min-height:56px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:flex-end;padding:9px clamp(16px,4vw,48px)}
+.tag{display:inline-block;padding:3px 9px;border-radius:99px;background:var(--pale);color:var(--green);font-size:13px}
+.content{max-width:1140px;margin:auto;padding:27px clamp(16px,4vw,46px) 40px}
+h1{font:700 clamp(29px,4.8vw,44px)/1.3 var(--serif);margin:0 0 15px}h2{font-size:18px;margin:0 0 8px}h3{font-size:17px;margin:16px 0 4px}p{margin:6px 0 12px}.answer h2{font:700 28px/1.35 var(--serif);margin:5px 0 12px}
+.panel,.composer,.card{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}.composer{padding:12px 13px;box-shadow:0 5px 18px #20332a09}.composer textarea{display:block;width:100%;min-height:52px;padding:5px 7px;resize:vertical;border:0;color:var(--ink);background:white}
+.row,.chips{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.row{justify-content:space-between}.chips{margin:12px 0 17px}.button{border:1px solid var(--line);border-radius:8px;background:white;color:var(--green);padding:6px 11px;font-size:14px}.button:hover,.button[aria-pressed=true],.button[aria-expanded=true]{background:var(--pale)}
+.result{display:grid;grid-template-columns:minmax(0,1fr) 267px;gap:14px;align-items:start}.lead{background:#eef4ee;border-left:3px solid #79a288;padding:10px 13px}.sources{background:#eff4ee;padding:15px}.sources>.button{display:block;width:100%;text-align:left;margin-top:8px}.sources small{display:block;color:var(--muted)}.ref{border:0;border-radius:5px;background:var(--pale);color:var(--green);font-size:12px;vertical-align:super;padding:0 6px;margin-left:3px}#evidence{font-size:14px;border-top:1px solid var(--line);margin-top:12px;padding-top:11px}blockquote{margin:8px 0;padding:8px 10px;background:white;border-left:2px solid #76a486}.backend{margin-top:14px;font-size:14px;color:var(--muted)}summary{cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.support h2{margin:8px 0 5px}.support dl{margin-bottom:0}.support dt{font-size:13px;color:var(--muted)}.support dd{margin:0 0 8px}
+.book{display:grid;grid-template-columns:55px minmax(0,1fr);gap:13px}.spine{width:55px;height:78px;border-radius:4px 7px 7px 4px;display:grid;place-items:center;background:var(--cover);color:white;box-shadow:inset 5px 0 #0002;font:700 19px var(--serif)}.book p{font-size:14px}.cart{margin-top:15px}.list{list-style:none;padding:0}.list li{padding:9px 0;border-bottom:1px solid var(--line)}.list li:last-child{border-bottom:0}.qty{display:inline-block;min-width:26px;text-align:center}.message{margin-top:10px;padding:10px;background:var(--pale);border-radius:8px}
+@media(max-width:1000px){.result{grid-template-columns:1fr}}
+@media(max-width:690px){.layout{display:block}aside{height:auto;position:static;display:grid;grid-template-columns:1fr auto;gap:8px;padding:12px 14px;border:0;border-bottom:1px solid var(--line)}.brand{padding:0}nav{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap}.nav{padding:5px 8px;font-size:14px}.divider{border:0;margin:0;padding-top:5px}.recent{display:none}.user{border:0;padding:0;font-size:13px}header{min-height:42px}.grid{grid-template-columns:1fr}.panel,.card{padding:14px}}
+.brand span{display:block}.brand .subtitle{margin-top:2px;color:var(--green);font-size:12px;letter-spacing:.13em}
+main{display:flex;flex-direction:column;min-width:0}.content{width:100%}
+#promptTitle{font-size:clamp(26px,4vw,40px)}
+#question{min-height:116px}.composer{padding:14px}.ask-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.user-menu{display:grid;gap:6px;margin-top:6px}.section-gap{margin-top:14px}
+footer{margin-top:auto;border-top:1px solid var(--line);padding:10px clamp(16px,4vw,46px);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.text-button{border:0;background:transparent;color:var(--green);font-size:14px;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+.metric{font-size:26px;font-weight:700}#topic,#contactText{border:1px solid var(--line);border-radius:8px;padding:8px;background:white;color:var(--ink);max-width:100%}
+#contactText{display:block;width:100%;min-height:108px;resize:vertical}#contactDraft{white-space:pre-wrap;overflow-wrap:anywhere}
+#chat button[data-demo][aria-pressed=true]{border-color:#a6bdab}
+.catalog-filters{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:10px;align-items:end}.catalog-filters label{display:grid;gap:3px;font-size:13px;color:var(--muted)}
+.catalog-filters input,.catalog-filters select{min-width:0;width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}
+.catalog-item{border-bottom:1px solid var(--line);padding:9px 0}.catalog-item:last-child{border:0}.catalog-item summary{font-size:15px}.catalog-item p,.catalog-item ol{margin:5px 0 6px}.catalog-item ol{padding-left:24px}
+.discover-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.discover-block{margin-bottom:21px}.feature{background:#eff4ee}.book-summary{color:var(--muted);font-size:14px;margin:7px 0 11px}
+.author-profile{margin-bottom:16px}.author-profile summary{color:var(--green);font-weight:650}.author-profile details{border-top:1px solid var(--line);padding-top:10px}.author-profile h3{margin-top:12px}.profile-links{justify-content:flex-start;margin-bottom:0}.profile-links a{color:var(--green);overflow-wrap:anywhere}
+.nav[aria-current=location]{background:var(--pale)}.catalog-item summary .tag,.route-work summary .tag{margin-left:8px;vertical-align:middle}.route-work{margin-top:12px}.route-work summary{color:var(--green);font-size:17px;font-weight:650}.route-work p{max-width:68ch}.route-work summary+p{margin-top:12px}
+.points-input{display:grid;gap:4px;max-width:230px;margin:10px 0}.points-input input{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px;color:var(--ink);background:white}.plan-price{font-weight:750;font-size:26px;color:var(--green)}.plan-card{display:flex;flex-direction:column;align-items:flex-start}.plan-card .button{margin-top:auto}.points-status:empty{display:none}
+.plan-card p{margin:3px 0 8px}.plan-card.feature{border-color:#abc3ad}.plan-compare{border-collapse:collapse;width:100%;text-align:left}.plan-compare th,.plan-compare td{padding:8px 7px;border-bottom:1px solid var(--line);vertical-align:top}.plan-compare tbody tr:last-child>*{border-bottom:0}.member-tip{margin-top:12px;margin-bottom:0}.plan-action{margin-top:9px}.plan-deduction{color:var(--green)}
+@media(max-width:560px){.plan-compare{font-size:13px}.plan-compare th,.plan-compare td{padding:6px 4px}}
+@media(max-width:850px){.catalog-filters{grid-template-columns:1fr 1fr}.discover-grid{grid-template-columns:1fr}}
+#sourceList .button{display:block;width:100%;text-align:left;margin-top:8px}
+#sourceList small{display:block;color:var(--muted);font-size:12px}
+.history-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
+.history-item:last-child{border-bottom:0}
+.history-question{text-align:left;font-size:15px;color:var(--ink);text-decoration:none;font-weight:650}
+.history-question:hover{text-decoration:underline;text-underline-offset:3px}
+.history-meta{grid-column:1;display:flex;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);align-items:center}
+.history-delete{grid-row:1/3;grid-column:2;font-size:13px;color:var(--muted)}
+.mode-tag{display:inline-block;padding:1px 7px;border-radius:99px;background:var(--pale);color:var(--green);font-size:12px}
+.recent-list{display:grid;gap:5px}
+.user-row{display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:6px 9px;background:white;font-size:13px;text-align:left}
+.user-row[aria-current=true]{border-color:#8fb09a;background:var(--pale)}
+.user-row span{display:grid;gap:1px;min-width:0}.user-row small{color:var(--muted);font-size:11px}
+.user-sheet{display:grid;gap:6px;max-height:320px;overflow:auto;margin-top:4px}
+.new-user{display:flex;gap:6px}
+.new-user input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:white;color:var(--ink)}
+.trace{font-size:12px;margin:14px 0 0;border-top:1px solid var(--line);padding-top:9px}
+.answer-body blockquote{background:#f4f8f4}
+.answer-body h3{font-size:16px;margin-top:16px}.answer-tools{display:flex;gap:8px;margin:12px 0 4px;flex-wrap:wrap}.answer-tools .button{font-size:13px;padding:5px 10px}
+.gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:rgba(22,32,26,.55);padding:20px}
+.gate-card{max-width:430px;width:100%;padding:26px}
+.gate-card h2{margin:0 0 8px;font-size:20px}
+.gate-card form{display:flex;gap:8px;margin-top:16px}
+.gate-card input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:9px 11px;background:white;color:var(--ink)}
+.gate-card .muted{margin:6px 0 0}
+@media(max-width:690px){#question{min-height:120px}</style>
+<script src="/vendor/workbuddy-cloud-sdk.global.js"></script>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <div class="brand"><strong>思想坐标</strong><span>hys-metaphysic.cn</span><span class="subtitle">黄裕生哲学问答台</span></div>
+  <nav aria-label="主导航">
+    <button class="nav new" id="new" type="button">＋ 新对话</button>
+    <button class="nav" data-page="history" type="button">历史对话</button>
+    <button class="nav" data-page="library" type="button">资料库</button>
+    <button class="nav" data-page="discover" type="button">发现</button>
+    <button class="nav divider" data-page="supporters" type="button">公益</button>
+    <button class="nav" data-page="shop" type="button">购买<span id="navCount"></span></button>
+  </nav>
+  <div class="recent"><span class="muted">最近的提问</span><div id="recentList" class="recent-list"></div>
+  </div>
+  <details class="user" id="userMenu"><summary><span class="avatar" aria-hidden="true" data-user-initial>读</span><span><span data-user-name>读者</span> <small><span data-points>120</span> 积分 · <span data-quota>9</span> 次问答</small></span></summary><div class="user-menu"><button class="button" data-page="credits" type="button">积分与问答额度</button><button class="button" id="checkin" type="button">每日签到领 1 积分</button><button class="button" id="toggleUsers" type="button" aria-expanded="false">切换使用者</button><div class="user-sheet" id="userSheet" hidden></div></div></details>
+</aside>
+<main>
+<header><span class="tag" id="connState">正在连接本地检索…</span><button class="text-button" id="openUserSheet" type="button" data-open-user hidden>切换使用者</button></header>
+<div class="content">
+  <section id="chat" data-screen>
+    <h1 id="promptTitle">确立思想坐标，我帮你</h1>
+    <form class="composer" id="ask">
+      <textarea id="question" aria-labelledby="promptTitle" required placeholder="输入你想追问的哲学问题">如何理解自由？请综合黄裕生的著作与文章，引用原文回答。</textarea>
+      <div class="row"><span class="muted">成功生成一次回答扣 1 次，预览示例免费</span><div class="ask-actions"><button class="text-button" data-page="credits" type="button">免费额度共 9 次 · 剩余 <span id="freeRemaining">9</span> 次<span id="extraQuota" hidden></span></button><button class="button primary" type="submit">提问</button></div></div>
+    </form>
+    <div class="chips" aria-label="关联问题"><button class="button" data-demo="main" aria-pressed="true" type="button">如何理解自由？</button><button class="button" data-demo="follow" aria-pressed="false" type="button">自由与责任有什么关系？</button><button class="button" data-demo="rupture" aria-pressed="false" type="button">自由与断裂的关系</button></div>
+    <p id="status" class="muted" role="status">正在连接本地语料 · 引文可回溯到章节与行号</p>
+    <div class="result" id="result">
+      <article class="panel answer" id="answer">
+        <div class="muted">跨作品综合解读</div>
+        <h2>如何理解自由？</h2>
+        <p class="lead"><strong>从三部作品合起来看，黄裕生关于自由的追问可以这样理解：人怎样从自身出发行动，又怎样在与他人共同生活时，承认并维护彼此同样的自由？</strong> 前一问关乎自律，后一问由伦理关系展开到公共权力的限度。</p>
+        <h3>一、自由首先关乎行动的准则从哪里来</h3>
+        <p>《真理与自由》在引言中写道：“而自由之为自由就在于它是自律的，即自己给出自己的法则。”<button class="ref" data-source="0" type="button" aria-label="查看引文一">1</button> 了解自然规律，可以让人更自如地实现目的。自律进一步追问，人凭什么理由确定目的并采取行动。一个人熟知怎样顺应压力，仍然可以反过来问，这种压力是否足以成为我行动的理由。黄裕生在这里借康德提出的问题涉及理性给出法则的能力，自律也因此对任性提出了要求。</p>
+        <h3>二、能够自主决定，才谈得上作出承诺和承担责任</h3>
+        <p>在普遍主义访谈中，黄裕生把自由者称为“一个自主自决的自己”。<button class="ref" data-source="1" type="button" aria-label="查看引文二">2</button> 访谈将这个自己与职业、身份等社会角色区分开来。一个人能够从自身作出决断，也能坚守决断，这就给相互承诺提供了基础。黄裕生进而把承认彼此为自由存在者，视为相互义务、责任与权利能够成立的前提。我们向对方追问承诺，正是因为承认对方能够作出决定并对其负责。</p>
+        <h3>三、共同生活要用制度守住每个人的自由</h3>
+        <p>《何谓现代国家？现代国家又有何种根本责任？》进一步指出，“国家主权的来源本身要求国家主权接受限制”。<button class="ref" data-source="2" type="button" aria-label="查看引文三">3</button> 文章把公共权力理解为来自人民的委托，并据此说明，行使这种权力必须保障成员个体不可让渡的自由与安全。分权让权力之间能够相互制约。自律说明个人怎样行动，权力受限则说明共同体怎样在制度上维护自由。</p>
+        <h3>把三个层次连起来</h3>
+        <p>比如，在团队里公开指出一个错误，可以分成三个问题。我有没有根据自己能够认可的理由作判断？我是否愿意解释决定并承担后果，同时承认别人也有提出异议的资格？团队有没有程序保障异议者免受任意处罚？这是从三处文本推出来的理解练习。它把自由落到三个可追问的地方：行动的理由、人与人之间的责任，以及保护自由的制度。</p>
+      </article>
+      <section class="panel sources" aria-label="引文出处">
+        <h2>本回答引用的作品</h2>
+        <div id="sourceList"></div>
+        <div id="evidence" tabindex="-1" hidden></div>
+      </section>
+    </div>
+    <details class="panel backend"><summary>正式版如何综合全文回答</summary><p>按子问题在当前文库检索图书、论文和其他文稿，核对段落上下文、版本与发言者，再综合不同文本。直接引文逐条匹配原文，并绑定印刷页、章节或文稿段落。</p></details>
+  </section>
+  <section id="history" data-screen hidden>
+    <h1>历史对话</h1>
+    <article class="panel">
+      <div class="row"><div><h2>我的提问</h2><p class="muted" id="historyOwner">只显示当前使用者的记录。</p></div><button class="button" id="clearHistory" type="button">清空记录</button></div>
+      <p id="historyEmpty" class="muted">还没有提问记录。回到问答页问第一个问题，记录会按时间保存在本机。</p>
+      <ul id="chatHistory" class="list" aria-label="我的提问记录"></ul>
+    </article>
+    <article class="panel section-gap"><h2>示例对话</h2><p class="muted">示例为跨作品综合解读，不占问答额度。</p><div class="chips"><button class="button" data-demo="main" type="button">如何理解自由？</button><button class="button" data-demo="follow" type="button">自由与责任有什么关系？</button><button class="button" data-demo="rupture" type="button">自由与断裂的关系</button></div></article>
+  </section>
+  <section id="library" data-screen hidden>
+    <h1>资料库</h1>
+    <div class="chips" aria-label="资料库子页面"><button class="button primary" data-page="first-reading" type="button">第一次阅读</button><button class="button" data-page="thematic-reading" type="button">专题阅读</button><button class="button" data-page="works-catalog" type="button">完整作品名录</button></div>
+    <article class="panel author-profile" aria-labelledby="libraryAuthor">
+      <h2 id="libraryAuthor">认识黄裕生</h2>
+      <p>黄裕生，1965年11月生，福建平和人，哲学博士。清华大学哲学系教授、博士生导师，曾任哲学系主任。</p>
+      <p>他以自由问题为研究主线，追问自由何以构成第一哲学的基础，并由此重读德国哲学，考察基督教对西方哲学的影响，以及中国古典哲学中的普遍主义精神。</p>
+      <details>
+        <summary>展开学术经历、研究与教学</summary>
+        <h3>求学与任教</h3>
+        <p>1987年毕业于厦门大学哲学系，1990年、1995年先后在中国社会科学院研究生院获得哲学硕士和博士学位。曾在中国社会科学院哲学研究所任研究员，2002年赴德国马堡大学进修。2009年调入清华大学，2014年至2017年任哲学系主任。</p>
+        <h3>研究与教学</h3>
+        <p>研究涉及第一哲学、德国哲学、宗教哲学、政治哲学与法哲学。主持过关于康德哲学和中世纪基督教哲学的研究项目。在清华的课程包括《西方思想经典与现代社会》《德国哲学研究》，以及从霍布斯到黑格尔的西方政治哲学课程。</p>
+        <h3>代表著述与翻译</h3>
+        <p>著有《时间与永恒》《真理与自由》《宗教与哲学的相遇》《摆渡在有—无之间的哲学》《权利的形而上学》等。曾担任《中世纪哲学》主编及主要撰稿人，合作翻译《维特根斯坦全集》第二卷，也参与了黑格尔宗教哲学讲演录的翻译与研究。</p>
+      </details>
+      <p class="row profile-links"><a href="https://www.phil.tsinghua.edu.cn/info/1063/2194.htm" target="_blank" rel="noopener noreferrer">查看清华大学哲学系教师主页</a></p>
+    </article>
+    <article class="panel discover-block" aria-labelledby="libraryWorksTitle">
+      <h2 id="libraryWorksTitle">黄裕生作品导读</h2>
+      <div id="libraryWorksIntro">
+        <p><strong>存在、时间与自由。</strong>《时间与永恒》从海德格尔重新提出存在问题入手，区分钟表所量度的时间与人的生存时间性。《真理与自由》重读康德的感性论、范畴和二律背反，追问自由与客观认识何以能够同时成立。《摆渡在有—无之间的哲学》则把问题推向第一哲学，可以从第七、八章对读亚里士多德与托马斯，理解本体、本质与存在者之间的区分。</p>
+        <p><strong>信仰与共同生活。</strong>《宗教与哲学的相遇》分别讨论奥古斯丁与托马斯·阿奎那，适合追踪信仰如何改变哲学对心灵、存在和上帝的提问。《权利的形而上学》从自由追问权利的根据，再结合霍布斯、洛克、卢梭与康德，讨论现代国家与权力限度。</p>
+        <p><strong>如何使用这份名录。</strong>初读可以从《站在未来的立场上》的自序或「自由与秩序」一编入手，先把握问题，再转向专著。若想按主题跨读，可以先读《论自由、差异与人的社会性存在》，再对照《真理与自由》与《权利的形而上学》，比较自由在认识、人与人交往及制度中分别意味着什么。</p>
+      </div>
+    </article>
+  </section>
+  <section id="first-reading" data-screen hidden>
+    <button class="text-button" data-page="library" type="button">返回资料库</button>
+    <h1>第一次阅读</h1>
+    <p>先认识黄裕生为什么追问自由，再读一篇关于哲学本身的短文，最后选读一本文集。点击作品标题可展开简介和起读建议。</p>
+    <div id="firstReadingWorks"></div>
+  </section>
+  <section id="thematic-reading" data-screen hidden>
+    <button class="text-button" data-page="library" type="button">返回资料库</button>
+    <h1>专题阅读：自由</h1>
+    <p>循着「重新开始、与人共处、自由的哲学根据」三个问题读三部作品。点击作品标题可展开简介和对读建议。</p>
+    <div id="thematicReadingWorks"></div>
+  </section>
+  <section id="works-catalog" data-screen hidden>
+    <button class="text-button" data-page="library" type="button">返回资料库</button>
+    <h1>黄裕生作品名录</h1>
+    <article class="panel"><p>完整展示已提供文集中的 6 部著作和 99 项文稿。阅读难度为本站导读建议。入门适合直接读，进阶宜带着主题读，专题精读建议结合原典或相关导读。</p>
+      <div class="catalog-filters">
+        <label>搜索名录<input type="search" id="catalogQuery" placeholder="按题名、主题或目录搜索"></label>
+        <label>类型<select id="catalogKind"><option value="">全部类型</option><option>图书</option><option>论文</option><option>文章及访谈</option><option>讲稿及致辞</option></select></label>
+        <label>主题<select id="catalogTheme"><option value="">全部主题</option></select></label>
+        <label>阅读难度<select id="catalogLevel"><option value="">全部难度</option><option>入门</option><option>进阶</option><option>专题精读</option></select></label>
+      </div>
+      <p id="catalogCount" class="muted" aria-live="polite"></p>
+      <div id="catalogEntries"></div>
+    </article>
+  </section>
+  <section id="discover" data-screen hidden>
+    <h1>发现</h1>
+    <article class="panel discover-block"><h2>认识黄裕生</h2><p>黄裕生，清华大学哲学系教授、博士生导师。从自由出发，可以沿着他的著作追问时间、信仰与权利。</p><div class="row profile-links"><button class="button" data-author-profile type="button">在资料库阅读完整简介</button><a href="https://www.phil.tsinghua.edu.cn/info/1063/2194.htm" target="_blank" rel="noopener noreferrer">清华大学哲学系教师主页</a></div></article>
+    <article class="panel discover-block" aria-labelledby="discoverWorksTitle">
+      <h2 id="discoverWorksTitle">从一个问题读黄裕生</h2>
+      <div id="discoverWorksIntro">
+        <p><strong>如果你在想，人能不能重新开始？</strong>可以先读《站在未来的立场上》的自序，看看作者为什么要从未来的可能性重新理解过去和当下。再读《论自由、差异与人的社会性存在》，追问人如何在已有条件下改变自己的生活。这条线索还可以通向《时间与永恒》，理解为什么关于人生时间的追问会涉及我们如何作出选择。</p>
+        <p><strong>如果你关心，自由怎样和他人共享？</strong>可以从《权利的形而上学》的「任性与自由」读起，追问一个人的自由如何成为彼此尊重权利的根据。再回到《真理与自由》，看看黄裕生借对康德的阐释，如何把自由问题推进到对理性本身的追问。</p>
+        <p><strong>如果你想弄清，哲学在追问什么？</strong>可以先读《摆渡在有—无之间的哲学》的导论，带着「什么叫存在」读下去。若被信仰与理性的关系吸引，则可以转入《宗教与哲学的相遇》，比较奥古斯丁和托马斯·阿奎那怎样提出问题。第一次阅读可以挑一个感兴趣的段落，记下作者在回答什么、用了什么理由，再把自己的疑问带回问答台。</p>
+      </div>
+    </article>
+    <section class="discover-block" aria-labelledby="themeTitle">
+      <h2 id="themeTitle">主题探索</h2>
+      <div class="grid discover-grid">
+        <article class="card"><h3>生命意义与时间</h3><p>有限的生命怎样理解过去、现在和未来？</p><button class="button" data-catalog-theme="生命、时间与意义" type="button">查看相关作品</button></article>
+        <article class="card"><h3>自由与责任</h3><p>人如何从自身开始行动，又如何为决定负责？</p><button class="button" data-catalog-theme="自由与伦理" type="button">查看相关作品</button></article>
+        <article class="card"><h3>人与社会</h3><p>个体的权利与共同生活如何相互支持？</p><button class="button" data-catalog-theme="权利、国家与社会" type="button">查看相关作品</button></article>
+      </div>
+    </section>
+    <article class="panel feature discover-block">
+      <h2>每月一问 <span class="tag">栏目样例</span></h2>
+      <h3>改变自己，是否需要和过去断裂？</h3>
+      <p>在两种阅读视角之间切换，看看同一个问题可以怎样追问。</p>
+      <div class="chips" role="group" aria-label="每月一问的阅读视角"><button class="button" data-perspective="begin" aria-pressed="true" type="button">从自身开始</button><button class="button" data-perspective="continuity" aria-pressed="false" type="button">在延续中改变</button></div>
+      <p id="monthlyView" aria-live="polite">《真理与自由》第二章提供一条思路：除了中止既有的做法，还可以追问，人能否从自己能够说明的理由开启新的行动。</p>
+      <button class="button primary" data-demo="rupture" type="button">读「自由与断裂」示例回答</button>
+    </article>
+    <section aria-labelledby="routeTitle">
+      <h2 id="routeTitle">阅读路径</h2>
+      <div class="grid">
+        <article class="card"><h3>第一次读黄裕生</h3><p>从《自由高于自然——我的学术自传》认识问题来源，再读《哲学是什么》。</p><button class="button" data-page="first-reading" type="button">打开入门书单</button></article>
+        <article class="card"><h3>想深入理解自由</h3><p>从《论自由、差异与人的社会性存在》进入，再对照《真理与自由》和《从实践哲学的自由到存在论的自由》。</p><button class="button" data-page="thematic-reading" type="button">打开自由专题书单</button></article>
+      </div>
+    </section>
+  </section>
+  <section id="supporters" data-screen hidden>
+    <div class="row"><h1>公益</h1><button class="button primary" data-page="support" type="button">支持思想坐标</button></div>
+    <p>感谢以下公益赞助人对思想坐标的支持。</p>
+    <div class="grid" id="supporterGrid"></div>
+  </section>
+  <section id="support" data-screen hidden>
+    <button class="text-button" data-page="supporters" type="button">返回公益</button>
+    <h1>支持思想坐标</h1>
+    <p>帮助更多读者从一个哲学问题出发，读到原文、核对引文并继续追问。</p>
+    <div class="grid">
+      <article class="card"><h2>支持公共问答</h2><p>支持问答服务运行及面向读者的公益额度。</p><button class="button" data-contact="funding" type="button">联系支持</button></article>
+      <article class="card"><h2>支持一个具体项目</h2><p>个人或机构可支持作品整理、版本比对、引文校对或哲学共读。</p><button class="button" data-contact="project" type="button">洽谈项目</button></article>
+      <article class="card"><h2>参加志愿服务</h2><p>协助校对文稿、整理读者问题或测试问答与出处。</p><button class="button" data-contact="volunteer" type="button">联系参加</button></article>
+    </div>
+    <article class="panel section-gap"><h2>进展与致谢</h2><p>计划分阶段公布文稿整理、引文校对和公共问答额度的使用进展。支持者可选择公开署名或匿名。</p><p class="muted">支持方式供沟通，在线收款尚未开放。</p></article>
+  </section>
+  <section id="contact" data-screen hidden>
+    <h1>联系我们</h1>
+    <p>请选择联系事项。项目邮箱待确认。</p>
+    <form class="panel" id="contactForm">
+      <p><label for="topic">联系事项</label></p>
+      <select id="topic"><option value="funding">公益支持与赞助</option><option value="project">机构与出版合作</option><option value="volunteer">志愿服务</option><option value="correction">作品或引文勘误</option><option value="feedback">使用反馈</option></select>
+      <p id="contactHint" aria-live="polite"></p>
+      <p><label for="contactText">沟通草稿</label></p>
+      <textarea id="contactText" placeholder="可在此试写沟通内容" required></textarea>
+      <div class="chips"><button class="button primary" type="submit">预览留言</button></div>
+      <div id="contactDraft" class="message" role="status" hidden></div>
+      <p class="muted">此处仅预览留言。正式联系渠道待项目确认。</p>
+    </form>
+  </section>
+  <section id="credits" data-screen hidden>
+    <h1>积分与问答额度</h1>
+    <div class="grid">
+      <article class="card"><h2>积分余额</h2><div class="metric" data-points>120</div><p class="muted">其中 1 积分为保留余额。</p></article>
+      <article class="card"><h2>剩余问答次数</h2><div class="metric" data-quota>9</div><p class="muted">免费 <span data-free>9</span> 次 · 会员 <span data-member>0</span> 次 · 积分兑换 <span data-redeemed>0</span> 次</p></article>
+    </div>
+    <article class="panel section-gap">
+      <div class="row"><div><h2>学生套餐与积分兑换</h2><p class="muted">套餐直接到账问答次数。积分兑换后至少保留 1 积分。</p></div><button class="button primary" data-page="points-services" type="button">积分兑换与购买</button></div>
+    </article>
+    <article class="panel section-gap"><h2>额度怎么算</h2><ul class="list"><li>签到每次领 1 积分，北京时间每个自然日可领一次。演示记录随页面刷新重置。</li><li>每次提交问题或追问并成功得到回答，扣减 1 次。优先使用免费额度。</li><li>浏览示例、已有回答、引文或资料库免费。未生成回答时不扣额度。</li><li>Token 用于后台核算模型用量，账户显示可用问答次数。</li></ul></article>
+    <article class="panel section-gap"><h2>本次演示的使用记录</h2><ul id="creditLog" class="list"><li>初始 120 积分 · 9 次免费问答</li></ul></article>
+  </section>
+  <section id="points-services" data-screen hidden>
+    <button class="text-button" data-page="credits" type="button">返回积分与问答额度</button>
+    <h1>积分兑换与购买</h1>
+    <section class="section-gap" aria-labelledby="plansTitle">
+      <h2 id="plansTitle">学生问答套餐 <span class="tag">演示价</span></h2>
+      <div class="grid discover-grid" id="planCards"></div>
+      <article class="panel section-gap" aria-labelledby="planCompareTitle">
+        <h3 id="planCompareTitle">三档套餐对比</h3>
+        <table class="plan-compare" aria-labelledby="planCompareTitle"><thead><tr><th scope="col">套餐</th><th scope="col">价格</th><th scope="col">问答次数</th><th scope="col">发放与有效期</th></tr></thead><tbody id="planCompare"></tbody></table>
+        <p class="message member-tip"><strong>学生包年月均 <span id="averageYearPrice"></span>。</strong> 每月少点一杯奶茶，留一笔预算给哲学阅读。与连续购买 12 期包月相比，全年少支出 <strong id="annualSaving"></strong>。</p>
+        <p class="muted">以上比较的是总支出。包年每批 60 次，包月每期 150 次，适合不同的使用频率。</p>
+      </article>
+      <div id="planReview" class="panel section-gap" hidden>
+        <h2>核对演示套餐</h2><p id="planSummary"></p>
+        <button class="button primary" id="activatePlan" type="button">确认模拟购买</button> <button class="button" id="cancelPlan" type="button">取消</button>
+      </div>
+      <p id="planStatus" role="status" class="message points-status"></p>
+      <article class="panel section-gap" id="memberUsage" hidden aria-labelledby="memberUsageTitle">
+        <div class="row"><h2 id="memberUsageTitle">使用会员问答</h2><span class="tag">本期可用 <span data-member>0</span> 次</span></div>
+        <p>用 1 次问答额度体验「自由与断裂的关系」，可以看到回答、引文和扣减后的余额。</p>
+        <button class="button primary" id="memberDemo" type="button">用 1 次额度提问</button>
+        <details id="activePlanDetails" class="section-gap"><summary>已开通套餐与下次发放</summary><ul id="activePlans" class="list"></ul></details>
+      </article>
+      <details class="panel section-gap"><summary>套餐与扣减说明</summary>
+        <ul class="list"><li>套餐直接发放问答次数，单次购买，到期不自动续费。包年首批立即到账，此后每 30 天发放一批，共 12 批。每批剩余次数不结转，最后一批在年包到期时结束。</li><li>普通提问优先使用免费额度，接着使用最早到期的会员额度，最后使用积分兑换额度。上方的「使用会员问答」按钮可直接体验会员扣减。</li><li>成功得到回答才扣减 1 次。此页仅模拟购买与使用，实际扣款 ¥0。刷新页面后恢复初始额度。</li></ul>
+      </details>
+    </section>
+    <article class="panel section-gap" aria-labelledby="redeemTitle">
+      <div class="row"><h2 id="redeemTitle">兑换问答额度</h2><span class="tag">余额 <span data-points>120</span> 分 · 最多可兑 <span id="exchangeMax">119</span> 分</span></div>
+      <p>1 积分换 1 次问答。你可以只换需要的次数，或一次换到只剩 1 积分。这 1 分会留在余额里，可随时看到。</p>
+      <p class="muted">余额 3、9、14、29 分时，最多可兑 2、8、13、28 次。</p>
+      <form id="exchangeForm">
+        <label class="points-input" for="exchangeAmount">本次兑换积分<input id="exchangeAmount" name="points" type="number" min="1" step="1" value="1" required aria-describedby="exchangePreview"></label>
+        <p id="exchangePreview" class="muted" aria-live="polite"></p>
+        <div class="chips"><button class="button primary" type="submit" id="exchange">确认兑换</button><button class="button" type="button" id="maxExchange">兑换到剩 1 分</button></div>
+      </form>
+      <p id="creditStatus" role="status" class="message points-status"></p>
+    </article>
+  </section>
+  <section id="shop" data-screen hidden>
+    <h1>购买</h1>
+    <article class="panel feature discover-block" id="shop-question-services" aria-labelledby="shopQuestionServicesTitle">
+      <div class="row">
+        <div>
+          <h2 id="shopQuestionServicesTitle">问答套餐与积分</h2>
+          <p>比较 7 天体验、包月和学生包年，或用已有积分兑换问答次数。</p>
+        </div>
+        <button class="button primary" data-page="points-services" type="button">查看问答套餐与积分</button>
+      </div>
+    </article>
+    <h2>图书</h2><p>以下书籍价格与订单为演示数据。</p>
+    <div class="grid" id="books"></div>
+    <section class="panel cart" aria-label="购书清单">
+      <div class="row"><h2>购书清单</h2><strong id="total">合计 ¥0</strong></div>
+      <p class="muted" id="empty">从上方选择想购买的书籍。</p>
+      <ul class="list" id="cartLines"></ul>
+      <button class="button primary" id="reviewButton" type="button" disabled>核对演示订单</button>
+      <div class="message" id="review" hidden><p id="orderSummary"></p><button class="button primary" id="placeOrder" type="button">生成演示订单</button> <button class="button" id="cancelReview" type="button">继续选书</button></div>
+      <p class="muted" id="orderStatus" role="status"></p>
+    </section>
+  </section>
+</div>
+<footer><p class="muted">演示版 · 语料公开检索，个人记录按浏览器凭证隔离，套餐为模拟不涉及真实支付。</p><span class="muted">思想坐标 · hys-metaphysic.cn</span><button class="text-button" data-page="contact" type="button">联系我们</button></footer>
+</main>
+</div>
+<template id="ruptureAnswer">
+  <div class="muted">示例回答 · 原文与综合解读</div>
+  <h2>自由与断裂的关系</h2>
+  <p class="lead"><strong>在黄裕生的论述里，自由使人能够突破既有规定，并从自身开启新的可能。断裂是这种突破所显出的结构。在历史生活中，断裂也可以发生在延续和积累之中。</strong></p>
+  <h3>一、人为什么能与自然发生断裂？</h3>
+  <p>《论自由、差异与人的社会性存在》说：“在自然与作为其最高产物的人之间存在着断裂。”<button class="ref" data-source="3" type="button" aria-label="查看论文第二节">1</button> 黄裕生同时承认人来自自然、身处必然性之中。他所说的断裂，发生在「来自自然」与「能够反思和突破自然的规定」之间。人的欲望、处境和习惯会影响选择，而自由使人能够反思这些条件，并据此筹划不同的生活。</p>
+  <h3>二、突破之后，怎样从自身开始？</h3>
+  <p>《真理与自由》讨论自由的两面，从“中止这种必然”进一步讲到“更在于他能从自己开始”。<button class="ref" data-source="4" type="button" aria-label="查看真理与自由第87页">2</button> 这是作者对康德的存在论阐释。放回该章的论证，作者先讨论现象如何发生在必然的关系系列中，再从理性存在者的立场追问，必然关系赖以成立的条件何以能由理性给出。借这一思路理解日常行动，可以区分两回事：停下一个惯常反应，以及根据自己能够说明的理由开启另一种做法。</p>
+  <h3>三、断裂怎样发生在连续性之中？</h3>
+  <p>同一篇论文在讨论文字时，描述人类历史有一条“在连续性中完成断裂又在断裂中保持着连续性的道路”。<button class="ref" data-source="5" type="button" aria-label="查看论文第五节">3</button> 文字使经验、技术和思想可以跨代积累。后来的人能够重读、选择并改造先前的成果，新突破因此也有前人积累作为条件。这里说的是历史与知识传承，和第一处谈自然与人的断裂属于不同层次。</p>
+  <h3>用一个例子理解</h3>
+  <p>一个团队向来按资历决定谁可以发言。成员察觉这个惯例妨碍指出错误，提出一套让新人也能举证和申辩的规则，并愿意承担推行它的责任。旧习惯被中止，新规则从成员能够说明的理由出发，团队仍能承接过去的工作和经验。这是帮助理解的例子。沿着这个例子，可以继续追问：我们改变的是做事的习惯，还是决定一种做法是否合理的准则？</p>
+</template>
+<script id="catalogMeta" type="application/json">{"a99":{"time":"2025（未标具体日期）","chars":33543,"note":"精简版 · 2025（未标具体日期）"},"a98":{"time":"2025（未标具体日期）","chars":25504,"note":"修订与删减版 · 2025（未标具体日期）"},"a97":{"time":"2025-10-08","chars":45745,"note":"书稿章节 · 2025-10-08"},"a96":{"time":"2025（未标具体日期）","chars":24890,"note":"讲座稿 · 2025（未标具体日期）"},"b02":{"time":"2023 年版","chars":287714,"note":"真理与自由——康德哲学的存在论阐释"},"b01":{"time":"2023 年版","chars":171598,"note":"时间与永恒——论海德格尔哲学中的时间问题"},"b06":{"time":"2019 年版","chars":211745,"note":"权利的形而上学"},"b05":{"time":"2019 年版","chars":268992,"note":"摆渡在有—无之间的哲学——第一哲学问题研究"},"b03":{"time":"2018 年版","chars":291681,"note":"宗教与哲学的相遇——奥古斯丁与托马斯·阿奎那的基督教哲学研究"},"b04":{"time":"2014 年版","chars":175628,"note":"站在未来的立场上"},"a95":{"time":"2026 年发表","chars":16897,"note":"“世界哲学”及其面临的可能危险——对纳富信留教授“世界哲学”构想的评论"},"a94":{"time":"2026 年发表","chars":3313,"note":"何谓时尚——一个哲学的追问"},"a93":{"time":"2025 年发表","chars":14215,"note":"理念与整体——康德如何恢复理念的地位？"},"a92":{"time":"2025 年发表","chars":23439,"note":"论孔子思想的普遍主义精神与超越性维度"},"a91":{"time":"2024 年发表","chars":16666,"note":"哲学不是专业——重申捍卫形而上学"},"a90":{"time":"2024 年发表","chars":26341,"note":"康德对希腊理性观的突破——从纯粹概念能力到纯粹实践能力"},"a89":{"time":"2023 年发表","chars":19422,"note":"我们能够从哪里出发想象全球共同体？——自由是唯一的出发点"},"a88":{"time":"2023 年发表","chars":3330,"note":"守护人类的超越性存在"},"a87":{"time":"2023 年发表","chars":13032,"note":"重提一个问题：哲学何以是“第一科学”？"},"a86":{"time":"2023 年发表","chars":28748,"note":"现代国家的双重身份与未来可能的世界体系的建构原则——一个纯理论的分析与猜想"},"a85":{"time":"2022 年发表","chars":28412,"note":"何谓现代国家？"},"a84":{"time":"2022 年发表","chars":1583,"note":"学习传统文化与坚守现代原则"},"a83":{"time":"2022 年发表","chars":24500,"note":"马丁·路德与近代启蒙哲学"},"a82":{"time":"2022 年发表","chars":24663,"note":"论自由、差异与人的社会性存在"},"a81":{"time":"2021 年发表","chars":4665,"note":"在“清华首届基础文科博士后夏令营”开营仪式上的致辞"},"a80":{"time":"2021 年发表","chars":10009,"note":"不幸、解放与自由之爱——论西蒙娜·薇依关于不幸的思考"},"a79":{"time":"2021 年发表","chars":11511,"note":"自由高于自然——我的学术自传"},"a78":{"time":"2020 年发表","chars":7504,"note":"讲座提要与对评论的回应"},"a77":{"time":"2020 年发表","chars":8477,"note":"2020 年发表"},"a76":{"time":"2020 年发表","chars":15870,"note":"德国哲学论证自由的三个向度——论德国哲学在论证自由问题上的贡献"},"a75":{"time":"2019 年发表","chars":1484,"note":"黑格尔与启蒙研究"},"a74":{"time":"2018 年发表","chars":15300,"note":"一种基于权利原则之上的政治理论——论洛克的政治哲学"},"a73":{"time":"2018 年发表","chars":15719,"note":"论意志与法则——卢梭与康德在道德领域的突破"},"a72":{"time":"2018 年发表","chars":587,"note":"〈论语易解〉读后"},"a71":{"time":"2018 年发表","chars":10289,"note":"为什么需要权利形而上学？——论证权利的两个路径"},"a70":{"time":"2018 年发表","chars":4910,"note":"如何给中国文化定位？它有什么样的使命？"},"a69":{"time":"2018 年发表","chars":3968,"note":"2018 年发表"},"a68":{"time":"2018 年发表","chars":9841,"note":"莫使百年回归成复古——关于儒家经典重归国民教育的思考"},"a67":{"time":"2018 年发表","chars":5727,"note":"科学与艺术、宗教的区别、界限何在？"},"a66":{"time":"2018 年发表","chars":11745,"note":"“自由意志”的出场与伦理学基础的更替"},"a65":{"time":"2017 年发表","chars":2602,"note":"我们的荣幸与期待——在清华大学授予奥特弗里德·赫费博士名誉教授仪式上的致辞"},"a64":{"time":"2017 年发表","chars":12945,"note":"哲学在今天要面对什么问题和哪些经典"},"a63":{"time":"2017 年发表","chars":16686,"note":"论亚里士多德的“自愿理论”及其困境——康德哲学视野下的一个审视"},"a62":{"time":"2017 年发表","chars":8435,"note":"跨文化视野中的孔子研究——由彭富春教授〈论孔子〉一书说起"},"a61":{"time":"2017 年发表","chars":11161,"note":"论“美德伦理学”的“知识”基础——兼论科学思维的真正确立"},"a60":{"time":"2017 年发表","chars":28750,"note":"理性的“理论活动”高于“实践活动”——论亚里士多德伦理学的“幸福观”"},"a59":{"time":"2017 年发表","chars":12043,"note":"“美德伦理学”与古代社会的基本原则"},"a58":{"time":"2016 年发表","chars":12653,"note":"“理性神学”的原则与“美德伦理学”的困境——从“神话神学”的责任危机谈起"},"a57":{"time":"2016 年发表","chars":10750,"note":"论自由与现代社会的基本原则"},"a56":{"time":"2016 年发表","chars":14884,"note":"论自由与伦理价值"},"a55":{"time":"2016 年发表","chars":16091,"note":"论华夏文化的本原性及其普遍主义精神"},"a54":{"time":"2015 年发表","chars":26034,"note":"普遍之爱与人类的解放——论耶稣与孔子的共同事业"},"a53":{"time":"2015 年发表","chars":41067,"note":"一种“情感伦理学”是否可能？——论马克斯·舍勒的“情感伦理学”"},"a52":{"time":"2015 年发表","chars":3360,"note":"我们为什么要研究西方哲学？——〈清华西方哲学研究〉创刊辞"},"a51":{"time":"2015 年发表","chars":11259,"note":"论笛卡尔的“普遍怀疑”与存在论的重新奠基"},"a50":{"time":"2014 年发表","chars":15485,"note":"论卢梭的“自然状态”及其向社会过渡的环节"},"a49":{"time":"2014 年发表","chars":29388,"note":"论保守主义的原则及其理论难题"},"a48":{"time":"2014 年发表","chars":13879,"note":"论主权在民原则下的民族共治原则"},"a47":{"time":"2014 年发表","chars":15032,"note":"论国家与宗教"},"a46":{"time":"2014 年发表","chars":7244,"note":"在欧洲文化深处重新发现自我——〈民主与乌托邦〉和东亚政治哲学的未来"},"a45":{"time":"2014 年发表","chars":12592,"note":"有第三条道路吗？——对自由主义和整体主义国家学说的质疑与修正"},"a44":{"time":"2013 年发表","chars":20586,"note":"论斯宾诺莎的“实体”说与“人的目的性存在”思想"},"a43":{"time":"2013 年发表","chars":2703,"note":"安倍政权右倾化日本“价值观外交”的虚伪性"},"a42":{"time":"2013 年发表","chars":42476,"note":"情感何以是有序的？——续论马克斯·舍勒的“质料的价值伦理学”基础"},"a41":{"time":"2013 年发表","chars":13009,"note":"人类此世的一个绝对希望——论康德有关共和政体与永久和平的思想"},"a40":{"time":"2012 年发表","chars":16188,"note":"德国古典哲学的主题及其与马克思主义的多重关系"},"a39":{"time":"2012 年发表","chars":16200,"note":"社会契约的公式与主权的限度——论卢梭的主权理论"},"a38":{"time":"2012 年发表","chars":18031,"note":"质料何以是先验的？——论马克斯·舍勒的“质料的价值伦理学”基础"},"a37":{"time":"2012 年发表","chars":14152,"note":"国家为什么不是缔约方？——论霍布斯的国家学说"},"a36":{"time":"2012 年发表","chars":10999,"note":"哲学是什么？"},"a35":{"time":"2011 年发表","chars":3765,"note":"何处是我邦——从京剧〈文姬归汉〉谈起"},"a34":{"time":"2011 年发表","chars":10953,"note":"从实践哲学的自由到存在论的自由——从权利到自由"},"a33":{"time":"2011 年发表","chars":9448,"note":"人权的普遍性根据与实现人权的文化前提"},"a32":{"time":"2010 年发表","chars":12799,"note":"“纯粹理性批判”与存在论问题——从〈纯粹理性批判〉如何成为“基础形而上学”谈起"},"a31":{"time":"2010 年发表","chars":4312,"note":"论〈纯粹理性批判〉如何成为“基础形而上学”"},"a30":{"time":"2009 年发表","chars":10619,"note":"康德论证自由的“知识论进路”——兼论康德文本中关于范畴的起源问题"},"a29":{"time":"2009 年发表","chars":9553,"note":"从概念思维到本源思维"},"a28":{"time":"2009 年发表","chars":13580,"note":"拒绝基督再临的理由——论自由与幸福的虚假对立"},"a27":{"time":"2009 年发表","chars":7863,"note":"人权与社会正义——从〈另一个“奇迹”：南非经济发展中的低人权成本优势〉谈起"},"a26":{"time":"2009 年发表","chars":12353,"note":"爱与“第三位格”"},"a25":{"time":"2009 年发表","chars":389,"note":"2009 年发表"},"a24":{"time":"2008 年发表","chars":12672,"note":"“三位一体”与人类的心灵（智）结构——奥古斯丁关于“三位一体学说”的内证道路"},"a23":{"time":"2008 年发表","chars":11231,"note":"两种正义观与两种立法精神——从西塞罗谈起"},"a22":{"time":"2007 年发表","chars":14529,"note":"论爱与自由——兼论基督教的普遍之爱"},"a21":{"time":"2006 年发表","chars":7645,"note":"我们是否需要一种权利形而上学——论权利的基础与界限"},"a20":{"time":"2006 年发表","chars":11923,"note":"论〈存在者与本质〉中的形而上学概念"},"a19":{"time":"2006 年发表","chars":15789,"note":"基督教与哲学相遇之后——论基督教信仰对哲学的贡献"},"a18":{"time":"2006 年发表","chars":13981,"note":"论哲学与宗教的界限"},"a17":{"time":"2006 年发表","chars":15591,"note":"基督教信仰的内在原则"},"a16":{"time":"2005 年发表","chars":10100,"note":"康德论自由与权利"},"a15":{"time":"2005 年发表","chars":10300,"note":"论奥古斯丁对时间观的变革——拯救现象与捍卫上帝"},"a14":{"time":"2005 年发表","chars":5488,"note":"康德哲学与传统人文科学的“出路”"},"a13":{"time":"2004 年发表","chars":5928,"note":"康德对感性论的变革——一种存在论阐释的尝试"},"a12":{"time":"2004 年发表","chars":6097,"note":"什么是哲学与为什么要研究哲学史？——兼谈中国哲学的合法性"},"a11":{"time":"2003 年发表","chars":34091,"note":"普遍伦理学的出发点：自由个体还是关系角色？"},"a10":{"time":"2003 年发表","chars":14213,"note":"2003 年发表"},"a09":{"time":"2002 年发表","chars":13238,"note":"科学的限度与人文—信仰的空间"},"a08":{"time":"2002 年发表","chars":15975,"note":"我们在生—死之中——兼论列·托尔斯泰的〈伊凡·伊里奇之死〉"},"a07":{"time":"2001 年发表","chars":2852,"note":"犹太哲学：一种命定的宗教哲学——评〈现代犹太哲学〉"},"a06":{"time":"2000 年发表","chars":3618,"note":"这是道路，而不是作品"},"a05":{"time":"2000 年发表","chars":3889,"note":"学术与语言"},"a04":{"time":"1999 年发表","chars":12531,"note":"如何理解上帝：从证明到相遇？——从托马斯到别尔嘉耶夫"},"a03":{"time":"1999 年发表","chars":450,"note":"反思和怀疑：科学的真正品质"},"a02":{"time":"1999 年发表","chars":14662,"note":"真理的本质与本质的真理——论海德格尔的真理观"},"a01":{"time":"1997 年发表","chars":13011,"note":"论“是”"}}</script>
+<script id="catalogData" type="application/json">
+[["b01","时间与永恒——论海德格尔哲学中的时间问题","图书",["生命、时间与意义","存在与第一哲学","哲学方法与思想史"],"专题精读",["第一章 问题的提出","第二章 在世——现象学的剩余者","第三章 整体存在的时间性","第四章 时间的时间性解释","第五章 克服与经受形而上学","附录一 真理的本质与本质的真理"],"从海德格尔重提存在问题出发，区分钟表所测量的时间与人的生存时间性，追问时间何以关系到存在的理解。"],["b02","真理与自由：康德哲学的存在论阐释","图书",["自由与伦理","存在与第一哲学","哲学方法与思想史"],"专题精读",["图书在版编目（CIP）数据","序“纯粹哲学丛书”","第一章 真理的尝试与自由的缺失","第二章 形而上学的任务与存在论问题","第三章 作为存在论的超验感性论","第四章 逻辑学与存在论"],"通过重读康德的感性论、范畴、图式与二律背反，说明真理如何可能，并追问自由在这套论证中的地位。"],["b03","宗教与哲学的相遇——奥古斯丁与托马斯·阿奎那的基督教哲学研究","图书",["宗教与信仰"],"专题精读",["从纯粹的学问到真实的事物——“纯粹哲学丛书”改版序","序“纯粹哲学丛书”","上篇 信仰的哲学化与哲学的神圣化","中篇 奥古斯丁的基督教哲学","下篇 托马斯·阿奎那的证明之路","后记"],"比较奥古斯丁与托马斯·阿奎那的哲学道路，从心灵、信仰与理性切入，讨论上帝、灵魂和存在者的本质。"],["b04","站在未来的立场上","图书",["权利、国家与社会","文化、教育与文明"],"入门",["自序","第一编 哲学的返乡之旅","第二编 自由与秩序","第三编 多元的前提","第四编 权利的根据"],"从哲学的返乡、自由与秩序、多元的前提、权利的根据四条线索，讨论如何以未来的可能性理解当下。"],["b05","摆渡在有—无之间的哲学：第一哲学问题研究","图书",["存在与第一哲学"],"专题精读",["序言","上篇 思想现场","导论 哲学是什么？","第一章 思想的区分：从概念思想到本原思想","第二章 世界的界限：数理科学的限度与人文—信仰的空间","第三章 存在方式的区分：是与是什么"],"沿西方第一哲学的问题追踪「是」「存在者」与本质，比较亚里士多德、托马斯等人如何理解存在与真理。"],["b06","权利的形而上学","图书",["权利、国家与社会","存在与第一哲学"],"专题精读",["序言","上篇 理论篇：权利原则与现代国家","第一章 我们需要一种权利形而上学","第二章 从自由到权利——对现代性社会原则体系的阐明","第三章 国家的伦理基础及其界限——对契约论与整体论的修正","第四章 国家与宗教——国家的伦理使命与宗教需求"],"由自由追问权利的根据，梳理契约论及相关思想，再讨论人权、民族共治与永久和平。"],["a01","论“是”","论文",["存在与第一哲学"],"专题精读",[],""],["a02","真理的本质与本质的真理——论海德格尔的真理观","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",["一、传统真理观的核心：真理的本质就是符合","二、自由与真理","三、本质的真理"],""],["a03","反思和怀疑：科学的真正品质","文章及访谈",["哲学方法与思想史"],"入门",[],""],["a04","如何理解上帝：从证明到相遇？——从托马斯到别尔嘉耶夫","论文",["宗教与信仰"],"进阶",[],""],["a05","学术与语言","文章及访谈",["文化、教育与文明","哲学方法与思想史"],"进阶",[],""],["a06","这是道路而不是作品","文章及访谈",["哲学方法与思想史"],"入门",[],""],["a07","犹太哲学：一种命定的宗教哲学——《现代犹太哲学》","文章及访谈",["宗教与信仰"],"进阶",[],""],["a08","我们在生-死之中——兼论列·托尔斯泰的《伊凡·伊里奇之死》","文章及访谈",["生命、时间与意义"],"入门",["死亡与“真相”","“常人”对死亡的掩盖","应当的生活方式：从死亡理解生活"],""],["a09","科学的限度与人文—信仰的空间","论文",["宗教与信仰","哲学方法与思想史"],"进阶",[],""],["a10","原罪与自由意志──论奥古斯丁的罪-责伦理学","论文",["自由与伦理","宗教与信仰"],"专题精读",["提要"],""],["a11","普遍伦理学的出发点：自由个体还是关系角色","论文",["自由与伦理"],"进阶",[],""],["a12","什么是哲学与为什么要研究哲学史——兼谈中国哲学的合法性","论文",["文化、教育与文明","哲学方法与思想史"],"入门",[],""],["a13","康德对感性论的变革——一种存在论阐释的尝试","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",[],""],["a14","康德哲学与传统人文科学的“出路”","论文",["存在与第一哲学","文化、教育与文明","哲学方法与思想史"],"专题精读",[],""],["a15","论奥古斯丁对时间观的变革——拯救现象与捍卫上帝","论文",["生命、时间与意义","宗教与信仰"],"专题精读",["提要"],""],["a16","康德论自由与权利","论文",["自由与伦理","权利、国家与社会","哲学方法与思想史"],"进阶",[],""],["a17","基督教信仰的内在原则","论文",["宗教与信仰"],"进阶",["提要","一、一神教与绝对性原则","二、原罪信念与个人自由的原则","三、复活信念与历史原则：绝对的未来和历史的终结"],""],["a18","论哲学与宗教的界限","论文",["宗教与信仰","哲学方法与思想史"],"进阶",["作者信息","英文摘要"],""],["a19","基督教与哲学相遇之后——论基督教信仰对哲学的贡献","论文",["宗教与信仰"],"进阶",["一、一神教与绝对性原则","二、原罪信念与个人自由的原则","三、复活信念与历史原则：绝对的未来和历史的终结"],""],["a20","论《存在者与本质》中的形而上学概念","论文",["存在与第一哲学"],"专题精读",["一、本质与存在者、存在","二、本质与复合本体","三、本质与单一本体"],""],["a21","我们是否需要一种权利形而上学 ——论权利的基础与界限","论文",["权利、国家与社会","存在与第一哲学"],"进阶",["完稿信息"],""],["a22","论爱与自由——兼论基督教的普遍之爱","论文",["自由与伦理","宗教与信仰"],"进阶",["提要"],""],["a23","两种正义观与两种立法精神——从西塞罗谈起","论文",["权利、国家与社会"],"进阶",[],""],["a24","“三位一体”与人类的心灵(智)结构——奥古斯丁关于“三位一体学说”的内证道路","论文",["宗教与信仰"],"专题精读",[],""],["a25","主持人手记——爱的追问","文章及访谈",["宗教与信仰"],"入门",[],""],["a26","爱与“第三位格”","文章及访谈",["宗教与信仰"],"进阶",["提要"],""],["a27","人权与社会正义——从《另一个“奇迹”：南非经济发展中的低人权成本优势》谈起","文章及访谈",["权利、国家与社会"],"进阶",[],""],["a28","拒绝基督再临的理由——论自由与幸福的虚假对立","文章及访谈",["生命、时间与意义","自由与伦理","宗教与信仰"],"进阶",["提要"],""],["a29","从概念思维到本源思维","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",[],""],["a30","康德论证自由的“知识论进路”——兼论康德文本中关于范畴的起源问题","论文",["自由与伦理","存在与第一哲学","哲学方法与思想史"],"专题精读",["内容提要"],""],["a31","论《纯粹理性批判》如何成为“基础形而上学”","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",[],""],["a32","“纯粹理性批判”与存在论问题——从《纯粹理性批判》如何成为“基础形而上学”谈起","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",["一、作为“基础形而上学”的“纯粹理性批判”","二、先验综合知识如何可能，如何是一个存在论问题"],""],["a33","人权的普遍性根据与实现人权的文化前提","论文",["权利、国家与社会","文化、教育与文明"],"进阶",["一、人权的绝对性与普遍性的根据","二、实现与维护人权的文化前提","三、人权与民族主义的国家理论"],""],["a34","从实践哲学的自由到存在论的自由——从权利到自由","论文",["自由与伦理","权利、国家与社会","存在与第一哲学"],"专题精读",["提要"],"追问如何由权利与实践自由进入存在论层面的自由问题。可与《时间与永恒》附录三互读。"],["a35","何处是我邦——从京剧《文姬归汉》谈起","文章及访谈",["生命、时间与意义"],"入门",["文姬为何选择归汉","“我邦”在文化之中","发扬华夏文化原本的天下主义情怀"],""],["a36","哲学是什么","文章及访谈",["哲学方法与思想史"],"入门",[],"从哲学的问题和方法入手，可作为初次接触黄裕生著作的阅读入口。"],["a37","国家为什么不是缔约方——论霍布斯的国家学说","论文",["权利、国家与社会"],"专题精读",[],""],["a38","质料何以是先验的——论马克斯·舍勒的“质料的价值伦理学”基础","论文",["自由与伦理","存在与第一哲学"],"专题精读",[],""],["a39","社会契约的公式与主权的限度——论卢梭的主权理论","论文",["权利、国家与社会"],"专题精读",["提要","一、强力本身不具有正当性","二、社会契约的“公式”与人的二阶身份","三、多数人表决原则的限度"],""],["a40","德国古典哲学的主题及其与马克思主义的多重关系","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",["一、为什么是古典—经典哲学","二、德国古典哲学的主题与使命","三、德国哲学对普遍自由问题的探讨与马克思的普遍主义人性观","四、德国哲学的历史哲学维度与马克思主义的历史理论"],""],["a41","人类此世的一个绝对希望——论康德有关共和政体与永久和平的思想","论文",["生命、时间与意义","权利、国家与社会","哲学方法与思想史"],"专题精读",["一、类存在者的希望","二、一种最好的政体：共和制","三、一个哲学的千年王国：永久和平"],""],["a42","情感何以是有序的——续论马克斯·舍勒的“质料的价值伦理学”基础","论文",["自由与伦理"],"专题精读",["一、情感的分类：本原的意向性感受活动与本原的价值现象","二、意向性感受活动如何构成非意向性感受活动的基础？","三、感受的质性与深度","四、偏好与价值级序——伦理学的事实基础","五、爱的秩序——伦理学的本原基础"],""],["a43","安倍政权右倾化  日本“价值观外交”的虚伪性","文章及访谈",["权利、国家与社会","文化、教育与文明"],"入门",["日本所谓的“价值观外交”唯一目的只是为了孤立中国","安倍的动作与现代性价值原则南辕北辙","不愿承认并反思自己历史错误的日本，如何能够不在未来重犯同样的错误"],""],["a44","论斯宾诺莎的“实体”说与“人的目的性存在”思想","论文",["存在与第一哲学"],"专题精读",["一、作为实体的神与作为神的实体","二、一与多，或人与神的关系","三、人的目的性存在与善恶问题"],""],["a45","有第三条道路吗——对自由主义和整体主义国家学说的质疑与修正","论文",["自由与伦理","权利、国家与社会"],"进阶",[],""],["a46","在欧洲文化深处重新发现自我——《民主与乌托邦》和东亚政治哲学的未来","文章及访谈",["权利、国家与社会","文化、教育与文明"],"进阶",["遭遇欧洲与发现自我","欧洲影响世界的观念与价值","东亚世界的出路与中国的担当"],""],["a47","论国家与宗教","论文",["权利、国家与社会","宗教与信仰"],"专题精读",["注释与文献"],""],["a48","论主权在民原则下的民族共治原则","论文",["权利、国家与社会"],"专题精读",["注释与文献"],""],["a49","论保守主义的原则及其理论难题","论文",["权利、国家与社会"],"进阶",["何谓保守主义？","自由的保守主义：国家为什么要有道德？","普遍权利即是道德权利：权利既以道德法为根据，又以道德法为界限","“反革命”的超越原则与功利主义原则","“自由的保守主义”的另一条原则：要启蒙，但不要革命","“历史保守主义”原则：历史中有的就应该有，没有的就不应当有"],""],["a50","论卢梭的“自然状态”及其向社会过渡的环节","论文",["权利、国家与社会"],"专题精读",["提要"],""],["a51","论笛卡尔的“普遍怀疑”与存在论的重新奠基","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",[],""],["a52","我们为什么要研究西方哲学——《清华西方哲学研究》创刊辞","讲稿及致辞",["哲学方法与思想史"],"入门",[],""],["a53","一种“情感伦理学”是否可能——论马克斯·舍勒的“情感伦理学”","论文",["自由与伦理"],"专题精读",["一、本原的意向性感受活动与本原的价值现象","二、非意向性感受活动如何奠基在意向性感受活动里？","三、感受的质性与深度","四、伦理学的事实基础：价值级序","五、伦理学的本原基础：爱的秩序","六、进一步的问题：本原理性与本原情感"],""],["a54","普遍之爱与人类的解放——论耶稣与孔子的共同事业","论文",["宗教与信仰","文化、教育与文明"],"进阶",["一 何谓真爱？","二 爱的两个意识维度","三 爱与亲情的限度","四 耶稣与孔子的解放运动：超越种族与血缘亲情"],""],["a55","论华夏文化的本原性及其普遍主义精神","论文",["文化、教育与文明"],"进阶",[],""],["a56","论自由与伦理价值","论文",["自由与伦理"],"进阶",["一、自由与应当","二、自由与可能性","三、自由与善恶——自由之外无善恶","四、自由与伦理—道德法则","五、自由与美德（德性）","结语"],""],["a57","论自由与现代社会的基本原则","论文",["自由与伦理","权利、国家与社会"],"进阶",[],""],["a58","“理性神学”的原则与“美德伦理学”的困境——从“神话神学”的责任危机谈起","论文",["自由与伦理","宗教与信仰"],"专题精读",["一、“神话神学”与责任危机","二、“理性神学”与“美德伦理学”的确立","三、“美德伦理学”的新困境"],""],["a59","“美德伦理学”与古代社会的基本原则","论文",["自由与伦理","权利、国家与社会"],"专题精读",[],""],["a60","理性的理论活动高于实践活动","论文",["生命、时间与意义"],"专题精读",[],""],["a61","论“美德伦理学”的“知识”基础——兼论科学思维的真正确立","论文",["自由与伦理","哲学方法与思想史"],"专题精读",[],""],["a62","跨文化视野中的孔子研究——由彭富春教授《论孔子》一书说起","文章及访谈",["文化、教育与文明"],"进阶",[],""],["a63","论亚里士多德的“自愿理论”及其困境——康德哲学视野下的一个审视","论文",["自由与伦理","哲学方法与思想史"],"专题精读",["注释与文献"],""],["a64","哲学在今天要面对什么问题和哪些经典","讲稿及致辞",["文化、教育与文明","哲学方法与思想史"],"入门",["全球化处境下的问题：多元原则的正当根据何在","自由如何构成文化世界及其多元性的前提","现代社会与古代社会的三大根本区别"],""],["a65","我们的荣幸与期待——在清华大学授予奥特弗里德·赫费博士名誉教授仪式上的致辞","讲稿及致辞",["哲学方法与思想史"],"入门",[],""],["a66","“自由意志”的出场与伦理学基础的更替","论文",["自由与伦理"],"专题精读",[],""],["a67","科学与艺术、宗教的区别、界限何在","文章及访谈",["宗教与信仰","哲学方法与思想史"],"入门",[],""],["a68","莫使百年回归成复古——关于儒家经典重归国民教育的思考","文章及访谈",["文化、教育与文明"],"进阶",["一、传统文化回归国民教育意味着什么?","二、传统文化回归国民教育的必要性究竟是什么？","三、什么样的传统文化应进教材？ 标准是什么？"],""],["a69","閲讀經典的三個境界  序《論語易解》","文章及访谈",["文化、教育与文明"],"入门",["文献信息"],""],["a70","如何给中国文化定位__它有什么样的使命","文章及访谈",["文化、教育与文明"],"入门",["文献信息"],""],["a71","为什么需要权利形而上学——论证权利的两个路径","论文",["权利、国家与社会","存在与第一哲学"],"进阶",[],""],["a72","《论语易解》读后","文章及访谈",["文化、教育与文明"],"入门",[],""],["a73","论意志与法则——卢梭与康德在道德领域的突破","论文",["自由与伦理","哲学方法与思想史"],"专题精读",[],""],["a74","一种基于权利原则之上的政治理论——论洛克的政治哲学","论文",["权利、国家与社会"],"专题精读",[],""],["a75","黑格尔与启蒙研究","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",["青年黑格尔与启蒙","——兼论理论与实践的关系"],""],["a76","德国哲学论证自由的三个向度——论德国哲学在论证自由问题上的贡献","论文",["自由与伦理","哲学方法与思想史"],"专题精读",["一、对自由的发现与“概念核弹”的诞生","二、论证自由的多重维度","三、“薄的自由理论”的局限"],""],["a77","如何理解文明的延續與中斷__從一個説法談起","文章及访谈",["生命、时间与意义","文化、教育与文明"],"进阶",[],""],["a78","讲座提要与对评论的回应","讲稿及致辞",["哲学方法与思想史"],"进阶",[],""],["a79","自由高于自然——我的学术自传","文章及访谈",["生命、时间与意义","自由与伦理"],"入门",["图注"],"作者从个人学术经历回顾自己的哲学问题，适合先读，再进入自由专题。"],["a80","不幸、解放与自由之爱——论西蒙娜·薇依关于不幸的思考","论文",["生命、时间与意义","自由与伦理"],"进阶",[],""],["a81","在清华首届基础文科博士后夏令营开营仪式上的致辞","讲稿及致辞",["文化、教育与文明"],"入门",[],""],["a82","论自由、差异与人的社会性存在","论文",["自由与伦理","权利、国家与社会"],"进阶",[],"以宽容与差异为起点，讨论自由如何关联人与自然、社会、理解以及语言。"],["a83","马丁·路德与近代启蒙哲学","论文",["宗教与信仰","文化、教育与文明"],"专题精读",[],""],["a84","学习传统文化与坚守现代原则","文章及访谈",["文化、教育与文明"],"入门",[],""],["a85","何谓现代国家","论文",["权利、国家与社会"],"进阶",[],""],["a86","现代国家的双重身份与未来可能的世界体系的建构原则——一个纯理论的分析与猜想","论文",["权利、国家与社会"],"专题精读",["引言","附论"],""],["a87","重提一个问题：哲学何以是“第一科学”","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",[],""],["a88","守护人类的超越性存在","文章及访谈",["生命、时间与意义"],"入门",["康德之后对形而上学的否定","形而上学被消除之后的哲学","人的超越性存在需要维护与坚守"],""],["a89","我们能够从哪里出发想象全球共同体——自由是唯一的出发点","论文",["自由与伦理","权利、国家与社会"],"进阶",[],""],["a90","康德对希腊理性观的突破——从纯粹概念能力到纯粹实践能力","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",[],""],["a91","哲学不是专业——重申捍卫形而上学","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",["一、哲学与专业","二、哲学与哲学史","三、哲学与时代","四、为什么要捍卫哲学之为形而上学？","五、结语"],""],["a92","论孔子思想的普遍主义精神与超越性维度","论文",["文化、教育与文明"],"进阶",["一、孔子与儒家的关系","二、孔子立教为学的精神：有高于一切权力与利益的绝对原则","三、仁学的诞生：普遍伦理原则的确立与对“普遍自己”的发现","四、仁与孝悌的关系：超越血缘亲情的本相伦理","五、区分君子与小人的新原则：德性本位与突破等级","六、孔颜之乐：生活在别处"],""],["a93","理念与整体——康德如何恢复理念的地位","论文",["存在与第一哲学","哲学方法与思想史"],"专题精读",[],""],["a94","何谓时尚——一个哲学的追问","文章及访谈",["哲学方法与思想史"],"入门",["哲学为何要反思时尚","时尚的时间结构","时尚的社会结构","时尚与身份认同密切相关","作为一种时机的时尚"],""],["a95","“世界哲学”及其面临的可能危险——对纳富信留教授“世界哲学”构想的评论","文章及访谈",["文化、教育与文明","哲学方法与思想史"],"专题精读",[],""],["a96","超处境伦理学如何可能？——论伦理学的两个必要区分","讲稿及致辞",["自由与伦理"],"进阶",["一．本相与角色的区分","二．底线之善与高标之善的区分","三．全球化伦理分歧的可能出路：超处境伦理学","脚注"],""],["a97","重估中国古典思想里的“三论”","论文",["文化、教育与文明"],"进阶",["一．现代性知识系统及其原则","二．半路宇宙论——生生宇宙观的困境","三．天-人合一观的僭越","四．未竟人性论","五． 结语"],""],["a98","论人性的本质与教育的目的——教育评价的双重坐标","论文",["自由与伦理","文化、教育与文明"],"进阶",["一．文化世界与人性本质：人的断裂性存在","二．基于人性的三大教育原则","三．教育评价的双重坐标：目的人坐标与工具人坐标","四．意志美德：自主性的基础","五．理智美德：质疑能力与概念思维能力","六．情感美德——自由情感"],""],["a99","论伦理关系的存在结构及其基础","论文",["自由与伦理"],"专题精读",["脚注"],""]]
+</script>
+<script>
+const q = document.querySelector("#question");
+const answer = document.querySelector("#answer");
+const mainAnswer = answer.innerHTML;
+const result = document.querySelector("#result");
+const status = document.querySelector("#status");
+const evidence = document.querySelector("#evidence");
+let sourceButtons = [];
+let currentDemo = "main";
+let currentPage = "chat";
+let sourceTrigger;
+let freeRemaining = 9;
+const keepPoints = 1;
+const baseBalance = {points:120,questions:0};
+const dailyCheckinPoints = 1;
+const checkinCalendar = new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",dateStyle:"short"});
+let lastCheckinDay;
+const planBalances = [];
+const dayMs = 24*60*60*1000;
+const batchDays = 30;
+const plans = [
+  {id:"week",name:"7 天体验",days:7,price:4.9,questions:30,batches:1,description:"试读一篇文章，用一周时间集中追问。"},
+  {id:"month",name:"包月",days:30,price:19.9,questions:150,batches:1,description:"按 30 天计平均每天 5 次，可在有效期内集中使用。"},
+  {id:"year",name:"学生包年",days:365,price:99,questions:60,batches:12,description:"适合低频、长期阅读。首批立即到账，全年共 720 次。"}
+];
+let selectedPlan;
+const exchangeAmount = document.querySelector("#exchangeAmount");
+const planReview = document.querySelector("#planReview");
+
+const DEMO_SOURCES = [
+ {
+  "title": "《真理与自由：康德哲学的存在论阐释》",
+  "location": "江苏人民出版社，2002 年版 · 引言 · 印刷第 1 页，PDF 第 17 页；Markdown 第 280 行",
+  "quote": "而自由之为自由就在于它是自律的，即自己给出自己的法则。",
+  "note": "作者借对必然的认识与自律的区分，追问自由的根据。",
+  "meta": "图书 · 2023 年版"
+ },
+ {
+  "title": "《中国文化的普遍主义精神与普遍主义使命——专访黄裕生教授》",
+  "location": "黄裕生答语 · 引文 P105，相关论述 P113、P173",
+  "quote": "简单说，是一个自主自决的自己。这样的自己就是一个自由的自己，一个自由者。",
+  "note": "P105 区分角色与自主自决的自己，P113 和 P173 将自主决断、相互承认连到责任与权利。P 号为文稿段落定位。",
+  "meta": "访谈 · 文稿段落定位"
+ },
+ {
+  "title": "《何谓现代国家？现代国家又有何种根本责任？》",
+  "location": "作者正文 · 引文 P158，上下文 P157–P159；Markdown 第 229 行",
+  "quote": "国家主权的来源本身要求国家主权接受限制，那就是不得损害、侵犯其成员个体那些不可让渡的自由与安全。",
+  "note": "P157 提出如何让国家忠于所受委托的问题，P158 以分权回应，P159 说明制度制约的理由。",
+  "meta": "论文 · 2022 年发表"
+ },
+ {
+  "title": "《论自由、差异与人的社会性存在》",
+  "location": "第二节「差异与自由」· Markdown 第 53 行",
+  "quote": "在自然与作为其最高产物的人之间存在着断裂：人以来自自然的方式跳出了自然，他能够（有能力）否定、突破自然对他的规定",
+  "note": "同一段把断裂放在自然与作为自然产物的人之间，并以反思和筹划差异说明这种自由。行号定位到所用转写稿。",
+  "meta": "论文 · 2022 年发表"
+ },
+ {
+  "title": "《真理与自由：康德哲学的存在论阐释》",
+  "location": "江苏人民出版社，2002 年版 · 第二章 · 印刷第 87 页（PDF 第 103 页）；Markdown 第 757 行",
+  "quote": "从消极角度说，人的自由就在于他能摆脱现象界的必然，中止这种必然。但人的自由并不仅仅在于他能抽身或摆脱，更在于他能从自己开始，构造自身同一物，从而给出必然性的关系系列。",
+  "note": "本段从理性存在者的角度讨论必然性的条件与自由。正文中的团队例子属于综合解读。",
+  "meta": "图书 · 2023 年版"
+ },
+ {
+  "title": "《论自由、差异与人的社会性存在》",
+  "location": "第五节「自由与语言」· Markdown 第 149 行",
+  "quote": "这也是一条在连续性中完成断裂又在断裂中保持着连续性的道路。",
+  "note": "该段讨论文字如何保存经验，从而使长时段积累和历史突破成为可能。行号定位到所用转写稿。",
+  "meta": "论文 · 2022 年发表"
+ }
+];
+let sources = DEMO_SOURCES.slice();
+const demoQuestions = {
+  main:"如何理解自由？请综合黄裕生的著作与文章，引用原文回答。",
+  follow:"自由与责任有什么关系？",
+  rupture:"自由与断裂的关系"
+};
+const demoSources = {main:[0,1,2],follow:[0,1],rupture:[3,4,5]};
+const contactHints = {
+  funding:"可说明希望支持的公益工作，或想了解的阶段计划。",
+  project:"可说明希望参与的事项，例如文稿整理、出版合作或哲学共读。",
+  volunteer:"可说明感兴趣的工作和可投入的时间。",
+  correction:"请注明作品、版本和页码或段落，并指出需要核对的引文。",
+  feedback:"请说明遇到的情况和你期望的体验。"
+};
+const books = [
+  {work:"b02",title:"《真理与自由》",focus:"康德哲学的存在论阐释",mark:"自由",color:"#315b48",price:68},
+  {work:"b01",title:"《时间与永恒》",focus:"海德格尔哲学中的时间问题",mark:"时间",color:"#424e60",price:76},
+  {work:"b03",title:"《宗教与哲学的相遇》",focus:"奥古斯丁与托马斯·阿奎那",mark:"信仰",color:"#795743",price:88}
+];
+const quantity = books.map(() => 0);
+const catalogMeta = JSON.parse(document.querySelector("#catalogMeta").textContent);
+const works = JSON.parse(document.querySelector("#catalogData").textContent).map(
+  ([id,title,kind,themes,level,headings,summary]) => ({id,title,kind,themes,level,headings,summary})
+);
+const worksById = new Map(works.map(work => [work.id,work]));
+const routes = {
+  firstReadingWorks:["a79","a36","b04"],
+  thematicReadingWorks:["a82","b02","a34"]
+};
+const readingIntroductions = {
+  a79:[
+    "这篇学术自传从福建故乡和童年记忆写起。山林中明暗的边界、日常生活里逐渐消失的事物，都让黄裕生后来重新意识到，熟悉的世界仍有许多未被理解之处。他用这些回忆说明，对本原、绝对与整体的追问，如何从具体经验中慢慢长出来。读者也能看到，一种哲学兴趣往往早在掌握学术术语之前就已萌发。",
+    "文章转到厦门大学的求学经历后，黄裕生回忆了自己怎样读到康德对时间与空间的讨论，又怎样把这些问题同物理课上的相对论联系起来。这段经历可与《时间与永恒》对读。文中还交代了《权利的形而上学》的写作来由，让人看到他如何把童年形成的困惑，逐步转化为对权利根据的追问。",
+    "初读可先看第一节的童年经验，再看第二节怎样写读康德，最后选读第四节关于权利的回顾。读完可以问自己：作者记住了哪些遭遇，又怎样把它们转成可以反复论证的问题？接着读本路线的《哲学是什么》，就能把自传里的问题意识同他对哲学方法的说明放在一起。"
+  ],
+  a36:[
+    "黄裕生从「哲学是什么」这个看似熟悉的问题切入，把哲学理解为一种在「有」与「无」之间的摆渡。它会考察已经显现的事物，也会追问那些让事物得以显现、却很难直接当成对象来认识的条件。这里的「无」宜放在文中对本原的追问里理解。读者可以先留意：作者为什么认为，只在熟悉的事物和现有知识中寻找答案，还不足以触及哲学的问题？",
+    "文章又用返乡与未来两种方向来说明哲学的意义。追问本原使人回头审视自己已经接受的身份、习惯和判断。从未来反观当下，则让人看到现实还有其他可能。黄裕生把这种理解落实到「成己」与自由上，讨论一个人如何成为能够自己判断、并承担判断后果的人。这样读，文章谈的不只是哲学学科的范围，也涉及哲学怎样进入个人生活。",
+    "建议先读摘要和第四节，抓住「有与无」「本原」「成己」三个词，再回看前面各节如何推导。读完可以用自己的话说清楚一个例子：什么情况下，你明白了一件事如何运转，又开始追问它凭什么有理由如此运转？之后可选读《摆渡在有—无之间的哲学》的导论。"
+  ],
+  b04:[
+    "这是一本由对话、评论和质疑性文章组成的文集。黄裕生在自序里把哲学写成一场返乡之旅：人可以暂时把身上的各种关系角色放到一边，追问自己如何判断、如何与他人相遇。对初读者来说，这篇自序提供了一个具体的读法，就是先问一篇文章在回应谁、在面对什么问题，再看作者如何把现实争论引回哲学的基础。",
+    "全书四编依次讨论哲学的返乡之旅、自由与秩序、多元的前提、权利的根据。「站在未来的立场上」可以读作对当下的一种追问：既有的做法有其历史来路，但未来可能出现的生活方式，也能成为反思它的理由。文集因此适合选读。关心个人选择，可以从自序进入。关心人与人能否在差异中共同生活，可以接着读「自由与秩序」与「多元的前提」。",
+    "建议先读自序，再从第二编挑一篇与你当下困惑有关的文章。每读一篇，分别记下讨论发生的场合、作者针对的说法，以及他给出了什么理由。这样就能把文集里的不同场景串起来。若其中关于秩序和权利的问题值得继续追，再转入《权利的形而上学》的理论篇。"
+  ],
+  a82:[
+    "这篇论文从宽容与差异谈起，追问一个人为什么能够与他人不同，也为什么能够与从前的自己不同。黄裕生在实践与存在论两个层面分别展开论证：在共同生活中，宽容使差异有存在的空间；在追问差异何以发生时，自由又成为更根本的条件。论文由此讨论人如何突破本能或既有经历的规定，面对可以重新开始的生活。",
+    "后面的几节把自由接到社会、理解和语言上。人能设身处地理解别人，意味着他有能力暂时离开自己原先的位置，考虑另一种可能。相互理解让承认、信任与合作成为可能。到了文字与历史的部分，作者又讨论了经验如何跨代积累，以及后人如何在继承中选择、修正和突破。这样，文章从一个人的决定一路问到社会怎样形成、历史怎样延续。",
+    "专题阅读可先看第一、二节，区分宽容差异的实践条件与自由使差异成为可能的哲学解释。再读第四、五节，想想当一种惯例被改变时，参与者继承了哪些经验，又在哪一步给出了新的理由。读完适合对照《真理与自由》对必然性的讨论，或直接回到问答台的「自由与断裂」示例核对出处。"
+  ],
+  b02:[
+    "《真理与自由》围绕康德哲学提出一个贯穿全书的问题：认识怎样获得普遍有效性，人的自由又怎样能够成立？黄裕生从存在论角度重读《纯粹理性批判》，依次讨论感性、时空、范畴和图式等问题。把这些内容放在同一条线索里看，可以理解他为什么从认识的条件出发，逐渐把读者引到必然性与自由的关系上。",
+    "全书的难点在于，日常说的行动选择和康德要处理的自由问题属于不同层次。比如，我们可以根据经验解释某个行动为什么发生，同时还可以追问，一个理性存在者从什么根据出发认可自己的行动。黄裕生在第二章讨论了自由的两面，一方面是摆脱或中止既有必然性，另一方面是从自身开始。第九章则把这条问题线放回二律背反，检视自由与自然因果性的关系。",
+    "建议先读引言、第二章关于自由的段落，再进第九章。遇到「自在」「现象」「必然性」等词，先确认它们各自在回答什么问题，然后再补读中间章节。也可以与本专题的《论自由、差异与人的社会性存在》对照：专著在康德的哲学框架中追问自由的根据，论文则沿着另一条论证线，展示自由怎样关联理解、语言与共同生活。"
+  ],
+  a34:[
+    "这篇论文把讨论分成两层。前面主要谈实践领域中的自由，追问为什么人能够确立具有普遍约束力的道德法则，以及这种能力怎样关系到共同生活与权利。后面进入存在论层面，进一步问人何以能够有不同于因果必然性的存在方式。阅读标题时，可以把两个问题并列起来：权利怎样以自由为根据，自由本身又怎样才能得到说明？",
+    "作者把能够跳出既有的因果规定，同人能够作出决定并承担它联系起来。这里的论证既涉及个人行动，也涉及其他人何以可以被当作能够回应理由、承担责任的人。文章前半的价值在于，让我们沿着这样的实际问题进入抽象讨论。到第五节时，作者明确转向存在论，重新检视实践讨论已经使用的自由概念，追问它所预设的东西。",
+    "初读专题可以先看提要，再分别读第一节和第五节。每读一段，试着在旁边标记：这一段是在谈权利和道德法则的根据，还是在说明自由者如何可能？两个层次厘清后，可以和《真理与自由》第二章对读，辨认两份文本如何处理自然必然性，再回到《权利的形而上学》，看自由怎样支撑共同生活的原则。"
+  ]
+};
+const monthlyViews = {
+  begin:"《真理与自由》第二章提供一条思路：除了中止既有的做法，还可以追问，人能否从自己能够说明的理由开启新的行动。",
+  continuity:"《论自由、差异与人的社会性存在》第五节从文字与传承谈起：先有可继承的经验，后有重新理解和突破的机会。改变因此也可能发生在积累之中。"
+};
+const catalogQuery = document.querySelector("#catalogQuery");
+const catalogKind = document.querySelector("#catalogKind");
+const catalogTheme = document.querySelector("#catalogTheme");
+const catalogLevel = document.querySelector("#catalogLevel");
+const catalogEntries = document.querySelector("#catalogEntries");
+const historyEntries = [];
+
+for (const theme of new Set(works.flatMap(work => work.themes))) {
+  catalogTheme.add(new Option(theme,theme));
+}
+
+function renderCatalog() {
+  const search = catalogQuery.value.trim().toLowerCase();
+  const matches = works.filter(work =>
+    (!search || [work.title,...work.themes,...work.headings,work.summary].join(" ").toLowerCase().includes(search)) &&
+    (!catalogKind.value || work.kind === catalogKind.value) &&
+    (!catalogTheme.value || work.themes.includes(catalogTheme.value)) &&
+    (!catalogLevel.value || work.level === catalogLevel.value)
+  );
+  document.querySelector("#catalogCount").textContent = matches.length
+    ? "显示 "+matches.length+" 项，共 "+works.length+" 项"
+    : "没有符合条件的作品。可以换关键词或调整筛选。";
+  catalogEntries.replaceChildren(...matches.map(work => {
+    const entry = document.createElement("details");
+    entry.className = "catalog-item";
+    const title = document.createElement("summary");
+    title.textContent = "《"+work.title+"》";
+    const level = document.createElement("span");
+    level.className = "tag";
+    level.textContent = work.level;
+    title.append(level);
+    const context = document.createElement("p");
+    context.className = "muted";
+    const meta = catalogMeta[work.id] || {};
+    context.textContent = [work.kind,work.level,meta.time,meta.chars ? meta.chars.toLocaleString() + " 字" : "",...work.themes].filter(Boolean).join(" · ");
+    entry.append(title,context);
+    if (work.summary || !work.headings.length) {
+      const description = document.createElement("p");
+      description.textContent = work.summary || (meta.note ? meta.note + " · " + (meta.chars || 0).toLocaleString() + " 字" : "现有资料只提供题名，简介待补。");
+      entry.append(description);
+    }
+    if (work.headings.length) {
+      const hint = document.createElement("p");
+      hint.className = "muted";
+      hint.textContent = "章节目次节选";
+      const list = document.createElement("ul");
+      for (const heading of work.headings) {
+        const item = document.createElement("li");
+        item.textContent = heading;
+        list.append(item);
+      }
+      entry.append(hint,list);
+    }
+    return entry;
+  }));
+}
+
+function openCatalog(theme) {
+  catalogTheme.value = theme;
+  catalogQuery.value = catalogKind.value = catalogLevel.value = "";
+  renderCatalog();
+  showPage("works-catalog");
+}
+
+for (const [container,ids] of Object.entries(routes)) {
+  const list = document.querySelector("#"+container);
+  for (const id of ids) {
+    const work = worksById.get(id);
+    const entry = document.createElement("details");
+    entry.className = "panel route-work";
+    const title = document.createElement("summary");
+    title.textContent = "《"+work.title+"》";
+    const level = document.createElement("span");
+    level.className = "tag";
+    level.textContent = work.level;
+    title.append(level);
+    entry.append(title);
+    for (const paragraph of readingIntroductions[id]) {
+      const copy = document.createElement("p");
+      copy.textContent = paragraph;
+      entry.append(copy);
+    }
+    list.append(entry);
+  }
+}
+
+const libraryPages = new Set(["first-reading","thematic-reading","works-catalog"]);
+function showPage(id, updateUrl = true) {
+  renderBalances();
+  for (const section of document.querySelectorAll("[data-screen]")) section.hidden = section.id !== id;
+  for (const button of document.querySelectorAll("[data-page]")) {
+    if (button.dataset.page === id) button.setAttribute("aria-current","page");
+    else if (button.dataset.page === "library" && button.closest("nav") && libraryPages.has(id)) button.setAttribute("aria-current","location");
+    else button.removeAttribute("aria-current");
+  }
+  if (currentPage !== id) {
+    const heading = document.querySelector("#"+id+" h1");
+    heading.tabIndex = -1;
+    heading.focus({preventScroll:true});
+    window.scrollTo(0,0);
+  }
+  currentPage = id;
+  if (updateUrl && location.hash !== "#"+id) history.pushState(null,"","#"+id);
+}
+
+function restorePage() {
+  const id = location.hash.slice(1);
+  const page = document.getElementById(id);
+  showPage(page?.hasAttribute("data-screen") ? id : "chat",false);
+}
+window.addEventListener("popstate",restorePage);
+
+function closeSource(restoreFocus = false) {
+  evidence.hidden = true;
+  sourceButtons.forEach(button => button.setAttribute("aria-expanded","false"));
+  if (restoreFocus) sourceTrigger?.focus();
+  sourceTrigger = undefined;
+}
+
+function recordCredit(message) {
+  const entry = document.createElement("li");
+  entry.textContent = message;
+  document.querySelector("#creditLog").prepend(entry);
+  renderBalances();
+}
+
+function getBalances() {
+  const now = Date.now();
+  const active = planBalances.filter(wallet => wallet.expires > now);
+  for (const wallet of active) {
+    const batch = Math.min(wallet.plan.batches-1,Math.floor((now-wallet.started)/(batchDays*dayMs)));
+    if (batch > wallet.batch) {
+      wallet.batch = batch;
+      wallet.questions = wallet.plan.questions;
+    }
+    wallet.batchEnds = wallet.batch+1 < wallet.plan.batches
+      ? wallet.started+(wallet.batch+1)*batchDays*dayMs
+      : wallet.expires;
+  }
+  active.sort((a,b) => a.batchEnds-b.batchEnds);
+  const member = active.reduce((total,wallet) => total+wallet.questions,0);
+  return {active,member,points:baseBalance.points,questions:member+baseBalance.questions,maxExchange:baseBalance.points-keepPoints};
+}
+
+function previewExchange(balance = getBalances()) {
+  const amount = exchangeAmount.valueAsNumber;
+  const valid = Number.isInteger(amount) && amount >= 1 && amount <= balance.maxExchange;
+  document.querySelector("#exchange").disabled = !valid;
+  document.querySelector("#exchangePreview").textContent = valid
+    ? "可换 "+amount+" 次问答，兑换后剩 "+(balance.points-amount)+" 积分。"
+    : balance.maxExchange === 0
+      ? "已只剩 1 个保留积分。获得新积分后可以继续兑换。"
+      : "请输入 1 至 "+balance.maxExchange+" 之间的整数。";
+}
+
+function formatExpiry(timestamp) {
+  return new Intl.DateTimeFormat("zh-CN",{
+    timeZone:"Asia/Shanghai",year:"numeric",month:"long",day:"numeric",hour:"2-digit",minute:"2-digit"
+  }).format(timestamp);
+}
+
+function renderBalances() {
+  const balance = getBalances();
+  renderCheckin();
+  document.querySelectorAll("[data-points]").forEach(node => node.textContent = balance.points);
+  document.querySelectorAll("[data-quota]").forEach(node => node.textContent = freeRemaining + balance.questions);
+  document.querySelectorAll("[data-free]").forEach(node => node.textContent = freeRemaining);
+  document.querySelectorAll("[data-member]").forEach(node => node.textContent = balance.member);
+  document.querySelectorAll("[data-redeemed]").forEach(node => node.textContent = baseBalance.questions);
+  document.querySelector("#freeRemaining").textContent = freeRemaining;
+  const extraQuota = document.querySelector("#extraQuota");
+  extraQuota.hidden = balance.questions === 0;
+  extraQuota.textContent = " · 会员及兑换余 "+balance.questions+" 次";
+  document.querySelector("#exchangeMax").textContent = balance.maxExchange;
+  exchangeAmount.max = balance.maxExchange;
+  exchangeAmount.disabled = balance.maxExchange === 0;
+  document.querySelector("#maxExchange").disabled = balance.maxExchange === 0;
+  previewExchange(balance);
+  document.querySelector("#memberUsage").hidden = balance.active.length === 0;
+  document.querySelector("#memberDemo").disabled = balance.member === 0;
+  document.querySelector("#activePlans").replaceChildren(...balance.active.map(wallet => {
+    const entry = document.createElement("li");
+    const term = wallet.batch+1 < wallet.plan.batches
+      ? "下次发放 "+formatExpiry(wallet.batchEnds)
+      : "到期 "+formatExpiry(wallet.expires);
+    entry.textContent = wallet.plan.name+" · 第 "+(wallet.batch+1)+"/"+wallet.plan.batches+" 批 · 本批余 "+wallet.questions+" 次 · "+term+"（北京时间）";
+    return entry;
+  }));
+}
+
+function planAllowance(plan) {
+  return plan.batches === 1 ? plan.questions+" 次" : "每批 "+plan.questions+" 次，共 "+plan.batches+" 批";
+}
+
+function planTerm(plan) {
+  return plan.batches === 1 ? "一次到账 · "+plan.days+" 天" : "每 30 天发放 · "+plan.days+" 天";
+}
+
+document.querySelector("#planCards").innerHTML = plans.map(plan =>
+  '<article class="card plan-card'+(plan.id==="year"?" feature":"")+'"><h3>'+plan.name+'</h3><p class="plan-price">¥'+plan.price+'</p><p><strong>'+planAllowance(plan)+'</strong></p><p class="muted">'+plan.description+'</p><button class="button'+(plan.id==="year"?" primary":"")+'" data-plan="'+plan.id+'" type="button" aria-label="选择'+plan.name+'方案">选择套餐</button></article>'
+).join("");
+document.querySelector("#planCompare").innerHTML = plans.map(plan =>
+  '<tr><th scope="row">'+plan.name+'</th><td>¥'+plan.price+'</td><td>'+planAllowance(plan)+'</td><td>'+planTerm(plan)+'</td></tr>'
+).join("");
+const [,monthlyPlan,annualPlan] = plans;
+document.querySelector("#averageYearPrice").textContent = "¥"+(annualPlan.price/annualPlan.batches).toFixed(2);
+document.querySelector("#annualSaving").textContent = "¥"+(monthlyPlan.price*annualPlan.batches-annualPlan.price).toFixed(2);
+
+function showContactHint() {
+  const topic = document.querySelector("#topic");
+  document.querySelector("#contactHint").textContent = contactHints[topic.value];
+  document.querySelector("#contactDraft").hidden = true;
+}
+
+document.querySelector("#books").innerHTML = books.map((book,index) =>
+  '<article class="card book"><div class="spine" aria-hidden="true" style="--cover:'+book.color+'">'+book.mark+'</div><div><h2>'+book.title+'</h2><p>'+book.focus+'</p><p class="book-summary">'+worksById.get(book.work).summary+'</p><div class="row"><strong>¥'+book.price+'</strong><button class="button" type="button" data-book="'+index+'" data-change="1" aria-label="将'+book.title+'加入购书清单">加入清单</button></div></div></article>'
+).join("");
+
+function cartInfo() {
+  const entries = books.map((book,index) => ({book,index,amount:quantity[index]})).filter(entry => entry.amount);
+  return {
+    entries,
+    count:entries.reduce((sum,entry) => sum+entry.amount,0),
+    total:entries.reduce((sum,entry) => sum+entry.amount*entry.book.price,0)
+  };
+}
+
+function renderCart(focusIndex, change) {
+  const {entries,count,total} = cartInfo();
+  document.querySelector("#navCount").textContent = count ? "（"+count+"）" : "";
+  document.querySelector("#total").textContent = "合计 ¥"+total;
+  document.querySelector("#empty").hidden = count > 0;
+  reviewButton.disabled = !count;
+  cartLines.innerHTML = entries.map(({book,index,amount}) =>
+    '<li class="row"><span>'+book.title+'</span><div><button class="button" type="button" data-cart-step data-book="'+index+'" data-change="-1" aria-label="减少'+book.title+'数量">−</button><span class="qty">'+amount+'</span><button class="button" type="button" data-cart-step data-book="'+index+'" data-change="1" aria-label="增加'+book.title+'数量">＋</button></div></li>'
+  ).join("");
+  if (focusIndex !== undefined) {
+    const target = cartLines.querySelector('[data-book="'+focusIndex+'"][data-change="'+change+'"]');
+    (target || document.querySelector('#books [data-book="'+focusIndex+'"]'))?.focus();
+  }
+}
+
+document.addEventListener("click", event => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  const {page,demo,source,filter,book,change,contact,catalogTheme,perspective,historyIndex,plan} = button.dataset;
+  if (page === "works-catalog") openCatalog("");
+  else if (page) showPage(page);
+  if (plan) {
+    selectedPlan = plans.find(item => item.id === plan);
+    document.querySelector("#planSummary").textContent = selectedPlan.name+" · ¥"+selectedPlan.price+" · "+planAllowance(selectedPlan)+" · "+planTerm(selectedPlan)+"。实际扣款 ¥0。";
+    planReview.hidden = false;
+    document.querySelector("#planStatus").textContent = "";
+    document.querySelector("#activatePlan").focus();
+  }
+  if (button.hasAttribute("data-author-profile")) {
+    showPage("library");
+    const profile = document.querySelector(".author-profile details");
+    profile.open = true;
+    profile.querySelector("summary").focus();
+  }
+  if (demo) showDemo(demo);
+  if (catalogTheme) openCatalog(catalogTheme);
+  if (perspective) {
+    document.querySelector("#monthlyView").textContent = monthlyViews[perspective];
+    document.querySelectorAll("[data-perspective]").forEach(tab => tab.setAttribute("aria-pressed",String(tab === button)));
+  }
+    if (source !== undefined) openSource(Number(source),button);
+  if (contact) {
+    document.querySelector("#topic").value = contact;
+    showContactHint();
+    showPage("contact");
+  }
+  if (filter) {
+    for (const tab of document.querySelectorAll("[data-filter]")) tab.setAttribute("aria-pressed",String(tab === button));
+    for (const card of document.querySelectorAll("[data-supporter]")) card.hidden = filter !== "all" && card.dataset.supporter !== filter;
+  }
+  if (book !== undefined) {
+    const index = Number(book);
+    quantity[index] = Math.max(0,quantity[index]+Number(change));
+    review.hidden = true;
+    renderCart(button.hasAttribute("data-cart-step") ? index : undefined,change);
+    orderStatus.textContent = "购书清单已更新，共 "+cartInfo().count+" 册。";
+  }
+});
+document.querySelector("#new").addEventListener("click", () => {
+  showPage("chat");
+  closeSource();
+  q.value = "";
+  result.hidden = true;
+  document.querySelectorAll("#chat [data-demo]").forEach(button => button.setAttribute("aria-pressed","false"));
+  status.textContent = "也可以点击上方的示例问题，体验问答和引文。";
+  q.focus();
+});
+document.querySelector("#memberDemo").addEventListener("click", () => {
+  q.value = demoQuestions.rupture;
+  submitAnsweredDemo("rupture",true);
+});
+
+for (const control of [catalogQuery,catalogKind,catalogTheme,catalogLevel]) {
+  control.addEventListener(control === catalogQuery ? "input" : "change",renderCatalog);
+}
+function renderCheckin() {
+  const checkin = document.querySelector("#checkin");
+  const claimed = lastCheckinDay === todayISO();
+  checkin.textContent = claimed ? "今日已签到 · +"+dailyCheckinPoints+" 积分" : "每日签到领 "+dailyCheckinPoints+" 积分";
+}
+
+document.querySelector("#userMenu").addEventListener("toggle",renderCheckin);
+renderCatalog();
+restorePage();
+exchangeAmount.addEventListener("input", () => {
+  document.querySelector("#creditStatus").textContent = "";
+  previewExchange();
+});
+document.querySelector("#maxExchange").addEventListener("click", () => {
+  exchangeAmount.value = getBalances().maxExchange;
+  document.querySelector("#creditStatus").textContent = "";
+  previewExchange();
+  exchangeAmount.focus();
+});
+document.querySelector("#cancelPlan").addEventListener("click", () => {
+  document.querySelector('[data-plan="'+selectedPlan.id+'"]').focus();
+  planReview.hidden = true;
+  selectedPlan = undefined;
+});
+document.querySelector("#topic").addEventListener("change",showContactHint);
+document.querySelector("#contactText").addEventListener("input", () => document.querySelector("#contactDraft").hidden = true);
+document.querySelector("#contactForm").addEventListener("submit",event => {
+  event.preventDefault();
+  const draft = document.querySelector("#contactDraft");
+  const text = document.querySelector("#contactText").value.trim();
+  draft.textContent = text ? document.querySelector("#topic").selectedOptions[0].textContent+"\n"+text : "请先写下要沟通的内容。";
+  draft.hidden = false;
+});
+showContactHint();
+reviewButton.addEventListener("click", () => {
+  const {entries,total} = cartInfo();
+  document.querySelector("#orderSummary").textContent = entries.map(({book,amount}) => book.title+" × "+amount).join("、")+"，合计 ¥"+total+"。";
+  review.hidden = false;
+  document.querySelector("#placeOrder").focus();
+});
+document.querySelector("#cancelReview").addEventListener("click", () => {
+  review.hidden = true;
+  reviewButton.focus();
+});
+document.querySelector("#placeOrder").addEventListener("click", () => {
+  const {count,total} = cartInfo();
+  orderStatus.textContent = "演示订单已生成，共 "+count+" 册，演示金额 ¥"+total+"。实际扣款 ¥0。";
+  quantity.fill(0);
+  review.hidden = true;
+  renderCart();
+  document.querySelector("#books button").focus();
+});
+
+/* ==================================================================
+   接入层：本地检索服务 + 使用者隔离
+   页面原有交互（示例预览、额度、套餐、购书、公益）全部保留；
+   自由提问改为走 serve.py，回答卡按 answer-schema 渲染。
+   ================================================================== */
+const API_BASE = "";
+const SHARECODE = new URLSearchParams(location.search).get("sharecode") || "";
+const CODE_KEY = "sixiang.code";
+const TOKEN_KEY = "sixiang.token";
+const IDENT_KEY = "sixiang.identities";
+const MODE_LABEL = {
+  direct:"既有答案 · 直答",
+  general:"跨作品综合解读",
+  retrieval:"原文检索 · 证据卡",
+  llm:"大模型 · 基于语料生成",
+  empty:"未命中"
+};
+
+/* ---- 免密钥大模型（WorkBuddy 云 SDK，前端直连，服务端不代理） ---- */
+const CLOUD_ENDPOINT = "https://sixiang-philosophy.app.workbuddy.host";
+const CLOUD_KEY = "wbpk_4rRSyUgdn3uo4GzMZfpv8d_c7SnMnXXVkjsCey4fFtP4jRmww9QZ7uG";
+const LLM_MODEL = "glm-5.3-flash";
+let cloudClient = null;
+const LLM_SYSTEM = "你是「思想坐标」哲学问答台的回答引擎，严谨阐释黄裕生的思想。" +
+  "只会依据下面提供的语料证据作答，不得编造原文、书名、章节、页码或作者观点。" +
+  "先给一句明确判断，再界定关键概念，重建论证（前提→推理→结论），必要时给出例子或边界。" +
+  "默认 400—800 字，小问题可简答，深度问题可展开。保留作者术语：本相、角色、底线之善、高标之善、断裂、让—存在、自由因、本相与角色。" +
+  "区分原文依据、解释性重构与延伸推论，解释不等于作者赞同。不扮演黄裕生本人，用「按黄裕生的论证」而非「我认为」。" +
+  "若证据不足以支撑结论，如实说明证据范围，不要用通用哲学标签套话。";
+
+function getCloud(){
+  if(cloudClient) return cloudClient;
+  if(typeof WorkBuddyCloud === "undefined" || !WorkBuddyCloud.createWorkBuddyCloud) return null;
+  cloudClient = WorkBuddyCloud.createWorkBuddyCloud({endpoint:CLOUD_ENDPOINT, publishableKey:CLOUD_KEY});
+  return cloudClient;
+}
+
+let currentUser = null;
+let serverState = null;
+let serverReady = false;
+
+const FOLLOW_QUOTE = "正因为我们每个人都有一个自由的自己，因而每个人都能够有所决断、有所坚守、有所担当，所以，我们之间才会建立起各种有义务、责任与正当性的相互性关系，并因而各种社会分工体系以及其他社会关系才是可能的。";
+const FOLLOW_HTML = '<div class="muted">追问样本 · 综合解读</div><h2>自由与责任有什么关系？</h2><p class="lead"><strong>按黄裕生在访谈里的论述，承认一个人能够自主决定，才有理由要求他对自己的承诺负责。</strong></p><p>比如，你答应帮朋友审稿。朋友可以依据你自己作出的承诺来期待你履行。如果情况有变，你可以解释、协商，也要承认自己的决定给对方带来的影响。这对应访谈 P113 对决断、坚守与担当的讨论。<button class="ref" data-source="1" type="button" aria-label="查看访谈出处">2</button></p><p>《真理与自由》把能够理解和利用规律，与能够从自己认可的准则出发行动区分开来。用在这个例子里，自律要求你说明为什么愿意守约，以及情况有变时凭什么请求对方接受。<button class="ref" data-source="0" type="button" aria-label="查看专著出处">1</button></p>';
+
+function escapeHtml(text){
+  return String(text == null ? "" : text).replace(/[&<>"']/g, ch => (
+    {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+}
+
+function timeLabel(iso){
+  if(!iso) return "";
+  const date = new Date(iso);
+  if(Number.isNaN(date.getTime())) return String(iso).slice(0,16);
+  return new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}).format(date);
+}
+
+function todayISO(){
+  const parts = new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Shanghai",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+  return parts;
+}
+
+function newToken(){
+  const bytes = new Uint8Array(32);
+  crypto.getRandomValues(bytes);
+  return [...bytes].map(b => b.toString(16).padStart(2,"0")).join("");
+}
+
+function readCode(){ return sessionStorage.getItem(CODE_KEY) || ""; }
+
+function currentToken(){
+  let token = localStorage.getItem(TOKEN_KEY);
+  if(!token){ token = newToken(); localStorage.setItem(TOKEN_KEY, token); }
+  return token;
+}
+
+function identities(){
+  try{ return JSON.parse(localStorage.getItem(IDENT_KEY) || "[]"); }
+  catch(error){ return []; }
+}
+
+function saveIdentities(list){ localStorage.setItem(IDENT_KEY, JSON.stringify(list)); }
+
+function ensureLocalIdentity(name){
+  const list = identities();
+  const token = currentToken();
+  if(!list.some(item => item.token === token)){
+    list.unshift({token, name: name || "读者"});
+    saveIdentities(list);
+  }
+  return list;
+}
+
+function showGate(onPass){
+  let gate = document.querySelector("#accessGate");
+  if(!gate){
+    gate = document.createElement("div");
+    gate.id = "accessGate";
+    gate.className = "gate";
+    gate.innerHTML = '<div class="gate-card panel"><h2>思想坐标 · 哲学问答台</h2>'
+      + '<p class="muted">演示版 · 语料可公开检索，个人提问记录按浏览器身份隔离。请输入访问口令。</p>'
+      + '<form id="gateForm"><input id="gateCode" type="password" autocomplete="off" placeholder="访问口令" aria-label="访问口令">'
+      + '<button class="button primary" type="submit">进入</button></form>'
+      + '<p class="muted" id="gateMsg"></p></div>';
+    document.body.append(gate);
+    gate.querySelector("#gateForm").addEventListener("submit", async event => {
+      event.preventDefault();
+      const code = gate.querySelector("#gateCode").value.trim();
+      const msg = gate.querySelector("#gateMsg");
+      msg.textContent = "正在验证…";
+      try{
+        const response = await fetch(withShare("/api/verify"),{
+          method:"POST",
+          headers:{"Content-Type":"application/json","X-Access-Code":code},
+          body:"{}"
+        });
+        if(!response.ok) throw new Error("口令不正确，请重试。");
+        sessionStorage.setItem(CODE_KEY, code);
+        gate.remove();
+        onPass();
+      }catch(error){ msg.textContent = error.message; }
+    });
+  }
+  gate.hidden = false;
+  gate.querySelector("#gateCode").focus();
+}
+
+function withShare(path){
+  if(!SHARECODE) return path;
+  return path + (path.includes("?") ? "&" : "?") + "sharecode=" + encodeURIComponent(SHARECODE);
+}
+
+async function api(path, body){
+  const base = {"X-Access-Code":readCode(), "X-Client-Token":currentToken()};
+  const options = body === undefined
+    ? {cache:"no-store", headers:base}
+    : {method:"POST", headers:{...base,"Content-Type":"application/json"}, body:JSON.stringify(body)};
+  const response = await fetch(API_BASE + withShare(path), options);
+  let data = {};
+  try { data = await response.json(); } catch (error) { data = {}; }
+  if(!response.ok){
+    const failure = new Error(data.error || ("请求失败 "+response.status));
+    failure.payload = data;
+    throw failure;
+  }
+  return data;
+}
+
+/* ---------------- 使用者状态 ---------------- */
+
+function applyState(state){
+  if(!state) return;
+  serverState = state;
+  baseBalance.points = state.points;
+  baseBalance.questions = state.redeemed;
+  freeRemaining = state.free;
+  lastCheckinDay = state.checked_in_today ? todayISO() : null;
+  planBalances.length = 0;
+  for(const wallet of state.plans || []){
+    const definition = plans.find(item => item.id === wallet.plan_id) || plans[0];
+    planBalances.push({plan:definition,started:wallet.started,expires:wallet.expires,batch:wallet.batch,questions:wallet.questions});
+  }
+  renderBalances();
+}
+
+function snapshot(){
+  return {
+    points:baseBalance.points,
+    free:freeRemaining,
+    redeemed:baseBalance.questions,
+    last_checkin:lastCheckinDay,
+    plans:planBalances.map(wallet => ({
+      plan_id:wallet.plan.id, started:wallet.started, expires:wallet.expires,
+      batch:wallet.batch, questions:wallet.questions
+    }))
+  };
+}
+
+function hasQuota(){
+  const balance = getBalances();
+  return freeRemaining + balance.questions > 0;
+}
+
+function renderUser(){
+  const name = currentUser?.name || "读者";
+  document.querySelectorAll("[data-user-name]").forEach(node => node.textContent = name);
+  document.querySelectorAll("[data-user-initial]").forEach(node => node.textContent = name.slice(0,1).toUpperCase());
+  const owner = document.querySelector("#historyOwner");
+  if(owner) owner.textContent = currentUser
+    ? name + " 的提问记录 · 按浏览器凭证隔离，其他访问者看不到。"
+    : "未连接检索服务，记录只在本次页面内可见。";
+  document.title = "思想坐标 · " + name;
+}
+
+function setConn(status, detail){
+  const tag = document.querySelector("#connState");
+  const switcher = document.querySelector("#openUserSheet");
+  if(status === "live"){
+    tag.textContent = "已接通公开语料 · " + (serverState ? serverState.corpus || "105" : "105") + " 项作品";
+    tag.style.background = "#dce9dd";
+    if(switcher) switcher.hidden = false;
+  } else if(status === "demo"){
+    tag.textContent = "本地文件预览 · 未连接检索";
+    tag.style.background = "#f2ecdd";
+    if(switcher) switcher.hidden = true;
+  } else {
+    tag.textContent = "检索服务未连接";
+    tag.style.background = "#f4e3e0";
+    if(switcher) switcher.hidden = true;
+  }
+  if(detail) tag.title = detail;
+}
+
+function renderSupporters(names){
+  const grid = document.querySelector("#supporterGrid");
+  if(!grid) return;
+  grid.textContent = "";
+  const list = Array.isArray(names) ? names.filter(x => String(x || "").trim()) : [];
+  if(!list.length){
+    const empty = document.createElement("p");
+    empty.className = "muted";
+    empty.textContent = "公益赞助人名单稍后公示。";
+    grid.appendChild(empty);
+    return;
+  }
+  for(const name of list){
+    const card = document.createElement("article");
+    card.className = "card support";
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = "公益赞助人";
+    const h = document.createElement("h2");
+    h.textContent = String(name);
+    card.appendChild(tag);
+    card.appendChild(h);
+    grid.appendChild(card);
+  }
+}
+async function loadSupporters(){
+  try{
+    const data = await api("/api/config");
+    renderSupporters(data.supporters);
+  }catch(e){
+    renderSupporters([]);
+  }
+}
+
+async function boot(){
+  if(location.protocol === "file:"){
+    setConn("demo","用 serve.py 打开即可自由提问");
+    status.textContent = "当前是本地文件预览，只有示例回答；用 serve.py 启动本地服务后可自由提问。";
+    q.value = demoQuestions.main;
+    renderSources(demoSources.main);
+    return;
+  }
+  if(!readCode()){
+    // 支持链接内嵌口令自动进入，避免手动抄写出错
+    const linkCode = new URLSearchParams(location.search).get("code") || "";
+    if(linkCode){
+      try{
+        const vr = await fetch(withShare("/api/verify"),{
+          method:"POST",
+          headers:{"Content-Type":"application/json","X-Access-Code":linkCode},
+          body:"{}"
+        });
+        if(vr.ok){
+          sessionStorage.setItem(CODE_KEY, linkCode);
+          try{
+            const u = new URL(location.href);
+            u.searchParams.delete("code");
+            history.replaceState(null,"",u.toString());
+          }catch(e){}
+        }else{
+          setConn("error","需要访问口令");
+          status.textContent = "链接中的访问凭证无效，请重新获取进入链接。";
+          showGate(() => boot());
+          return;
+        }
+      }catch(e){
+        setConn("error","需要访问口令");
+        status.textContent = "自动验证失败，请输入口令。";
+        showGate(() => boot());
+        return;
+      }
+    }else{
+      setConn("error","需要访问口令");
+      status.textContent = "请输入访问口令后使用语料检索。";
+      showGate(() => boot());
+      return;
+    }
+  }
+  try{
+    const token = currentToken();
+    const identity = identities().find(item => item.token === token);
+    ensureLocalIdentity(identity?.name || "读者");
+    const data = await api("/api/session",{name:identity?.name || "读者"});
+    currentUser = data.user;
+    serverReady = true;
+    applyState(data.state);
+    historyEntries.length = 0;
+    historyEntries.push(...(data.history || []));
+    renderUser(); renderHistory();
+    setConn("live");
+    loadSupporters();
+    renderSources(demoSources.main);
+    status.textContent = "已接通公开语料 · 引文可回溯到章节、印刷页与 Markdown 行号";
+    const log = document.querySelector("#creditLog");
+    if(log && !log.dataset.booted){
+      log.dataset.booted = "1";
+      const entry = document.createElement("li");
+      entry.textContent = "已连接公开语料 · 105 项作品 · 87 题既有答案 · 当前身份 " + currentUser.name;
+      log.prepend(entry);
+    }
+  }catch(error){
+    setConn("error",error.message);
+    status.textContent = "检索服务未连接：" + error.message + "。示例回答仍可预览。";
+    renderSources(demoSources.main);
+  }
+}
+
+/* ---------------- 引文与回答卡 ---------------- */
+
+function readableLocation(loc){
+  if(!loc) return "";
+  return loc.replace(/⌈[^⌉]*⌉/g,"").replace(/L(\d+)/g,"第 $1 行");
+}
+
+function briefLocation(loc){
+  return readableLocation((loc || "").split(/[;；]/)[0])
+    .split(" · ")
+    .filter(part => part && !/年版|出版社/.test(part))
+    .map(part => part.length > 24 ? part.slice(0,22) + "…" : part)
+    .join(" · ");
+}
+
+function renderSources(indexes){
+  const list = document.querySelector("#sourceList");
+  if(!list) return;
+  closeSource();
+  sourceButtons = [];
+  list.replaceChildren();
+  if(!indexes.length){
+    const hint = document.createElement("p");
+    hint.className = "muted";
+    hint.textContent = "本次回答没有引用原文。";
+    list.append(hint);
+    return;
+  }
+  indexes.forEach((index,position) => {
+    const source = sources[index];
+    if(!source) return;
+    const button = document.createElement("button");
+    button.className = "button";
+    button.type = "button";
+    button.dataset.source = String(index);
+    button.setAttribute("aria-expanded","false");
+    button.textContent = (position + 1) + " · " + source.title;
+    const small = document.createElement("small");
+    small.textContent = [source.meta,briefLocation(source.location)].filter(Boolean).join(" · ");
+    button.append(small);
+    list.append(button);
+  });
+  sourceButtons = [...list.querySelectorAll("[data-source]")];
+}
+
+function openSource(index, trigger){
+  const source = sources[index];
+  if(!source) return;
+  closeSource();
+  sourceTrigger = trigger;
+  const parts = [];
+  const push = (tag,copy) => {
+    if(!copy) return;
+    const element = document.createElement(tag);
+    element.textContent = copy;
+    parts.push(element);
+  };
+  push("strong",source.title);
+  push("p",[source.meta,readableLocation(source.location)].filter(Boolean).join(" · "));
+  push("blockquote",currentDemo === "follow" && index === 1 ? FOLLOW_QUOTE : source.quote);
+  push("p",source.note);
+  const close = document.createElement("button");
+  close.type = "button";
+  close.className = "button";
+  close.textContent = "收起";
+  close.addEventListener("click", () => closeSource(true));
+  evidence.replaceChildren(...parts,close);
+  const button = sourceButtons.find(item => item.dataset.source === String(index));
+  if(button) button.setAttribute("aria-expanded","true");
+  evidence.hidden = false;
+  evidence.focus();
+}
+
+function renderRelated(codes){
+  if(!codes || !codes.length) return;
+  const box = document.createElement("div");
+  box.className = "chips";
+  const label = document.createElement("span");
+  label.className = "muted";
+  label.textContent = "相关作品";
+  box.append(label);
+  for(const code of codes){
+    const work = worksById.get(code);
+    if(!work) continue;
+    const button = document.createElement("button");
+    button.className = "button";
+    button.type = "button";
+    button.dataset.work = code;
+    button.textContent = "《" + work.title + "》";
+    box.append(button);
+  }
+  if(box.children.length > 1) answer.append(box);
+}
+
+function renderFollowups(items){
+  if(!items || !items.length) return;
+  const box = document.createElement("div");
+  box.className = "chips";
+  const label = document.createElement("span");
+  label.className = "muted";
+  label.textContent = "继续追问";
+  box.append(label);
+  for(const text of items){
+    const button = document.createElement("button");
+    button.className = "button";
+    button.type = "button";
+    button.dataset.followup = text;
+    button.textContent = text;
+    box.append(button);
+  }
+  answer.append(box);
+}
+
+
+/* ---- 清洗大模型回答里的 Markdown 标记（保留 [n] 角标与列表序号） ---- */
+function cleanLLMText(text){
+  return String(text||"")
+    .replace(/\*\*(.+?)\*\*/g, "$1")        // **加粗**
+    .replace(/__(.+?)__/g, "$1")
+    .replace(/^#{1,6}\s+/gm, "")              // # 标题
+    .replace(/^\s*[-*]\s+/gm, "· ")           // 无序列表符号改为中文点
+    .replace(/`([^`]+)`/g, "$1")              // 行内代码
+    .replace(/\n{3,}/g, "\n\n");
+}
+
+/* ---- 过滤回答正文里的「参考书目」段（直答/大模型/历史通用） ---- */
+function isRefLine(text){
+  const t = String(text||"").trim();
+  if(!t) return true;
+  // 命中： **参考**：… / 参考：… / 参考原著… 等整段参考书目
+  if(/^\*{0,2}参考\*{0,2}\s*[:：]/.test(t)) return true;
+  if(/^参考\s*[:：]/.test(t)) return true;
+  return false;
+}
+function stripRefParas(html){
+  // 处理 <p>…</p> 段落：整段是参考书目则删除
+  return String(html||"").replace(/<p[^>]*>([\s\S]*?)<\/p>/gi, (full, inner) => {
+    const plain = String(inner||"").replace(/<[^>]+>/g,"").replace(/&nbsp;/g," ").trim();
+    return isRefLine(plain) ? "" : full;
+  });
+}
+
+/* ---- 回答导出：复制文字 / 复制图片（零依赖，原生 Canvas 绘制） ---- */
+/* 导出前清理源数据里残留的 Markdown 标记，避免复制出去带 ** # 等符号 */
+function cleanExportText(text){
+  return String(text || "")
+    .replace(/\*\*(.+?)\*\*/g, "$1")       // 粗体标记
+    .replace(/__(.+?)__/g, "$1")
+    .replace(/^#{1,6}\s+/gm, "")            // 标题井号
+    .replace(/`([^`]+)`/g, "$1")            // 行内代码
+    .replace(/\n{3,}/g, "\n\n");            // 多余空行
+}
+
+function answerSourcesText(){
+  return (sources || []).map((s,i) =>
+    "[" + (i+1) + "] 《" + (s.title || "") + "》 " + (s.location || "") + "\n" + (s.quote || ""));
+}
+
+function answerTextForCopy(){
+  const mode = answer.querySelector(".answer-mode")?.textContent || "回答";
+  const title = answer.querySelector("h2")?.textContent || "";
+  const lead = answer.querySelector(".lead")?.textContent || "";
+  const body = answer.querySelector(".answer-body")?.innerText || "";
+  const cites = answerSourcesText();
+  return [cleanExportText(title), "[" + mode + "]", cleanExportText(lead), cleanExportText(body),
+    cites.length ? "【语料出处】\n" + cites.map(cleanExportText).join("\n\n") : ""]
+    .filter(Boolean).join("\n\n");
+}
+
+function flashCopyButton(button, msg){
+  if(!button) return;
+  const old = button.dataset.origText || button.textContent;
+  button.dataset.origText = old;
+  button.textContent = msg;
+  setTimeout(() => { button.textContent = old; }, 1800);
+}
+
+async function copyAnswerText(button){
+  const text = answerTextForCopy();
+  let ok = false;
+  try{
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      await navigator.clipboard.writeText(text); ok = true;
+    }
+  }catch(e){}
+  if(!ok){
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.append(ta); ta.select();
+    try{ ok = document.execCommand("copy"); }catch(e){}
+    ta.remove();
+  }
+  flashCopyButton(button, ok ? "已复制文字" : "复制失败");
+}
+
+function wrapCanvasText(ctx, text, maxWidth){
+  const out = [];
+  String(text || "").split("\n").forEach(seg => {
+    let cur = "";
+    for(const ch of seg){
+      const test = cur + ch;
+      if(ctx.measureText(test).width > maxWidth && cur){ out.push(cur); cur = ch; }
+      else cur = test;
+    }
+    out.push(cur);
+  });
+  return out;
+}
+
+function buildAnswerCanvas(){
+  const W = 760, PAD = 34, MAX = W - PAD * 2;
+  const measure = document.createElement("canvas").getContext("2d");
+  const family = '"PingFang SC","Microsoft YaHei",sans-serif';
+  const fontBody = "15px " + family;
+  const fontTitle = "bold 23px " + family;
+  const fontSmall = "13px " + family;
+
+  const mode = answer.querySelector(".answer-mode")?.textContent || "回答";
+  const title = cleanExportText(answer.querySelector("h2")?.textContent || "");
+  const lead = cleanExportText(answer.querySelector(".lead")?.textContent || "");
+  const bodyText = cleanExportText(answer.querySelector(".answer-body")?.innerText || "");
+  const cites = answerSourcesText().map(cleanExportText);
+
+  measure.font = fontTitle;
+  const titleLines = wrapCanvasText(measure, title, MAX);
+  measure.font = fontBody;
+  const leadLines = wrapCanvasText(measure, lead, MAX - 20);
+  const bodyLines = wrapCanvasText(measure, bodyText, MAX);
+  measure.font = fontSmall;
+  const citeLines = cites.length ? cites.flatMap(c => wrapCanvasText(measure, c, MAX)) : [];
+
+  const lineH = 26, top = 30;
+  let y = top + 22;
+  const titleTop = y; y += titleLines.length * 34 + 12;
+  const leadTop = y; y += leadLines.length ? (leadLines.length * 24 + 20) : 0;
+  const bodyTop = y; y += bodyLines.length * lineH + 18;
+  const citeTop = y; y += citeLines.length ? (citeLines.length * lineH + 10) : 0;
+  const footTop = y + 26;
+  const H = Math.max(320, footTop + 40);
+
+  const canvas = document.createElement("canvas");
+  canvas.width = W; canvas.height = H;
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, W, H);
+  ctx.strokeStyle = "#d6e2d8"; ctx.lineWidth = 2; ctx.strokeRect(1, 1, W - 2, H - 2);
+  ctx.fillStyle = "#eef4ee"; ctx.fillRect(0, 0, W, 6);
+  const x = PAD;
+
+  ctx.font = fontSmall; ctx.fillStyle = "#6b7c6f";
+  ctx.fillText(mode, x, top);
+
+  ctx.font = fontTitle; ctx.fillStyle = "#1f3329";
+  titleLines.forEach((ln, i) => ctx.fillText(ln, x, titleTop + 26 + i * 34));
+
+  if(leadLines.length){
+    ctx.fillStyle = "#eef4ee";
+    ctx.fillRect(x - 10, leadTop - 6, MAX + 20, leadLines.length * 24 + 12);
+    ctx.font = fontBody; ctx.fillStyle = "#24402f";
+    leadLines.forEach((ln, i) => ctx.fillText(ln, x, leadTop + 16 + i * 24));
+  }
+
+  ctx.font = fontBody; ctx.fillStyle = "#26332b";
+  bodyLines.forEach((ln, i) => ctx.fillText(ln, x, bodyTop + 20 + i * lineH));
+
+  if(citeLines.length){
+    ctx.strokeStyle = "#d6e2d8"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(x, citeTop - 10); ctx.lineTo(W - PAD, citeTop - 10); ctx.stroke();
+    ctx.font = fontSmall; ctx.fillStyle = "#6b7c6f";
+    citeLines.forEach((ln, i) => ctx.fillText(ln, x, citeTop + 14 + i * lineH));
+  }
+
+  ctx.font = fontSmall; ctx.fillStyle = "#8a9a8d";
+  ctx.fillText("思想坐标 · 哲学问答台", x, footTop);
+  return canvas;
+}
+
+async function copyAnswerImage(button){
+  try{
+    const canvas = buildAnswerCanvas();
+    const blob = await new Promise(res => canvas.toBlob(res, "image/png"));
+    if(!blob) throw new Error("生成图片失败");
+    let ok = false;
+    if(navigator.clipboard && window.ClipboardItem && navigator.clipboard.write){
+      try{
+        await navigator.clipboard.write([new ClipboardItem({"image/png": blob})]);
+        ok = true;
+      }catch(e){}
+    }
+    if(!ok){
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "思想坐标-回答.png";
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+      flashCopyButton(button, "图片已下载");
+      return;
+    }
+    flashCopyButton(button, "已复制图片");
+  }catch(e){
+    flashCopyButton(button, "生成图片失败");
+  }
+}
+
+function appendAnswerTools(container){
+  const tools = document.createElement("div");
+  tools.className = "answer-tools";
+  const t = document.createElement("button");
+  t.type = "button"; t.className = "button"; t.textContent = "复制文字";
+  t.addEventListener("click", () => copyAnswerText(t));
+  const i = document.createElement("button");
+  i.type = "button"; i.className = "button"; i.textContent = "复制图片";
+  i.addEventListener("click", () => copyAnswerImage(i));
+  tools.append(t, i);
+  container.append(tools);
+}
+
+function renderCard(card, opts){
+  opts = opts || {};
+  currentDemo = card.demo_key || "search";
+  sources = (card.citations || []).map(item => ({
+    title:item.title, location:item.location, quote:item.quote,
+    note:item.note || "", meta:item.note || ""
+  }));
+  renderSources(sources.map((_,index) => index));
+
+  answer.replaceChildren();
+  const head = document.createElement("div");
+  head.className = "muted answer-mode";
+  head.textContent = MODE_LABEL[card.mode] || "回答";
+  const title = document.createElement("h2");
+  title.textContent = card.question || "回答";
+  const lead = document.createElement("p");
+  lead.className = "lead";
+  const strong = document.createElement("strong");
+  strong.textContent = card.lead || "";
+  lead.append(strong);
+  const body = document.createElement("div");
+  body.className = "answer-body";
+  if(opts.stream){
+    body.innerHTML = '<p class="llm-thinking">正在依据语料证据生成回答…</p>';
+  } else {
+    body.innerHTML = stripRefParas(card.answer_html || "<p>" + escapeHtml(card.answer) + "</p>");
+  }
+  answer.append(head,title,lead,body);
+  appendAnswerTools(answer);
+
+  const trace = card.trace || {};
+  const note = document.createElement("p");
+  note.className = "muted trace";
+  note.textContent = [trace.layer,trace.matched ? "命中：" + trace.matched : "",trace.terms && trace.terms.length ? "检索词：" + trace.terms.join("、") : ""]
+    .filter(Boolean).join(" · ");
+  if(note.textContent) answer.append(note);
+
+  renderRelated(card.related);
+  renderFollowups(card.followups);
+
+  document.querySelectorAll("#chat [data-demo]").forEach(button => button.setAttribute("aria-pressed","false"));
+  result.hidden = false;
+  return body;
+}
+
+/* 把检索到的证据拼成模型上下文：只让模型依据这些原文作答 */
+function buildLLMPrompt(question, card){
+  const cites = (card.citations || []).map((c,i) =>
+    "[" + (i+1) + "] 《" + (c.title || "") + "》 " + (c.location || "") + "：" + (c.quote || ""));
+  const evidence = cites.length
+    ? cites.join("\n")
+    : "（本轮检索未取得具体原文片段，请基于问题作严谨分析，并明确说明证据有限。）";
+  return "读者问题：" + question + "\n\n" +
+    "可用的语料证据（回答须严格依据这些证据，可用 [n] 角标标注出处）：\n" + evidence + "\n\n" +
+    "检索系统给出的初步判断：" + (card.lead || "") + "\n\n" +
+    "请给出严谨、可回溯的回答。";
+}
+
+/* 流式调用大模型；边生成边写入 bodyEl，结束时返回回答与真实 token 用量 */
+async function streamLLM(question, card, bodyEl){
+  const cloud = getCloud();
+  if(!cloud) throw new Error("大模型客户端未就绪");
+  const userPrompt = buildLLMPrompt(question, card);
+  let buffer = "", usage = null;
+  const render = () => {
+    const paras = cleanLLMText(buffer).split("\n").filter(p => p.trim() && !isRefLine(p));
+    bodyEl.innerHTML = paras.map(p => "<p>" + escapeHtml(p) + "</p>").join("")
+      || '<p class="llm-thinking">正在依据语料证据生成回答…</p>';
+  };
+  for await (const chunk of cloud.llm.chat.completions.create({
+    model: LLM_MODEL,
+    messages:[{role:"system",content:LLM_SYSTEM},{role:"user",content:userPrompt}],
+    stream:true,
+    stream_options:{include_usage:true},
+    temperature:0.6,
+  })){
+    const delta = chunk.choices && chunk.choices[0] && chunk.choices[0].delta;
+    if(delta && delta.content){ buffer += delta.content; render(); }
+    if(chunk.usage) usage = chunk.usage;
+  }
+  return {answer:cleanLLMText(buffer).trim(), usage:usage || {}};
+}
+
+/* ---------------- 提问 ---------------- */
+
+async function askServer(text){
+  const question = String(text || "").trim();
+  if(!question){
+    status.textContent = "先写下一个问题。";
+    q.focus();
+    return;
+  }
+  if(!serverReady){
+    status.textContent = "检索服务未连接：请用 serve.py 打开页面，示例回答可直接预览。";
+    return;
+  }
+  if(!hasQuota()){
+    status.textContent = "问答额度已用完，可到「积分与问答额度」领取签到积分或兑换。";
+    return;
+  }
+  const submit = document.querySelector('#ask button[type="submit"]');
+  submit.disabled = true;
+  status.textContent = "正在检索语料并核对出处…";
+  try{
+    const data = await api("/api/ask",{question});
+    q.value = question;
+    const card = data.card;
+    const isDirect = card && card.mode === "direct";
+    const isEmpty = card && card.mode === "empty";
+    applyState(data.state);
+    if(data.record){ historyEntries.unshift(data.record); renderHistory(); }
+    showPage("chat");
+
+    if(isDirect || isEmpty){
+      renderCard(card);
+      status.textContent = data.used
+        ? "既有答案 · 直答 · " + data.used + "扣减 1 次 · " + timeLabel(data.created_at)
+        : "现有语料没有直接讨论，未扣减额度 · " + timeLabel(data.created_at);
+      recordCredit((data.used ? "直答 · " + data.used + " −1 次 · " : "未命中 · 未扣减 · ") + question.slice(0,26));
+    } else {
+      /* 大模型模式：先渲染证据骨架，再流式生成，最后回传 token 用量记账 */
+      const bodyEl = renderCard(card, {stream:true});
+      status.textContent = "大模型正在依据语料生成回答…";
+      let result;
+      try{
+        result = await streamLLM(question, card, bodyEl);
+      }catch(llmErr){
+        renderCard(card); // 模型失败时退回原有证据卡，不丢回答
+        status.textContent = "大模型暂时不可用，已显示原文证据卡：" + (llmErr.message || "未知错误");
+        recordCredit("模型调用失败 · 已退回证据卡 · " + question.slice(0,26));
+        return;
+      }
+      const modeTag = answer.querySelector(".answer-mode");
+      if(modeTag) modeTag.textContent = MODE_LABEL.llm + " · " + (LLM_MODEL);
+      if(result.answer){
+        const u = result.usage || {};
+        try{
+          await api("/api/usage",{
+            id:data.id, model:LLM_MODEL, answer:result.answer,
+            prompt_tokens:u.prompt_tokens || 0,
+            completion_tokens:u.completion_tokens || 0,
+            total_tokens:u.total_tokens || 0,
+          });
+        }catch(recErr){ /* 记账失败不影响回答展示 */ }
+        const used = u.total_tokens || ((u.prompt_tokens||0) + (u.completion_tokens||0));
+        status.textContent = "已生成回答 · 本次消耗 " + used + " tokens · 逐题记账（暂不扣积分） · " + timeLabel(data.created_at);
+        recordCredit("模型生成 · " + used + " tokens · " + question.slice(0,26));
+      } else {
+        renderCard(card);
+        status.textContent = "模型未返回内容，已显示原文证据卡 · " + timeLabel(data.created_at);
+      }
+    }
+  }catch(error){
+    if(error.payload && error.payload.state) applyState(error.payload.state);
+    status.textContent = error.message;
+  }finally{
+    submit.disabled = false;
+  }
+}
+
+function submitAnsweredDemo(demo, useMember = false){
+  q.value = demoQuestions[demo];
+  if(!serverReady){
+    showDemo(demo,false);
+    status.textContent = "已打开示例预览，未消耗问答额度。";
+    return;
+  }
+  askServer(demoQuestions[demo]);
+}
+
+function showDemo(demo, fill = true){
+  showPage("chat");
+  closeSource();
+  currentDemo = demo;
+  if(fill) q.value = demoQuestions[demo];
+  if(demo === "rupture"){
+    answer.replaceChildren(document.querySelector("#ruptureAnswer").content.cloneNode(true));
+  } else if(demo === "follow"){
+    answer.innerHTML = FOLLOW_HTML;
+  } else {
+    answer.innerHTML = mainAnswer;
+  }
+  sources = DEMO_SOURCES.slice();
+  renderSources(demoSources[demo]);
+  document.querySelectorAll("#chat [data-demo]").forEach(button => button.setAttribute("aria-pressed",String(button.dataset.demo === demo)));
+  result.hidden = false;
+  status.textContent = fill ? "已打开示例预览，未消耗问答额度。" : "已打开示例，未消耗问答额度。";
+}
+
+/* ---------------- 历史 ---------------- */
+
+function renderHistory(){
+  const list = document.querySelector("#chatHistory");
+  const empty = document.querySelector("#historyEmpty");
+  if(!list) return;
+  if(empty) empty.hidden = historyEntries.length > 0;
+  list.replaceChildren(...historyEntries.map(record => {
+    const row = document.createElement("li");
+    row.className = "history-item";
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "text-button history-question";
+    button.dataset.historyId = String(record.id);
+    button.textContent = record.question;
+    const meta = document.createElement("div");
+    meta.className = "history-meta";
+    const badge = document.createElement("span");
+    badge.className = "mode-tag";
+    badge.textContent = MODE_LABEL[record.mode] || record.mode;
+    const when = document.createElement("span");
+    when.textContent = timeLabel(record.created_at);
+    meta.append(badge,when);
+    if(record.primary_title){
+      const first = document.createElement("span");
+      first.textContent = "首引 " + record.primary_title;
+      meta.append(first);
+    }
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.className = "text-button history-delete";
+    remove.dataset.historyDelete = String(record.id);
+    remove.textContent = "删除";
+    row.append(button,meta,remove);
+    return row;
+  }));
+  renderRecent();
+}
+
+function renderRecent(){
+  const box = document.querySelector("#recentList");
+  if(!box) return;
+  if(!historyEntries.length){
+    const hint = document.createElement("span");
+    hint.className = "muted";
+    hint.textContent = "还没有提问";
+    box.replaceChildren(hint);
+    return;
+  }
+  box.replaceChildren(...historyEntries.slice(0,4).map(record => {
+    const button = document.createElement("button");
+    button.className = "nav";
+    button.type = "button";
+    button.dataset.historyId = String(record.id);
+    const text = record.question.length > 18 ? record.question.slice(0,18) + "…" : record.question;
+    button.textContent = text;
+    button.title = record.question;
+    return button;
+  }));
+}
+
+async function openHistory(id){
+  if(!serverReady) return;
+  try{
+    const data = await api("/api/history/" + id);
+    q.value = data.item.question;
+    renderCard(data.item.card);
+    showPage("chat");
+    status.textContent = "已打开 " + timeLabel(data.item.created_at) + " 的记录，未消耗额度。";
+  }catch(error){
+    status.textContent = error.message;
+  }
+}
+
+async function deleteHistory(id){
+  if(!serverReady) return;
+  try{
+    const data = await api("/api/history/" + id + "/delete",{});
+    historyEntries.length = 0;
+    historyEntries.push(...(data.history || []));
+    renderHistory();
+    status.textContent = "已删除该条记录。";
+  }catch(error){
+    status.textContent = error.message;
+  }
+}
+
+/* ---------------- 使用者切换 ---------------- */
+
+async function openUserSheet(){
+  const sheet = document.querySelector("#userSheet");
+  if(!sheet) return;
+  sheet.hidden = false;
+  sheet.replaceChildren();
+  const list = ensureLocalIdentity(currentUser?.name || "读者");
+  const hint = document.createElement("p");
+  hint.className = "muted";
+  hint.textContent = "本机身份 · 各自的历史与额度互不可见，不对外公开名单";
+  sheet.append(hint);
+  for(const item of list){
+    const row = document.createElement("div");
+    row.className = "user-row";
+    const isCurrent = item.token === currentToken();
+    if(isCurrent) row.setAttribute("aria-current","true");
+    const info = document.createElement("span");
+    const name = document.createElement("strong");
+    name.textContent = item.name;
+    const detail = document.createElement("small");
+    detail.textContent = isCurrent ? "当前身份" : "本机身份";
+    info.append(name,detail);
+    const action = document.createElement("button");
+    action.className = "button";
+    action.type = "button";
+    action.dataset.switch = item.token;
+    action.textContent = isCurrent ? "当前" : "切换";
+    action.disabled = Boolean(isCurrent);
+    row.append(info,action);
+    sheet.append(row);
+  }
+  {
+    const form = document.createElement("form");
+    form.className = "new-user";
+    const input = document.createElement("input");
+    input.placeholder = "新使用者称呼";
+    input.maxLength = 24;
+    input.required = true;
+    input.setAttribute("aria-label","新使用者称呼");
+    const submit = document.createElement("button");
+    submit.className = "button primary";
+    submit.type = "submit";
+    submit.textContent = "新建";
+    form.append(input,submit);
+    form.addEventListener("submit",event => {
+      event.preventDefault();
+      const name = input.value.trim();
+      if(name) createUser(name);
+    });
+    sheet.append(form);
+  }
+}
+
+async function switchUser(token){
+  try{
+    const item = identities().find(entry => entry.token === token);
+    const data = await api("/api/session",{name:item?.name || "读者"});
+    localStorage.setItem(TOKEN_KEY,token);
+    currentUser = data.user;
+    applyState(data.state);
+    historyEntries.length = 0;
+    historyEntries.push(...(data.history || []));
+    renderUser(); renderHistory();
+    document.querySelector("#userSheet").hidden = true;
+    showPage("history");
+    status.textContent = "已切换到 " + data.user.name + " · " + (data.history || []).length + " 条记录，额度独立。";
+  }catch(error){
+    status.textContent = error.message;
+  }
+}
+
+async function createUser(name){
+  try{
+    const token = newToken();
+    const list = identities();
+    list.unshift({token,name});
+    saveIdentities(list);
+    const data = await api("/api/session",{name});
+    localStorage.setItem(TOKEN_KEY,token);
+    currentUser = data.user;
+    applyState(data.state);
+    historyEntries.length = 0;
+    renderUser(); renderHistory();
+    document.querySelector("#userSheet").hidden = true;
+    showPage("chat");
+    q.value = "";
+    result.hidden = true;
+    status.textContent = "已新建身份 " + name + " · 120 积分 · 9 次免费问答，与其他访问者互不影响。";
+  }catch(error){
+    status.textContent = error.message;
+  }
+}
+
+function focusWork(code){
+  const work = worksById.get(code);
+  if(!work) return;
+  catalogQuery.value = work.title;
+  catalogKind.value = "";
+  catalogTheme.value = "";
+  catalogLevel.value = "";
+  renderCatalog();
+  showPage("works-catalog");
+  const first = catalogEntries.querySelector("details");
+  if(first) first.open = true;
+}
+
+/* ---------------- 事件 ---------------- */
+
+document.addEventListener("click",event => {
+  const target = event.target.closest("[data-history-id],[data-history-delete],[data-work],[data-followup],[data-switch],[data-open-user]");
+  if(!target) return;
+  const data = target.dataset;
+  if(data.historyDelete) deleteHistory(Number(data.historyDelete));
+  else if(data.historyId) openHistory(Number(data.historyId));
+  else if(data.work) focusWork(data.work);
+  else if(data.followup) askServer(data.followup);
+  else if(data.switch) switchUser(data.switch);
+  else if(data.openUser !== undefined) openUserSheet();
+});
+
+const toggleUsers = document.querySelector("#toggleUsers");
+if(toggleUsers){
+  toggleUsers.addEventListener("click",() => {
+    const sheet = document.querySelector("#userSheet");
+    const open = sheet.hidden;
+    sheet.hidden = !open;
+    toggleUsers.setAttribute("aria-expanded",String(open));
+    if(open) openUserSheet();
+  });
+}
+
+const clearHistory = document.querySelector("#clearHistory");
+if(clearHistory){
+  clearHistory.addEventListener("click",async () => {
+    if(!currentUser) return;
+    try{
+      const data = await api("/api/history/clear",{});
+      historyEntries.length = 0;
+      renderHistory();
+      status.textContent = "已清空 " + currentUser.name + " 的全部记录，不影响其他人的历史。";
+    }catch(error){
+      status.textContent = error.message;
+    }
+  });
+}
+
+document.querySelector("#checkin").addEventListener("click",async () => {
+  if(!serverReady){
+    status.textContent = "签到需要连接本地服务。";
+    return;
+  }
+  try{
+    const data = await api("/api/checkin",{});
+    applyState(data.state);
+    recordCredit(data.granted ? "签到 · +1 积分" : "今日已签到");
+    status.textContent = data.granted ? "签到成功，+1 积分。" : "今天已经签到过了。";
+  }catch(error){
+    status.textContent = error.message;
+  }
+});
+
+document.querySelector("#exchangeForm").addEventListener("submit",async event => {
+  event.preventDefault();
+  const amount = exchangeAmount.valueAsNumber;
+  if(!serverReady){
+    status.textContent = "兑换需要连接本地服务。";
+    return;
+  }
+  try{
+    const data = await api("/api/exchange",{points:amount});
+    applyState(data.state);
+    exchangeAmount.value = "1";
+    recordCredit("兑换问答额度 · −" + amount + " 积分，+" + amount + " 次问答");
+    document.querySelector("#creditStatus").textContent = "兑换成功。增加 " + amount + " 次问答。";
+  }catch(error){
+    document.querySelector("#creditStatus").textContent = error.message;
+  }
+});
+
+document.querySelector("#activatePlan").addEventListener("click",async () => {
+  if(!selectedPlan || !serverReady) return;
+  const plan = selectedPlan;
+  try{
+    const data = await api("/api/plan",{plan_id:plan.id});
+    applyState(data.state);
+    selectedPlan = undefined;
+    planReview.hidden = true;
+    recordCredit("演示购买 " + plan.name + " · 首批到账 " + plan.questions + " 次（未扣款）");
+    document.querySelector("#activePlanDetails").open = true;
+    document.querySelector("#planStatus").textContent = plan.name + "演示开通成功，" + plan.questions + " 次额度已到账。演示版不涉及真实支付，实际扣款 ¥0。";
+    document.querySelector("#memberDemo").focus();
+  }catch(error){
+    document.querySelector("#planStatus").textContent = error.message;
+  }
+});
+
+document.querySelector("#ask").addEventListener("submit",event => {
+  event.preventDefault();
+  askServer(q.value);
+});
+
+boot();
+
+</script>
+</body>
+</html>

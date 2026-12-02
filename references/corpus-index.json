@@ -1,0 +1,2512 @@
+{
+ "generated": "2026-11-30",
+ "total": 105,
+ "weights": {
+  "new": 3,
+  "book": 2,
+  "article": 1
+ },
+ "records": [
+  {
+   "code": "a99",
+   "title": "论伦理关系的存在结构及其基础",
+   "category": "new",
+   "weight": 3,
+   "year": "2025",
+   "time_label": "2025（未标具体日期）",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "脚注"
+   ],
+   "summary": "",
+   "chars": 33543,
+   "pack": "corpus-new-four.zip",
+   "member": "2025年新文本/04_论伦理关系的存在结构及其基础_精简版.md",
+   "original_path": "2025年新文本/04_论伦理关系的存在结构及其基础_精简版.md",
+   "library_code": null,
+   "publication": "",
+   "version_note": "精简版"
+  },
+  {
+   "code": "a98",
+   "title": "论人性的本质与教育的目的——教育评价的双重坐标",
+   "category": "new",
+   "weight": 3,
+   "year": "2025",
+   "time_label": "2025（未标具体日期）",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [
+    "一．文化世界与人性本质：人的断裂性存在",
+    "二．基于人性的三大教育原则",
+    "三．教育评价的双重坐标：目的人坐标与工具人坐标",
+    "四．意志美德：自主性的基础",
+    "五．理智美德：质疑能力与概念思维能力",
+    "六．情感美德——自由情感"
+   ],
+   "summary": "",
+   "chars": 25504,
+   "pack": "corpus-new-four.zip",
+   "member": "2025年新文本/03_论人性的本质与教育的目的——教育评价的双重坐标.md",
+   "original_path": "2025年新文本/03_论人性的本质与教育的目的——教育评价的双重坐标.md",
+   "library_code": null,
+   "publication": "",
+   "version_note": "修订与删减版"
+  },
+  {
+   "code": "a97",
+   "title": "重估中国古典思想里的“三论”",
+   "category": "new",
+   "weight": 3,
+   "year": "2025-10-08",
+   "time_label": "2025-10-08",
+   "kind": "论文",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [
+    "一．现代性知识系统及其原则",
+    "二．半路宇宙论——生生宇宙观的困境",
+    "三．天-人合一观的僭越",
+    "四．未竟人性论",
+    "五． 结语"
+   ],
+   "summary": "",
+   "chars": 45745,
+   "pack": "corpus-new-four.zip",
+   "member": "2025年新文本/02_重估中国古典思想里的三论.md",
+   "original_path": "2025年新文本/02_重估中国古典思想里的三论.md",
+   "library_code": null,
+   "publication": "",
+   "version_note": "书稿章节"
+  },
+  {
+   "code": "a96",
+   "title": "超处境伦理学如何可能？——论伦理学的两个必要区分",
+   "category": "new",
+   "weight": 3,
+   "year": "2025",
+   "time_label": "2025（未标具体日期）",
+   "kind": "讲稿及致辞",
+   "topics": [
+    "自由与伦理"
+   ],
+   "level": "进阶",
+   "headings": [
+    "一．本相与角色的区分",
+    "二．底线之善与高标之善的区分",
+    "三．全球化伦理分歧的可能出路：超处境伦理学",
+    "脚注"
+   ],
+   "summary": "",
+   "chars": 24890,
+   "pack": "corpus-new-four.zip",
+   "member": "2025年新文本/01_超处境伦理学如何可能——论伦理学的两个必要区分.md",
+   "original_path": "2025年新文本/01_超处境伦理学如何可能——论伦理学的两个必要区分.md",
+   "library_code": null,
+   "publication": "",
+   "version_note": "讲座稿"
+  },
+  {
+   "code": "b02",
+   "title": "真理与自由：康德哲学的存在论阐释",
+   "category": "book",
+   "weight": 2,
+   "year": 2023,
+   "time_label": "2023 年版",
+   "kind": "图书",
+   "topics": [
+    "自由与伦理",
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "图书在版编目（CIP）数据",
+    "序“纯粹哲学丛书”",
+    "第一章 真理的尝试与自由的缺失",
+    "第二章 形而上学的任务与存在论问题",
+    "第三章 作为存在论的超验感性论",
+    "第四章 逻辑学与存在论"
+   ],
+   "summary": "通过重读康德的感性论、范畴、图式与二律背反，说明真理如何可能，并追问自由在这套论证中的地位。",
+   "chars": 287714,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/著作/2.真理与自由：康德哲学的存在论阐释.md",
+   "original_path": "作品markdown格式/著作/2.真理与自由：康德哲学的存在论阐释.md",
+   "library_code": null,
+   "publication": "真理与自由——康德哲学的存在论阐释"
+  },
+  {
+   "code": "b01",
+   "title": "时间与永恒——论海德格尔哲学中的时间问题",
+   "category": "book",
+   "weight": 2,
+   "year": 2023,
+   "time_label": "2023 年版",
+   "kind": "图书",
+   "topics": [
+    "生命、时间与意义",
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "第一章 问题的提出",
+    "第二章 在世——现象学的剩余者",
+    "第三章 整体存在的时间性",
+    "第四章 时间的时间性解释",
+    "第五章 克服与经受形而上学",
+    "附录一 真理的本质与本质的真理"
+   ],
+   "summary": "从海德格尔重提存在问题出发，区分钟表所测量的时间与人的生存时间性，追问时间何以关系到存在的理解。",
+   "chars": 171598,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/著作/1.时间与永恒——论海德格尔哲学中的时间问题.md",
+   "original_path": "作品markdown格式/著作/1.时间与永恒——论海德格尔哲学中的时间问题.md",
+   "library_code": null,
+   "publication": "时间与永恒——论海德格尔哲学中的时间问题"
+  },
+  {
+   "code": "b06",
+   "title": "权利的形而上学",
+   "category": "book",
+   "weight": 2,
+   "year": 2019,
+   "time_label": "2019 年版",
+   "kind": "图书",
+   "topics": [
+    "权利、国家与社会",
+    "存在与第一哲学"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "序言",
+    "上篇 理论篇：权利原则与现代国家",
+    "第一章 我们需要一种权利形而上学",
+    "第二章 从自由到权利——对现代性社会原则体系的阐明",
+    "第三章 国家的伦理基础及其界限——对契约论与整体论的修正",
+    "第四章 国家与宗教——国家的伦理使命与宗教需求"
+   ],
+   "summary": "由自由追问权利的根据，梳理契约论及相关思想，再讨论人权、民族共治与永久和平。",
+   "chars": 211745,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/著作/6.权利的形而上学.md",
+   "original_path": "作品markdown格式/著作/6.权利的形而上学.md",
+   "library_code": null,
+   "publication": "权利的形而上学"
+  },
+  {
+   "code": "b05",
+   "title": "摆渡在有—无之间的哲学：第一哲学问题研究",
+   "category": "book",
+   "weight": 2,
+   "year": 2019,
+   "time_label": "2019 年版",
+   "kind": "图书",
+   "topics": [
+    "存在与第一哲学"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "序言",
+    "上篇 思想现场",
+    "导论 哲学是什么？",
+    "第一章 思想的区分：从概念思想到本原思想",
+    "第二章 世界的界限：数理科学的限度与人文—信仰的空间",
+    "第三章 存在方式的区分：是与是什么"
+   ],
+   "summary": "沿西方第一哲学的问题追踪「是」「存在者」与本质，比较亚里士多德、托马斯等人如何理解存在与真理。",
+   "chars": 268992,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/著作/5.摆渡在有—无之间的哲学：第一哲学问题研究.md",
+   "original_path": "作品markdown格式/著作/5.摆渡在有—无之间的哲学：第一哲学问题研究.md",
+   "library_code": null,
+   "publication": "摆渡在有—无之间的哲学——第一哲学问题研究"
+  },
+  {
+   "code": "b03",
+   "title": "宗教与哲学的相遇——奥古斯丁与托马斯·阿奎那的基督教哲学研究",
+   "category": "book",
+   "weight": 2,
+   "year": 2018,
+   "time_label": "2018 年版",
+   "kind": "图书",
+   "topics": [
+    "宗教与信仰"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "从纯粹的学问到真实的事物——“纯粹哲学丛书”改版序",
+    "序“纯粹哲学丛书”",
+    "上篇 信仰的哲学化与哲学的神圣化",
+    "中篇 奥古斯丁的基督教哲学",
+    "下篇 托马斯·阿奎那的证明之路",
+    "后记"
+   ],
+   "summary": "比较奥古斯丁与托马斯·阿奎那的哲学道路，从心灵、信仰与理性切入，讨论上帝、灵魂和存在者的本质。",
+   "chars": 291681,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/著作/3.宗教与哲学的相遇——奥古斯丁与托马斯·阿奎那的基督教哲学研究.md",
+   "original_path": "作品markdown格式/著作/3.宗教与哲学的相遇——奥古斯丁与托马斯·阿奎那的基督教哲学研究.md",
+   "library_code": null,
+   "publication": "宗教与哲学的相遇——奥古斯丁与托马斯·阿奎那的基督教哲学研究"
+  },
+  {
+   "code": "b04",
+   "title": "站在未来的立场上",
+   "category": "book",
+   "weight": 2,
+   "year": 2014,
+   "time_label": "2014 年版",
+   "kind": "图书",
+   "topics": [
+    "权利、国家与社会",
+    "文化、教育与文明"
+   ],
+   "level": "入门",
+   "headings": [
+    "自序",
+    "第一编 哲学的返乡之旅",
+    "第二编 自由与秩序",
+    "第三编 多元的前提",
+    "第四编 权利的根据"
+   ],
+   "summary": "从哲学的返乡、自由与秩序、多元的前提、权利的根据四条线索，讨论如何以未来的可能性理解当下。",
+   "chars": 175628,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/著作/4.站在未来的立场上.md",
+   "original_path": "作品markdown格式/著作/4.站在未来的立场上.md",
+   "library_code": null,
+   "publication": "站在未来的立场上"
+  },
+  {
+   "code": "a95",
+   "title": "“世界哲学”及其面临的可能危险——对纳富信留教授“世界哲学”构想的评论",
+   "category": "article",
+   "weight": 1,
+   "year": 2026,
+   "time_label": "2026 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "文化、教育与文明",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 16897,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/95.“世界哲学”及其面临的可能危险——对纳富信留教授“世界哲学”构想的评论.md",
+   "original_path": "作品markdown格式/知网收录文章/95.“世界哲学”及其面临的可能危险——对纳富信留教授“世界哲学”构想的评论.md",
+   "library_code": "02_038",
+   "publication": "“世界哲学”及其面临的可能危险——对纳富信留教授“世界哲学”构想的评论"
+  },
+  {
+   "code": "a94",
+   "title": "何谓时尚——一个哲学的追问",
+   "category": "article",
+   "weight": 1,
+   "year": 2026,
+   "time_label": "2026 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "哲学方法与思想史"
+   ],
+   "level": "入门",
+   "headings": [
+    "哲学为何要反思时尚",
+    "时尚的时间结构",
+    "时尚的社会结构",
+    "时尚与身份认同密切相关",
+    "作为一种时机的时尚"
+   ],
+   "summary": "",
+   "chars": 3313,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/94.何谓时尚——一个哲学的追问.md",
+   "original_path": "作品markdown格式/知网收录文章/94.何谓时尚——一个哲学的追问.md",
+   "library_code": "03_016",
+   "publication": "何谓时尚——一个哲学的追问"
+  },
+  {
+   "code": "a93",
+   "title": "理念与整体——康德如何恢复理念的地位",
+   "category": "article",
+   "weight": 1,
+   "year": 2025,
+   "time_label": "2025 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 14215,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/93.理念与整体——康德如何恢复理念的地位.md",
+   "original_path": "作品markdown格式/知网收录文章/93.理念与整体——康德如何恢复理念的地位.md",
+   "library_code": "02_037",
+   "publication": "理念与整体——康德如何恢复理念的地位？"
+  },
+  {
+   "code": "a92",
+   "title": "论孔子思想的普遍主义精神与超越性维度",
+   "category": "article",
+   "weight": 1,
+   "year": 2025,
+   "time_label": "2025 年发表",
+   "kind": "论文",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [
+    "一、孔子与儒家的关系",
+    "二、孔子立教为学的精神：有高于一切权力与利益的绝对原则",
+    "三、仁学的诞生：普遍伦理原则的确立与对“普遍自己”的发现",
+    "四、仁与孝悌的关系：超越血缘亲情的本相伦理",
+    "五、区分君子与小人的新原则：德性本位与突破等级",
+    "六、孔颜之乐：生活在别处"
+   ],
+   "summary": "",
+   "chars": 23439,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/92.论孔子思想的普遍主义精神与超越性维度.md",
+   "original_path": "作品markdown格式/知网收录文章/92.论孔子思想的普遍主义精神与超越性维度.md",
+   "library_code": "02_036",
+   "publication": "论孔子思想的普遍主义精神与超越性维度"
+  },
+  {
+   "code": "a91",
+   "title": "哲学不是专业——重申捍卫形而上学",
+   "category": "article",
+   "weight": 1,
+   "year": 2024,
+   "time_label": "2024 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、哲学与专业",
+    "二、哲学与哲学史",
+    "三、哲学与时代",
+    "四、为什么要捍卫哲学之为形而上学？",
+    "五、结语"
+   ],
+   "summary": "",
+   "chars": 16666,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/91.哲学不是专业——重申捍卫形而上学.md",
+   "original_path": "作品markdown格式/知网收录文章/91.哲学不是专业——重申捍卫形而上学.md",
+   "library_code": "02_035",
+   "publication": "哲学不是专业——重申捍卫形而上学"
+  },
+  {
+   "code": "a90",
+   "title": "康德对希腊理性观的突破——从纯粹概念能力到纯粹实践能力",
+   "category": "article",
+   "weight": 1,
+   "year": 2024,
+   "time_label": "2024 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 26341,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/90.康德对希腊理性观的突破——从纯粹概念能力到纯粹实践能力.md",
+   "original_path": "作品markdown格式/知网收录文章/90.康德对希腊理性观的突破——从纯粹概念能力到纯粹实践能力.md",
+   "library_code": "02_034",
+   "publication": "康德对希腊理性观的突破——从纯粹概念能力到纯粹实践能力"
+  },
+  {
+   "code": "a89",
+   "title": "我们能够从哪里出发想象全球共同体——自由是唯一的出发点",
+   "category": "article",
+   "weight": 1,
+   "year": 2023,
+   "time_label": "2023 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "权利、国家与社会"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 19422,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/89.我们能够从哪里出发想象全球共同体——自由是唯一的出发点.md",
+   "original_path": "作品markdown格式/知网收录文章/89.我们能够从哪里出发想象全球共同体——自由是唯一的出发点.md",
+   "library_code": "02_033",
+   "publication": "我们能够从哪里出发想象全球共同体？——自由是唯一的出发点"
+  },
+  {
+   "code": "a88",
+   "title": "守护人类的超越性存在",
+   "category": "article",
+   "weight": 1,
+   "year": 2023,
+   "time_label": "2023 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "生命、时间与意义"
+   ],
+   "level": "入门",
+   "headings": [
+    "康德之后对形而上学的否定",
+    "形而上学被消除之后的哲学",
+    "人的超越性存在需要维护与坚守"
+   ],
+   "summary": "",
+   "chars": 3330,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/88.守护人类的超越性存在.md",
+   "original_path": "作品markdown格式/知网收录文章/88.守护人类的超越性存在.md",
+   "library_code": "03_015",
+   "publication": "守护人类的超越性存在"
+  },
+  {
+   "code": "a87",
+   "title": "重提一个问题：哲学何以是“第一科学”",
+   "category": "article",
+   "weight": 1,
+   "year": 2023,
+   "time_label": "2023 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 13032,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/87.重提一个问题：哲学何以是“第一科学”.md",
+   "original_path": "作品markdown格式/知网收录文章/87.重提一个问题：哲学何以是“第一科学”.md",
+   "library_code": "02_032",
+   "publication": "重提一个问题：哲学何以是“第一科学”？"
+  },
+  {
+   "code": "a86",
+   "title": "现代国家的双重身份与未来可能的世界体系的建构原则——一个纯理论的分析与猜想",
+   "category": "article",
+   "weight": 1,
+   "year": 2023,
+   "time_label": "2023 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "引言",
+    "附论"
+   ],
+   "summary": "",
+   "chars": 28748,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/86.现代国家的双重身份与未来可能的世界体系的建构原则——一个纯理论的分析与猜想.md",
+   "original_path": "作品markdown格式/知网收录文章/86.现代国家的双重身份与未来可能的世界体系的建构原则——一个纯理论的分析与猜想.md",
+   "library_code": "02_031",
+   "publication": "现代国家的双重身份与未来可能的世界体系的建构原则——一个纯理论的分析与猜想"
+  },
+  {
+   "code": "a85",
+   "title": "何谓现代国家",
+   "category": "article",
+   "weight": 1,
+   "year": 2022,
+   "time_label": "2022 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 28412,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/85.何谓现代国家.md",
+   "original_path": "作品markdown格式/知网收录文章/85.何谓现代国家.md",
+   "library_code": "02_030",
+   "publication": "何谓现代国家？"
+  },
+  {
+   "code": "a84",
+   "title": "学习传统文化与坚守现代原则",
+   "category": "article",
+   "weight": 1,
+   "year": 2022,
+   "time_label": "2022 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 1583,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/84.学习传统文化与坚守现代原则.md",
+   "original_path": "作品markdown格式/知网收录文章/84.学习传统文化与坚守现代原则.md",
+   "library_code": "03_014",
+   "publication": "学习传统文化与坚守现代原则"
+  },
+  {
+   "code": "a83",
+   "title": "马丁·路德与近代启蒙哲学",
+   "category": "article",
+   "weight": 1,
+   "year": 2022,
+   "time_label": "2022 年发表",
+   "kind": "论文",
+   "topics": [
+    "宗教与信仰",
+    "文化、教育与文明"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 24500,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/83.马丁·路德与近代启蒙哲学.md",
+   "original_path": "作品markdown格式/知网收录文章/83.马丁·路德与近代启蒙哲学.md",
+   "library_code": "02_029",
+   "publication": "马丁·路德与近代启蒙哲学"
+  },
+  {
+   "code": "a82",
+   "title": "论自由、差异与人的社会性存在",
+   "category": "article",
+   "weight": 1,
+   "year": 2022,
+   "time_label": "2022 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "权利、国家与社会"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "以宽容与差异为起点，讨论自由如何关联人与自然、社会、理解以及语言。",
+   "chars": 24663,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/82.论自由、差异与人的社会性存在.md",
+   "original_path": "作品markdown格式/知网收录文章/82.论自由、差异与人的社会性存在.md",
+   "library_code": "02_028",
+   "publication": "论自由、差异与人的社会性存在"
+  },
+  {
+   "code": "a81",
+   "title": "在清华首届基础文科博士后夏令营开营仪式上的致辞",
+   "category": "article",
+   "weight": 1,
+   "year": 2021,
+   "time_label": "2021 年发表",
+   "kind": "讲稿及致辞",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 4665,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/81.在清华首届基础文科博士后夏令营开营仪式上的致辞.md",
+   "original_path": "作品markdown格式/知网收录文章/81.在清华首届基础文科博士后夏令营开营仪式上的致辞.md",
+   "library_code": "03_013",
+   "publication": "在“清华首届基础文科博士后夏令营”开营仪式上的致辞"
+  },
+  {
+   "code": "a80",
+   "title": "不幸、解放与自由之爱——论西蒙娜·薇依关于不幸的思考",
+   "category": "article",
+   "weight": 1,
+   "year": 2021,
+   "time_label": "2021 年发表",
+   "kind": "论文",
+   "topics": [
+    "生命、时间与意义",
+    "自由与伦理"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 10009,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/80.不幸、解放与自由之爱——论西蒙娜·薇依关于不幸的思考.md",
+   "original_path": "作品markdown格式/知网收录文章/80.不幸、解放与自由之爱——论西蒙娜·薇依关于不幸的思考.md",
+   "library_code": "02_027",
+   "publication": "不幸、解放与自由之爱——论西蒙娜·薇依关于不幸的思考"
+  },
+  {
+   "code": "a79",
+   "title": "自由高于自然——我的学术自传",
+   "category": "article",
+   "weight": 1,
+   "year": 2021,
+   "time_label": "2021 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "生命、时间与意义",
+    "自由与伦理"
+   ],
+   "level": "入门",
+   "headings": [
+    "图注"
+   ],
+   "summary": "作者从个人学术经历回顾自己的哲学问题，适合先读，再进入自由专题。",
+   "chars": 11511,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/79.自由高于自然——我的学术自传.md",
+   "original_path": "作品markdown格式/知网收录文章/79.自由高于自然——我的学术自传.md",
+   "library_code": "03_012",
+   "publication": "自由高于自然——我的学术自传"
+  },
+  {
+   "code": "a78",
+   "title": "讲座提要与对评论的回应",
+   "category": "article",
+   "weight": 1,
+   "year": 2020,
+   "time_label": "2020 年发表",
+   "kind": "讲稿及致辞",
+   "topics": [
+    "哲学方法与思想史"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 7504,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/78.讲座提要与对评论的回应.md",
+   "original_path": "作品markdown格式/知网收录文章/78.讲座提要与对评论的回应.md",
+   "library_code": "03_011",
+   "publication": "讲座提要与对评论的回应"
+  },
+  {
+   "code": "a77",
+   "title": "如何理解文明的延續與中斷__從一個説法談起",
+   "category": "article",
+   "weight": 1,
+   "year": 2020,
+   "time_label": "2020 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "生命、时间与意义",
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 8477,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/77.如何理解文明的延續與中斷__從一個説法談起.md",
+   "original_path": "作品markdown格式/知网收录文章/77.如何理解文明的延續與中斷__從一個説法談起.md",
+   "library_code": "02_026",
+   "publication": ""
+  },
+  {
+   "code": "a76",
+   "title": "德国哲学论证自由的三个向度——论德国哲学在论证自由问题上的贡献",
+   "category": "article",
+   "weight": 1,
+   "year": 2020,
+   "time_label": "2020 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、对自由的发现与“概念核弹”的诞生",
+    "二、论证自由的多重维度",
+    "三、“薄的自由理论”的局限"
+   ],
+   "summary": "",
+   "chars": 15870,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/76.德国哲学论证自由的三个向度——论德国哲学在论证自由问题上的贡献.md",
+   "original_path": "作品markdown格式/知网收录文章/76.德国哲学论证自由的三个向度——论德国哲学在论证自由问题上的贡献.md",
+   "library_code": "02_025",
+   "publication": "德国哲学论证自由的三个向度——论德国哲学在论证自由问题上的贡献"
+  },
+  {
+   "code": "a75",
+   "title": "黑格尔与启蒙研究",
+   "category": "article",
+   "weight": 1,
+   "year": 2019,
+   "time_label": "2019 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "青年黑格尔与启蒙",
+    "——兼论理论与实践的关系"
+   ],
+   "summary": "",
+   "chars": 1484,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/75.黑格尔与启蒙研究.md",
+   "original_path": "作品markdown格式/知网收录文章/75.黑格尔与启蒙研究.md",
+   "library_code": "03_010",
+   "publication": "黑格尔与启蒙研究"
+  },
+  {
+   "code": "a74",
+   "title": "一种基于权利原则之上的政治理论——论洛克的政治哲学",
+   "category": "article",
+   "weight": 1,
+   "year": 2018,
+   "time_label": "2018 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 15300,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/74.一种基于权利原则之上的政治理论——论洛克的政治哲学.md",
+   "original_path": "作品markdown格式/知网收录文章/74.一种基于权利原则之上的政治理论——论洛克的政治哲学.md",
+   "library_code": null,
+   "publication": "一种基于权利原则之上的政治理论——论洛克的政治哲学"
+  },
+  {
+   "code": "a73",
+   "title": "论意志与法则——卢梭与康德在道德领域的突破",
+   "category": "article",
+   "weight": 1,
+   "year": 2018,
+   "time_label": "2018 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 15719,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/73.论意志与法则——卢梭与康德在道德领域的突破.md",
+   "original_path": "作品markdown格式/知网收录文章/73.论意志与法则——卢梭与康德在道德领域的突破.md",
+   "library_code": "02_024",
+   "publication": "论意志与法则——卢梭与康德在道德领域的突破"
+  },
+  {
+   "code": "a72",
+   "title": "《论语易解》读后",
+   "category": "article",
+   "weight": 1,
+   "year": 2018,
+   "time_label": "2018 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 587,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/72.《论语易解》读后.md",
+   "original_path": "作品markdown格式/知网收录文章/72.《论语易解》读后.md",
+   "library_code": "03_009",
+   "publication": "〈论语易解〉读后"
+  },
+  {
+   "code": "a71",
+   "title": "为什么需要权利形而上学——论证权利的两个路径",
+   "category": "article",
+   "weight": 1,
+   "year": 2018,
+   "time_label": "2018 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会",
+    "存在与第一哲学"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 10289,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/71.为什么需要权利形而上学——论证权利的两个路径.md",
+   "original_path": "作品markdown格式/知网收录文章/71.为什么需要权利形而上学——论证权利的两个路径.md",
+   "library_code": null,
+   "publication": "为什么需要权利形而上学？——论证权利的两个路径"
+  },
+  {
+   "code": "a70",
+   "title": "如何给中国文化定位__它有什么样的使命",
+   "category": "article",
+   "weight": 1,
+   "year": 2018,
+   "time_label": "2018 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "入门",
+   "headings": [
+    "文献信息"
+   ],
+   "summary": "",
+   "chars": 4910,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/70.如何给中国文化定位__它有什么样的使命.md",
+   "original_path": "作品markdown格式/知网收录文章/70.如何给中国文化定位__它有什么样的使命.md",
+   "library_code": "03_008",
+   "publication": "如何给中国文化定位？它有什么样的使命？"
+  },
+  {
+   "code": "a69",
+   "title": "閲讀經典的三個境界  序《論語易解》",
+   "category": "article",
+   "weight": 1,
+   "year": 2018,
+   "time_label": "2018 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "入门",
+   "headings": [
+    "文献信息"
+   ],
+   "summary": "",
+   "chars": 3968,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/69.閲讀經典的三個境界  序《論語易解》.md",
+   "original_path": "作品markdown格式/知网收录文章/69.閲讀經典的三個境界  序《論語易解》.md",
+   "library_code": "03_007",
+   "publication": ""
+  },
+  {
+   "code": "a68",
+   "title": "莫使百年回归成复古——关于儒家经典重归国民教育的思考",
+   "category": "article",
+   "weight": 1,
+   "year": 2018,
+   "time_label": "2018 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [
+    "一、传统文化回归国民教育意味着什么?",
+    "二、传统文化回归国民教育的必要性究竟是什么？",
+    "三、什么样的传统文化应进教材？ 标准是什么？"
+   ],
+   "summary": "",
+   "chars": 9841,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/68.莫使百年回归成复古——关于儒家经典重归国民教育的思考.md",
+   "original_path": "作品markdown格式/知网收录文章/68.莫使百年回归成复古——关于儒家经典重归国民教育的思考.md",
+   "library_code": "02_023",
+   "publication": "莫使百年回归成复古——关于儒家经典重归国民教育的思考"
+  },
+  {
+   "code": "a67",
+   "title": "科学与艺术、宗教的区别、界限何在",
+   "category": "article",
+   "weight": 1,
+   "year": 2018,
+   "time_label": "2018 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "宗教与信仰",
+    "哲学方法与思想史"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 5727,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/67.科学与艺术、宗教的区别、界限何在.md",
+   "original_path": "作品markdown格式/知网收录文章/67.科学与艺术、宗教的区别、界限何在.md",
+   "library_code": "02_022",
+   "publication": "科学与艺术、宗教的区别、界限何在？"
+  },
+  {
+   "code": "a66",
+   "title": "“自由意志”的出场与伦理学基础的更替",
+   "category": "article",
+   "weight": 1,
+   "year": 2018,
+   "time_label": "2018 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 11745,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/66.“自由意志”的出场与伦理学基础的更替.md",
+   "original_path": "作品markdown格式/知网收录文章/66.“自由意志”的出场与伦理学基础的更替.md",
+   "library_code": "02_021",
+   "publication": "“自由意志”的出场与伦理学基础的更替"
+  },
+  {
+   "code": "a65",
+   "title": "我们的荣幸与期待——在清华大学授予奥特弗里德·赫费博士名誉教授仪式上的致辞",
+   "category": "article",
+   "weight": 1,
+   "year": 2017,
+   "time_label": "2017 年发表",
+   "kind": "讲稿及致辞",
+   "topics": [
+    "哲学方法与思想史"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 2602,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/65.我们的荣幸与期待——在清华大学授予奥特弗里德·赫费博士名誉教授仪式上的致辞.md",
+   "original_path": "作品markdown格式/知网收录文章/65.我们的荣幸与期待——在清华大学授予奥特弗里德·赫费博士名誉教授仪式上的致辞.md",
+   "library_code": "03_006",
+   "publication": "我们的荣幸与期待——在清华大学授予奥特弗里德·赫费博士名誉教授仪式上的致辞"
+  },
+  {
+   "code": "a64",
+   "title": "哲学在今天要面对什么问题和哪些经典",
+   "category": "article",
+   "weight": 1,
+   "year": 2017,
+   "time_label": "2017 年发表",
+   "kind": "讲稿及致辞",
+   "topics": [
+    "文化、教育与文明",
+    "哲学方法与思想史"
+   ],
+   "level": "入门",
+   "headings": [
+    "全球化处境下的问题：多元原则的正当根据何在",
+    "自由如何构成文化世界及其多元性的前提",
+    "现代社会与古代社会的三大根本区别"
+   ],
+   "summary": "",
+   "chars": 12945,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/64.哲学在今天要面对什么问题和哪些经典.md",
+   "original_path": "作品markdown格式/知网收录文章/64.哲学在今天要面对什么问题和哪些经典.md",
+   "library_code": "02_020",
+   "publication": "哲学在今天要面对什么问题和哪些经典"
+  },
+  {
+   "code": "a63",
+   "title": "论亚里士多德的“自愿理论”及其困境——康德哲学视野下的一个审视",
+   "category": "article",
+   "weight": 1,
+   "year": 2017,
+   "time_label": "2017 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "注释与文献"
+   ],
+   "summary": "",
+   "chars": 16686,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/63.论亚里士多德的“自愿理论”及其困境——康德哲学视野下的一个审视.md",
+   "original_path": "作品markdown格式/知网收录文章/63.论亚里士多德的“自愿理论”及其困境——康德哲学视野下的一个审视.md",
+   "library_code": "02_019",
+   "publication": "论亚里士多德的“自愿理论”及其困境——康德哲学视野下的一个审视"
+  },
+  {
+   "code": "a62",
+   "title": "跨文化视野中的孔子研究——由彭富春教授《论孔子》一书说起",
+   "category": "article",
+   "weight": 1,
+   "year": 2017,
+   "time_label": "2017 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 8435,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/62.跨文化视野中的孔子研究——由彭富春教授《论孔子》一书说起.md",
+   "original_path": "作品markdown格式/知网收录文章/62.跨文化视野中的孔子研究——由彭富春教授《论孔子》一书说起.md",
+   "library_code": "02_018",
+   "publication": "跨文化视野中的孔子研究——由彭富春教授〈论孔子〉一书说起"
+  },
+  {
+   "code": "a61",
+   "title": "论“美德伦理学”的“知识”基础——兼论科学思维的真正确立",
+   "category": "article",
+   "weight": 1,
+   "year": 2017,
+   "time_label": "2017 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 11161,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/61.论“美德伦理学”的“知识”基础——兼论科学思维的真正确立.md",
+   "original_path": "作品markdown格式/知网收录文章/61.论“美德伦理学”的“知识”基础——兼论科学思维的真正确立.md",
+   "library_code": "02_017",
+   "publication": "论“美德伦理学”的“知识”基础——兼论科学思维的真正确立"
+  },
+  {
+   "code": "a60",
+   "title": "理性的理论活动高于实践活动",
+   "category": "article",
+   "weight": 1,
+   "year": 2017,
+   "time_label": "2017 年发表",
+   "kind": "论文",
+   "topics": [
+    "生命、时间与意义"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 28750,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/60.理性的理论活动高于实践活动.md",
+   "original_path": "作品markdown格式/知网收录文章/60.理性的理论活动高于实践活动.md",
+   "library_code": "02_016",
+   "publication": "理性的“理论活动”高于“实践活动”——论亚里士多德伦理学的“幸福观”"
+  },
+  {
+   "code": "a59",
+   "title": "“美德伦理学”与古代社会的基本原则",
+   "category": "article",
+   "weight": 1,
+   "year": 2017,
+   "time_label": "2017 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "权利、国家与社会"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 12043,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/59.“美德伦理学”与古代社会的基本原则.md",
+   "original_path": "作品markdown格式/知网收录文章/59.“美德伦理学”与古代社会的基本原则.md",
+   "library_code": "02_015",
+   "publication": "“美德伦理学”与古代社会的基本原则"
+  },
+  {
+   "code": "a58",
+   "title": "“理性神学”的原则与“美德伦理学”的困境——从“神话神学”的责任危机谈起",
+   "category": "article",
+   "weight": 1,
+   "year": 2016,
+   "time_label": "2016 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "宗教与信仰"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、“神话神学”与责任危机",
+    "二、“理性神学”与“美德伦理学”的确立",
+    "三、“美德伦理学”的新困境"
+   ],
+   "summary": "",
+   "chars": 12653,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/58.“理性神学”的原则与“美德伦理学”的困境——从“神话神学”的责任危机谈起.md",
+   "original_path": "作品markdown格式/知网收录文章/58.“理性神学”的原则与“美德伦理学”的困境——从“神话神学”的责任危机谈起.md",
+   "library_code": "02_014",
+   "publication": "“理性神学”的原则与“美德伦理学”的困境——从“神话神学”的责任危机谈起"
+  },
+  {
+   "code": "a57",
+   "title": "论自由与现代社会的基本原则",
+   "category": "article",
+   "weight": 1,
+   "year": 2016,
+   "time_label": "2016 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "权利、国家与社会"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 10750,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/57.论自由与现代社会的基本原则.md",
+   "original_path": "作品markdown格式/知网收录文章/57.论自由与现代社会的基本原则.md",
+   "library_code": null,
+   "publication": "论自由与现代社会的基本原则"
+  },
+  {
+   "code": "a56",
+   "title": "论自由与伦理价值",
+   "category": "article",
+   "weight": 1,
+   "year": 2016,
+   "time_label": "2016 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理"
+   ],
+   "level": "进阶",
+   "headings": [
+    "一、自由与应当",
+    "二、自由与可能性",
+    "三、自由与善恶——自由之外无善恶",
+    "四、自由与伦理—道德法则",
+    "五、自由与美德（德性）",
+    "结语"
+   ],
+   "summary": "",
+   "chars": 14884,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/56.论自由与伦理价值.md",
+   "original_path": "作品markdown格式/知网收录文章/56.论自由与伦理价值.md",
+   "library_code": "02_013",
+   "publication": "论自由与伦理价值"
+  },
+  {
+   "code": "a55",
+   "title": "论华夏文化的本原性及其普遍主义精神",
+   "category": "article",
+   "weight": 1,
+   "year": 2016,
+   "time_label": "2016 年发表",
+   "kind": "论文",
+   "topics": [
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 16091,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/55.论华夏文化的本原性及其普遍主义精神.md",
+   "original_path": "作品markdown格式/知网收录文章/55.论华夏文化的本原性及其普遍主义精神.md",
+   "library_code": null,
+   "publication": "论华夏文化的本原性及其普遍主义精神"
+  },
+  {
+   "code": "a54",
+   "title": "普遍之爱与人类的解放——论耶稣与孔子的共同事业",
+   "category": "article",
+   "weight": 1,
+   "year": 2015,
+   "time_label": "2015 年发表",
+   "kind": "论文",
+   "topics": [
+    "宗教与信仰",
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [
+    "一 何谓真爱？",
+    "二 爱的两个意识维度",
+    "三 爱与亲情的限度",
+    "四 耶稣与孔子的解放运动：超越种族与血缘亲情"
+   ],
+   "summary": "",
+   "chars": 26034,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/54.普遍之爱与人类的解放——论耶稣与孔子的共同事业.md",
+   "original_path": "作品markdown格式/知网收录文章/54.普遍之爱与人类的解放——论耶稣与孔子的共同事业.md",
+   "library_code": "02_012",
+   "publication": "普遍之爱与人类的解放——论耶稣与孔子的共同事业"
+  },
+  {
+   "code": "a53",
+   "title": "一种“情感伦理学”是否可能——论马克斯·舍勒的“情感伦理学”",
+   "category": "article",
+   "weight": 1,
+   "year": 2015,
+   "time_label": "2015 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、本原的意向性感受活动与本原的价值现象",
+    "二、非意向性感受活动如何奠基在意向性感受活动里？",
+    "三、感受的质性与深度",
+    "四、伦理学的事实基础：价值级序",
+    "五、伦理学的本原基础：爱的秩序",
+    "六、进一步的问题：本原理性与本原情感"
+   ],
+   "summary": "",
+   "chars": 41067,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/53.一种“情感伦理学”是否可能——论马克斯·舍勒的“情感伦理学”.md",
+   "original_path": "作品markdown格式/知网收录文章/53.一种“情感伦理学”是否可能——论马克斯·舍勒的“情感伦理学”.md",
+   "library_code": null,
+   "publication": "一种“情感伦理学”是否可能？——论马克斯·舍勒的“情感伦理学”"
+  },
+  {
+   "code": "a52",
+   "title": "我们为什么要研究西方哲学——《清华西方哲学研究》创刊辞",
+   "category": "article",
+   "weight": 1,
+   "year": 2015,
+   "time_label": "2015 年发表",
+   "kind": "讲稿及致辞",
+   "topics": [
+    "哲学方法与思想史"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 3360,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/52.我们为什么要研究西方哲学——《清华西方哲学研究》创刊辞.md",
+   "original_path": "作品markdown格式/知网收录文章/52.我们为什么要研究西方哲学——《清华西方哲学研究》创刊辞.md",
+   "library_code": "03_005",
+   "publication": "我们为什么要研究西方哲学？——〈清华西方哲学研究〉创刊辞"
+  },
+  {
+   "code": "a51",
+   "title": "论笛卡尔的“普遍怀疑”与存在论的重新奠基",
+   "category": "article",
+   "weight": 1,
+   "year": 2015,
+   "time_label": "2015 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 11259,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/51.论笛卡尔的“普遍怀疑”与存在论的重新奠基.md",
+   "original_path": "作品markdown格式/知网收录文章/51.论笛卡尔的“普遍怀疑”与存在论的重新奠基.md",
+   "library_code": null,
+   "publication": "论笛卡尔的“普遍怀疑”与存在论的重新奠基"
+  },
+  {
+   "code": "a50",
+   "title": "论卢梭的“自然状态”及其向社会过渡的环节",
+   "category": "article",
+   "weight": 1,
+   "year": 2014,
+   "time_label": "2014 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "提要"
+   ],
+   "summary": "",
+   "chars": 15485,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/50.论卢梭的“自然状态”及其向社会过渡的环节.md",
+   "original_path": "作品markdown格式/知网收录文章/50.论卢梭的“自然状态”及其向社会过渡的环节.md",
+   "library_code": null,
+   "publication": "论卢梭的“自然状态”及其向社会过渡的环节"
+  },
+  {
+   "code": "a49",
+   "title": "论保守主义的原则及其理论难题",
+   "category": "article",
+   "weight": 1,
+   "year": 2014,
+   "time_label": "2014 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "进阶",
+   "headings": [
+    "何谓保守主义？",
+    "自由的保守主义：国家为什么要有道德？",
+    "普遍权利即是道德权利：权利既以道德法为根据，又以道德法为界限",
+    "“反革命”的超越原则与功利主义原则",
+    "“自由的保守主义”的另一条原则：要启蒙，但不要革命",
+    "“历史保守主义”原则：历史中有的就应该有，没有的就不应当有"
+   ],
+   "summary": "",
+   "chars": 29388,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/49.论保守主义的原则及其理论难题.md",
+   "original_path": "作品markdown格式/知网收录文章/49.论保守主义的原则及其理论难题.md",
+   "library_code": "02_011",
+   "publication": "论保守主义的原则及其理论难题"
+  },
+  {
+   "code": "a48",
+   "title": "论主权在民原则下的民族共治原则",
+   "category": "article",
+   "weight": 1,
+   "year": 2014,
+   "time_label": "2014 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "注释与文献"
+   ],
+   "summary": "",
+   "chars": 13879,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/48.论主权在民原则下的民族共治原则.md",
+   "original_path": "作品markdown格式/知网收录文章/48.论主权在民原则下的民族共治原则.md",
+   "library_code": null,
+   "publication": "论主权在民原则下的民族共治原则"
+  },
+  {
+   "code": "a47",
+   "title": "论国家与宗教",
+   "category": "article",
+   "weight": 1,
+   "year": 2014,
+   "time_label": "2014 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会",
+    "宗教与信仰"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "注释与文献"
+   ],
+   "summary": "",
+   "chars": 15032,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/47.论国家与宗教.md",
+   "original_path": "作品markdown格式/知网收录文章/47.论国家与宗教.md",
+   "library_code": null,
+   "publication": "论国家与宗教"
+  },
+  {
+   "code": "a46",
+   "title": "在欧洲文化深处重新发现自我——《民主与乌托邦》和东亚政治哲学的未来",
+   "category": "article",
+   "weight": 1,
+   "year": 2014,
+   "time_label": "2014 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "权利、国家与社会",
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [
+    "遭遇欧洲与发现自我",
+    "欧洲影响世界的观念与价值",
+    "东亚世界的出路与中国的担当"
+   ],
+   "summary": "",
+   "chars": 7244,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/46.在欧洲文化深处重新发现自我——《民主与乌托邦》和东亚政治哲学的未来.md",
+   "original_path": "作品markdown格式/知网收录文章/46.在欧洲文化深处重新发现自我——《民主与乌托邦》和东亚政治哲学的未来.md",
+   "library_code": "03_004",
+   "publication": "在欧洲文化深处重新发现自我——〈民主与乌托邦〉和东亚政治哲学的未来"
+  },
+  {
+   "code": "a45",
+   "title": "有第三条道路吗——对自由主义和整体主义国家学说的质疑与修正",
+   "category": "article",
+   "weight": 1,
+   "year": 2014,
+   "time_label": "2014 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "权利、国家与社会"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 12592,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/45.有第三条道路吗——对自由主义和整体主义国家学说的质疑与修正.md",
+   "original_path": "作品markdown格式/知网收录文章/45.有第三条道路吗——对自由主义和整体主义国家学说的质疑与修正.md",
+   "library_code": "02_010",
+   "publication": "有第三条道路吗？——对自由主义和整体主义国家学说的质疑与修正"
+  },
+  {
+   "code": "a44",
+   "title": "论斯宾诺莎的“实体”说与“人的目的性存在”思想",
+   "category": "article",
+   "weight": 1,
+   "year": 2013,
+   "time_label": "2013 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、作为实体的神与作为神的实体",
+    "二、一与多，或人与神的关系",
+    "三、人的目的性存在与善恶问题"
+   ],
+   "summary": "",
+   "chars": 20586,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/44.论斯宾诺莎的“实体”说与“人的目的性存在”思想.md",
+   "original_path": "作品markdown格式/知网收录文章/44.论斯宾诺莎的“实体”说与“人的目的性存在”思想.md",
+   "library_code": null,
+   "publication": "论斯宾诺莎的“实体”说与“人的目的性存在”思想"
+  },
+  {
+   "code": "a43",
+   "title": "安倍政权右倾化  日本“价值观外交”的虚伪性",
+   "category": "article",
+   "weight": 1,
+   "year": 2013,
+   "time_label": "2013 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "权利、国家与社会",
+    "文化、教育与文明"
+   ],
+   "level": "入门",
+   "headings": [
+    "日本所谓的“价值观外交”唯一目的只是为了孤立中国",
+    "安倍的动作与现代性价值原则南辕北辙",
+    "不愿承认并反思自己历史错误的日本，如何能够不在未来重犯同样的错误"
+   ],
+   "summary": "",
+   "chars": 2703,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/43.安倍政权右倾化  日本“价值观外交”的虚伪性.md",
+   "original_path": "作品markdown格式/知网收录文章/43.安倍政权右倾化  日本“价值观外交”的虚伪性.md",
+   "library_code": "03_003",
+   "publication": "安倍政权右倾化日本“价值观外交”的虚伪性"
+  },
+  {
+   "code": "a42",
+   "title": "情感何以是有序的——续论马克斯·舍勒的“质料的价值伦理学”基础",
+   "category": "article",
+   "weight": 1,
+   "year": 2013,
+   "time_label": "2013 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、情感的分类：本原的意向性感受活动与本原的价值现象",
+    "二、意向性感受活动如何构成非意向性感受活动的基础？",
+    "三、感受的质性与深度",
+    "四、偏好与价值级序——伦理学的事实基础",
+    "五、爱的秩序——伦理学的本原基础"
+   ],
+   "summary": "",
+   "chars": 42476,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/42.情感何以是有序的——续论马克斯·舍勒的“质料的价值伦理学”基础.md",
+   "original_path": "作品markdown格式/知网收录文章/42.情感何以是有序的——续论马克斯·舍勒的“质料的价值伦理学”基础.md",
+   "library_code": "02_009",
+   "publication": "情感何以是有序的？——续论马克斯·舍勒的“质料的价值伦理学”基础"
+  },
+  {
+   "code": "a41",
+   "title": "人类此世的一个绝对希望——论康德有关共和政体与永久和平的思想",
+   "category": "article",
+   "weight": 1,
+   "year": 2013,
+   "time_label": "2013 年发表",
+   "kind": "论文",
+   "topics": [
+    "生命、时间与意义",
+    "权利、国家与社会",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、类存在者的希望",
+    "二、一种最好的政体：共和制",
+    "三、一个哲学的千年王国：永久和平"
+   ],
+   "summary": "",
+   "chars": 13009,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/41.人类此世的一个绝对希望——论康德有关共和政体与永久和平的思想.md",
+   "original_path": "作品markdown格式/知网收录文章/41.人类此世的一个绝对希望——论康德有关共和政体与永久和平的思想.md",
+   "library_code": null,
+   "publication": "人类此世的一个绝对希望——论康德有关共和政体与永久和平的思想"
+  },
+  {
+   "code": "a40",
+   "title": "德国古典哲学的主题及其与马克思主义的多重关系",
+   "category": "article",
+   "weight": 1,
+   "year": 2012,
+   "time_label": "2012 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、为什么是古典—经典哲学",
+    "二、德国古典哲学的主题与使命",
+    "三、德国哲学对普遍自由问题的探讨与马克思的普遍主义人性观",
+    "四、德国哲学的历史哲学维度与马克思主义的历史理论"
+   ],
+   "summary": "",
+   "chars": 16188,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/40.德国古典哲学的主题及其与马克思主义的多重关系.md",
+   "original_path": "作品markdown格式/知网收录文章/40.德国古典哲学的主题及其与马克思主义的多重关系.md",
+   "library_code": "02_008",
+   "publication": "德国古典哲学的主题及其与马克思主义的多重关系"
+  },
+  {
+   "code": "a39",
+   "title": "社会契约的公式与主权的限度——论卢梭的主权理论",
+   "category": "article",
+   "weight": 1,
+   "year": 2012,
+   "time_label": "2012 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "提要",
+    "一、强力本身不具有正当性",
+    "二、社会契约的“公式”与人的二阶身份",
+    "三、多数人表决原则的限度"
+   ],
+   "summary": "",
+   "chars": 16200,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/39.社会契约的公式与主权的限度——论卢梭的主权理论.md",
+   "original_path": "作品markdown格式/知网收录文章/39.社会契约的公式与主权的限度——论卢梭的主权理论.md",
+   "library_code": null,
+   "publication": "社会契约的公式与主权的限度——论卢梭的主权理论"
+  },
+  {
+   "code": "a38",
+   "title": "质料何以是先验的——论马克斯·舍勒的“质料的价值伦理学”基础",
+   "category": "article",
+   "weight": 1,
+   "year": 2012,
+   "time_label": "2012 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "存在与第一哲学"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 18031,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/38.质料何以是先验的——论马克斯·舍勒的“质料的价值伦理学”基础.md",
+   "original_path": "作品markdown格式/知网收录文章/38.质料何以是先验的——论马克斯·舍勒的“质料的价值伦理学”基础.md",
+   "library_code": "02_007",
+   "publication": "质料何以是先验的？——论马克斯·舍勒的“质料的价值伦理学”基础"
+  },
+  {
+   "code": "a37",
+   "title": "国家为什么不是缔约方——论霍布斯的国家学说",
+   "category": "article",
+   "weight": 1,
+   "year": 2012,
+   "time_label": "2012 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 14152,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/37.国家为什么不是缔约方——论霍布斯的国家学说.md",
+   "original_path": "作品markdown格式/知网收录文章/37.国家为什么不是缔约方——论霍布斯的国家学说.md",
+   "library_code": null,
+   "publication": "国家为什么不是缔约方？——论霍布斯的国家学说"
+  },
+  {
+   "code": "a36",
+   "title": "哲学是什么",
+   "category": "article",
+   "weight": 1,
+   "year": 2012,
+   "time_label": "2012 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "哲学方法与思想史"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "从哲学的问题和方法入手，可作为初次接触黄裕生著作的阅读入口。",
+   "chars": 10999,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/36.哲学是什么.md",
+   "original_path": "作品markdown格式/知网收录文章/36.哲学是什么.md",
+   "library_code": null,
+   "publication": "哲学是什么？"
+  },
+  {
+   "code": "a35",
+   "title": "何处是我邦——从京剧《文姬归汉》谈起",
+   "category": "article",
+   "weight": 1,
+   "year": 2011,
+   "time_label": "2011 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "生命、时间与意义"
+   ],
+   "level": "入门",
+   "headings": [
+    "文姬为何选择归汉",
+    "“我邦”在文化之中",
+    "发扬华夏文化原本的天下主义情怀"
+   ],
+   "summary": "",
+   "chars": 3765,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/35.何处是我邦——从京剧《文姬归汉》谈起.md",
+   "original_path": "作品markdown格式/知网收录文章/35.何处是我邦——从京剧《文姬归汉》谈起.md",
+   "library_code": null,
+   "publication": "何处是我邦——从京剧〈文姬归汉〉谈起"
+  },
+  {
+   "code": "a34",
+   "title": "从实践哲学的自由到存在论的自由——从权利到自由",
+   "category": "article",
+   "weight": 1,
+   "year": 2011,
+   "time_label": "2011 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "权利、国家与社会",
+    "存在与第一哲学"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "提要"
+   ],
+   "summary": "追问如何由权利与实践自由进入存在论层面的自由问题。可与《时间与永恒》附录三互读。",
+   "chars": 10953,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/34.从实践哲学的自由到存在论的自由——从权利到自由.md",
+   "original_path": "作品markdown格式/知网收录文章/34.从实践哲学的自由到存在论的自由——从权利到自由.md",
+   "library_code": null,
+   "publication": "从实践哲学的自由到存在论的自由——从权利到自由"
+  },
+  {
+   "code": "a33",
+   "title": "人权的普遍性根据与实现人权的文化前提",
+   "category": "article",
+   "weight": 1,
+   "year": 2011,
+   "time_label": "2011 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会",
+    "文化、教育与文明"
+   ],
+   "level": "进阶",
+   "headings": [
+    "一、人权的绝对性与普遍性的根据",
+    "二、实现与维护人权的文化前提",
+    "三、人权与民族主义的国家理论"
+   ],
+   "summary": "",
+   "chars": 9448,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/33.人权的普遍性根据与实现人权的文化前提.md",
+   "original_path": "作品markdown格式/知网收录文章/33.人权的普遍性根据与实现人权的文化前提.md",
+   "library_code": null,
+   "publication": "人权的普遍性根据与实现人权的文化前提"
+  },
+  {
+   "code": "a32",
+   "title": "“纯粹理性批判”与存在论问题——从《纯粹理性批判》如何成为“基础形而上学”谈起",
+   "category": "article",
+   "weight": 1,
+   "year": 2010,
+   "time_label": "2010 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、作为“基础形而上学”的“纯粹理性批判”",
+    "二、先验综合知识如何可能，如何是一个存在论问题"
+   ],
+   "summary": "",
+   "chars": 12799,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/32.“纯粹理性批判”与存在论问题——从《纯粹理性批判》如何成为“基础形而上学”谈起.md",
+   "original_path": "作品markdown格式/知网收录文章/32.“纯粹理性批判”与存在论问题——从《纯粹理性批判》如何成为“基础形而上学”谈起.md",
+   "library_code": null,
+   "publication": "“纯粹理性批判”与存在论问题——从〈纯粹理性批判〉如何成为“基础形而上学”谈起"
+  },
+  {
+   "code": "a31",
+   "title": "论《纯粹理性批判》如何成为“基础形而上学”",
+   "category": "article",
+   "weight": 1,
+   "year": 2010,
+   "time_label": "2010 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 4312,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/31.论《纯粹理性批判》如何成为“基础形而上学”.md",
+   "original_path": "作品markdown格式/知网收录文章/31.论《纯粹理性批判》如何成为“基础形而上学”.md",
+   "library_code": "02_006",
+   "publication": "论〈纯粹理性批判〉如何成为“基础形而上学”"
+  },
+  {
+   "code": "a30",
+   "title": "康德论证自由的“知识论进路”——兼论康德文本中关于范畴的起源问题",
+   "category": "article",
+   "weight": 1,
+   "year": 2009,
+   "time_label": "2009 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "内容提要"
+   ],
+   "summary": "",
+   "chars": 10619,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/30.康德论证自由的“知识论进路”——兼论康德文本中关于范畴的起源问题.md",
+   "original_path": "作品markdown格式/知网收录文章/30.康德论证自由的“知识论进路”——兼论康德文本中关于范畴的起源问题.md",
+   "library_code": null,
+   "publication": "康德论证自由的“知识论进路”——兼论康德文本中关于范畴的起源问题"
+  },
+  {
+   "code": "a29",
+   "title": "从概念思维到本源思维",
+   "category": "article",
+   "weight": 1,
+   "year": 2009,
+   "time_label": "2009 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 9553,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/29.从概念思维到本源思维.md",
+   "original_path": "作品markdown格式/知网收录文章/29.从概念思维到本源思维.md",
+   "library_code": null,
+   "publication": "从概念思维到本源思维"
+  },
+  {
+   "code": "a28",
+   "title": "拒绝基督再临的理由——论自由与幸福的虚假对立",
+   "category": "article",
+   "weight": 1,
+   "year": 2009,
+   "time_label": "2009 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "生命、时间与意义",
+    "自由与伦理",
+    "宗教与信仰"
+   ],
+   "level": "进阶",
+   "headings": [
+    "提要"
+   ],
+   "summary": "",
+   "chars": 13580,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/28.拒绝基督再临的理由——论自由与幸福的虚假对立.md",
+   "original_path": "作品markdown格式/知网收录文章/28.拒绝基督再临的理由——论自由与幸福的虚假对立.md",
+   "library_code": null,
+   "publication": "拒绝基督再临的理由——论自由与幸福的虚假对立"
+  },
+  {
+   "code": "a27",
+   "title": "人权与社会正义——从《另一个“奇迹”：南非经济发展中的低人权成本优势》谈起",
+   "category": "article",
+   "weight": 1,
+   "year": 2009,
+   "time_label": "2009 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 7863,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/27.人权与社会正义——从《另一个“奇迹”：南非经济发展中的低人权成本优势》谈起.md",
+   "original_path": "作品markdown格式/知网收录文章/27.人权与社会正义——从《另一个“奇迹”：南非经济发展中的低人权成本优势》谈起.md",
+   "library_code": "02_005",
+   "publication": "人权与社会正义——从〈另一个“奇迹”：南非经济发展中的低人权成本优势〉谈起"
+  },
+  {
+   "code": "a26",
+   "title": "爱与“第三位格”",
+   "category": "article",
+   "weight": 1,
+   "year": 2009,
+   "time_label": "2009 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "宗教与信仰"
+   ],
+   "level": "进阶",
+   "headings": [
+    "提要"
+   ],
+   "summary": "",
+   "chars": 12353,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/26.爱与“第三位格”.md",
+   "original_path": "作品markdown格式/知网收录文章/26.爱与“第三位格”.md",
+   "library_code": null,
+   "publication": "爱与“第三位格”"
+  },
+  {
+   "code": "a25",
+   "title": "主持人手记——爱的追问",
+   "category": "article",
+   "weight": 1,
+   "year": 2009,
+   "time_label": "2009 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "宗教与信仰"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 389,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/25.主持人手记——爱的追问.md",
+   "original_path": "作品markdown格式/知网收录文章/25.主持人手记——爱的追问.md",
+   "library_code": "03_002",
+   "publication": ""
+  },
+  {
+   "code": "a24",
+   "title": "“三位一体”与人类的心灵(智)结构——奥古斯丁关于“三位一体学说”的内证道路",
+   "category": "article",
+   "weight": 1,
+   "year": 2008,
+   "time_label": "2008 年发表",
+   "kind": "论文",
+   "topics": [
+    "宗教与信仰"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 12672,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/24.“三位一体”与人类的心灵(智)结构——奥古斯丁关于“三位一体学说”的内证道路.md",
+   "original_path": "作品markdown格式/知网收录文章/24.“三位一体”与人类的心灵(智)结构——奥古斯丁关于“三位一体学说”的内证道路.md",
+   "library_code": "02_004",
+   "publication": "“三位一体”与人类的心灵（智）结构——奥古斯丁关于“三位一体学说”的内证道路"
+  },
+  {
+   "code": "a23",
+   "title": "两种正义观与两种立法精神——从西塞罗谈起",
+   "category": "article",
+   "weight": 1,
+   "year": 2008,
+   "time_label": "2008 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 11231,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/23.两种正义观与两种立法精神——从西塞罗谈起.md",
+   "original_path": "作品markdown格式/知网收录文章/23.两种正义观与两种立法精神——从西塞罗谈起.md",
+   "library_code": null,
+   "publication": "两种正义观与两种立法精神——从西塞罗谈起"
+  },
+  {
+   "code": "a22",
+   "title": "论爱与自由——兼论基督教的普遍之爱",
+   "category": "article",
+   "weight": 1,
+   "year": 2007,
+   "time_label": "2007 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "宗教与信仰"
+   ],
+   "level": "进阶",
+   "headings": [
+    "提要"
+   ],
+   "summary": "",
+   "chars": 14529,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/22.论爱与自由——兼论基督教的普遍之爱.md",
+   "original_path": "作品markdown格式/知网收录文章/22.论爱与自由——兼论基督教的普遍之爱.md",
+   "library_code": null,
+   "publication": "论爱与自由——兼论基督教的普遍之爱"
+  },
+  {
+   "code": "a21",
+   "title": "我们是否需要一种权利形而上学 ——论权利的基础与界限",
+   "category": "article",
+   "weight": 1,
+   "year": 2006,
+   "time_label": "2006 年发表",
+   "kind": "论文",
+   "topics": [
+    "权利、国家与社会",
+    "存在与第一哲学"
+   ],
+   "level": "进阶",
+   "headings": [
+    "完稿信息"
+   ],
+   "summary": "",
+   "chars": 7645,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/21.我们是否需要一种权利形而上学 ——论权利的基础与界限.md",
+   "original_path": "作品markdown格式/知网收录文章/21.我们是否需要一种权利形而上学 ——论权利的基础与界限.md",
+   "library_code": null,
+   "publication": "我们是否需要一种权利形而上学——论权利的基础与界限"
+  },
+  {
+   "code": "a20",
+   "title": "论《存在者与本质》中的形而上学概念",
+   "category": "article",
+   "weight": 1,
+   "year": 2006,
+   "time_label": "2006 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、本质与存在者、存在",
+    "二、本质与复合本体",
+    "三、本质与单一本体"
+   ],
+   "summary": "",
+   "chars": 11923,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/20.论《存在者与本质》中的形而上学概念.md",
+   "original_path": "作品markdown格式/知网收录文章/20.论《存在者与本质》中的形而上学概念.md",
+   "library_code": "02_003",
+   "publication": "论〈存在者与本质〉中的形而上学概念"
+  },
+  {
+   "code": "a19",
+   "title": "基督教与哲学相遇之后——论基督教信仰对哲学的贡献",
+   "category": "article",
+   "weight": 1,
+   "year": 2006,
+   "time_label": "2006 年发表",
+   "kind": "论文",
+   "topics": [
+    "宗教与信仰"
+   ],
+   "level": "进阶",
+   "headings": [
+    "一、一神教与绝对性原则",
+    "二、原罪信念与个人自由的原则",
+    "三、复活信念与历史原则：绝对的未来和历史的终结"
+   ],
+   "summary": "",
+   "chars": 15789,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/19.基督教与哲学相遇之后——论基督教信仰对哲学的贡献.md",
+   "original_path": "作品markdown格式/知网收录文章/19.基督教与哲学相遇之后——论基督教信仰对哲学的贡献.md",
+   "library_code": null,
+   "publication": "基督教与哲学相遇之后——论基督教信仰对哲学的贡献"
+  },
+  {
+   "code": "a18",
+   "title": "论哲学与宗教的界限",
+   "category": "article",
+   "weight": 1,
+   "year": 2006,
+   "time_label": "2006 年发表",
+   "kind": "论文",
+   "topics": [
+    "宗教与信仰",
+    "哲学方法与思想史"
+   ],
+   "level": "进阶",
+   "headings": [
+    "作者信息",
+    "英文摘要"
+   ],
+   "summary": "",
+   "chars": 13981,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/18.论哲学与宗教的界限.md",
+   "original_path": "作品markdown格式/知网收录文章/18.论哲学与宗教的界限.md",
+   "library_code": null,
+   "publication": "论哲学与宗教的界限"
+  },
+  {
+   "code": "a17",
+   "title": "基督教信仰的内在原则",
+   "category": "article",
+   "weight": 1,
+   "year": 2006,
+   "time_label": "2006 年发表",
+   "kind": "论文",
+   "topics": [
+    "宗教与信仰"
+   ],
+   "level": "进阶",
+   "headings": [
+    "提要",
+    "一、一神教与绝对性原则",
+    "二、原罪信念与个人自由的原则",
+    "三、复活信念与历史原则：绝对的未来和历史的终结"
+   ],
+   "summary": "",
+   "chars": 15591,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/17.基督教信仰的内在原则.md",
+   "original_path": "作品markdown格式/知网收录文章/17.基督教信仰的内在原则.md",
+   "library_code": null,
+   "publication": "基督教信仰的内在原则"
+  },
+  {
+   "code": "a16",
+   "title": "康德论自由与权利",
+   "category": "article",
+   "weight": 1,
+   "year": 2005,
+   "time_label": "2005 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "权利、国家与社会",
+    "哲学方法与思想史"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 10100,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/16.康德论自由与权利.md",
+   "original_path": "作品markdown格式/知网收录文章/16.康德论自由与权利.md",
+   "library_code": null,
+   "publication": "康德论自由与权利"
+  },
+  {
+   "code": "a15",
+   "title": "论奥古斯丁对时间观的变革——拯救现象与捍卫上帝",
+   "category": "article",
+   "weight": 1,
+   "year": 2005,
+   "time_label": "2005 年发表",
+   "kind": "论文",
+   "topics": [
+    "生命、时间与意义",
+    "宗教与信仰"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "提要"
+   ],
+   "summary": "",
+   "chars": 10300,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/15.论奥古斯丁对时间观的变革——拯救现象与捍卫上帝.md",
+   "original_path": "作品markdown格式/知网收录文章/15.论奥古斯丁对时间观的变革——拯救现象与捍卫上帝.md",
+   "library_code": null,
+   "publication": "论奥古斯丁对时间观的变革——拯救现象与捍卫上帝"
+  },
+  {
+   "code": "a14",
+   "title": "康德哲学与传统人文科学的“出路”",
+   "category": "article",
+   "weight": 1,
+   "year": 2005,
+   "time_label": "2005 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "文化、教育与文明",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 5488,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/14.康德哲学与传统人文科学的“出路”.md",
+   "original_path": "作品markdown格式/知网收录文章/14.康德哲学与传统人文科学的“出路”.md",
+   "library_code": "02_002",
+   "publication": "康德哲学与传统人文科学的“出路”"
+  },
+  {
+   "code": "a13",
+   "title": "康德对感性论的变革——一种存在论阐释的尝试",
+   "category": "article",
+   "weight": 1,
+   "year": 2004,
+   "time_label": "2004 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 5928,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/13.康德对感性论的变革——一种存在论阐释的尝试.md",
+   "original_path": "作品markdown格式/知网收录文章/13.康德对感性论的变革——一种存在论阐释的尝试.md",
+   "library_code": null,
+   "publication": "康德对感性论的变革——一种存在论阐释的尝试"
+  },
+  {
+   "code": "a12",
+   "title": "什么是哲学与为什么要研究哲学史——兼谈中国哲学的合法性",
+   "category": "article",
+   "weight": 1,
+   "year": 2004,
+   "time_label": "2004 年发表",
+   "kind": "论文",
+   "topics": [
+    "文化、教育与文明",
+    "哲学方法与思想史"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 6097,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/12.什么是哲学与为什么要研究哲学史——兼谈中国哲学的合法性.md",
+   "original_path": "作品markdown格式/知网收录文章/12.什么是哲学与为什么要研究哲学史——兼谈中国哲学的合法性.md",
+   "library_code": null,
+   "publication": "什么是哲学与为什么要研究哲学史？——兼谈中国哲学的合法性"
+  },
+  {
+   "code": "a11",
+   "title": "普遍伦理学的出发点：自由个体还是关系角色",
+   "category": "article",
+   "weight": 1,
+   "year": 2003,
+   "time_label": "2003 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 34091,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/11.普遍伦理学的出发点：自由个体还是关系角色.md",
+   "original_path": "作品markdown格式/知网收录文章/11.普遍伦理学的出发点：自由个体还是关系角色.md",
+   "library_code": "02_001",
+   "publication": "普遍伦理学的出发点：自由个体还是关系角色？"
+  },
+  {
+   "code": "a10",
+   "title": "原罪与自由意志──论奥古斯丁的罪-责伦理学",
+   "category": "article",
+   "weight": 1,
+   "year": 2003,
+   "time_label": "2003 年发表",
+   "kind": "论文",
+   "topics": [
+    "自由与伦理",
+    "宗教与信仰"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "提要"
+   ],
+   "summary": "",
+   "chars": 14213,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/10.原罪与自由意志──论奥古斯丁的罪-责伦理学.md",
+   "original_path": "作品markdown格式/知网收录文章/10.原罪与自由意志──论奥古斯丁的罪-责伦理学.md",
+   "library_code": null,
+   "publication": ""
+  },
+  {
+   "code": "a09",
+   "title": "科学的限度与人文—信仰的空间",
+   "category": "article",
+   "weight": 1,
+   "year": 2002,
+   "time_label": "2002 年发表",
+   "kind": "论文",
+   "topics": [
+    "宗教与信仰",
+    "哲学方法与思想史"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 13238,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/9.科学的限度与人文—信仰的空间.md",
+   "original_path": "作品markdown格式/知网收录文章/9.科学的限度与人文—信仰的空间.md",
+   "library_code": null,
+   "publication": "科学的限度与人文—信仰的空间"
+  },
+  {
+   "code": "a08",
+   "title": "我们在生-死之中——兼论列·托尔斯泰的《伊凡·伊里奇之死》",
+   "category": "article",
+   "weight": 1,
+   "year": 2002,
+   "time_label": "2002 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "生命、时间与意义"
+   ],
+   "level": "入门",
+   "headings": [
+    "死亡与“真相”",
+    "“常人”对死亡的掩盖",
+    "应当的生活方式：从死亡理解生活"
+   ],
+   "summary": "",
+   "chars": 15975,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/8.我们在生-死之中——兼论列·托尔斯泰的《伊凡·伊里奇之死》.md",
+   "original_path": "作品markdown格式/知网收录文章/8.我们在生-死之中——兼论列·托尔斯泰的《伊凡·伊里奇之死》.md",
+   "library_code": null,
+   "publication": "我们在生—死之中——兼论列·托尔斯泰的〈伊凡·伊里奇之死〉"
+  },
+  {
+   "code": "a07",
+   "title": "犹太哲学：一种命定的宗教哲学——《现代犹太哲学》",
+   "category": "article",
+   "weight": 1,
+   "year": 2001,
+   "time_label": "2001 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "宗教与信仰"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 2852,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/7.犹太哲学：一种命定的宗教哲学——《现代犹太哲学》.md",
+   "original_path": "作品markdown格式/知网收录文章/7.犹太哲学：一种命定的宗教哲学——《现代犹太哲学》.md",
+   "library_code": null,
+   "publication": "犹太哲学：一种命定的宗教哲学——评〈现代犹太哲学〉"
+  },
+  {
+   "code": "a06",
+   "title": "这是道路而不是作品",
+   "category": "article",
+   "weight": 1,
+   "year": 2000,
+   "time_label": "2000 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "哲学方法与思想史"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 3618,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/6.这是道路而不是作品.md",
+   "original_path": "作品markdown格式/知网收录文章/6.这是道路而不是作品.md",
+   "library_code": null,
+   "publication": "这是道路，而不是作品"
+  },
+  {
+   "code": "a05",
+   "title": "学术与语言",
+   "category": "article",
+   "weight": 1,
+   "year": 2000,
+   "time_label": "2000 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "文化、教育与文明",
+    "哲学方法与思想史"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 3889,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/5.学术与语言.md",
+   "original_path": "作品markdown格式/知网收录文章/5.学术与语言.md",
+   "library_code": null,
+   "publication": "学术与语言"
+  },
+  {
+   "code": "a04",
+   "title": "如何理解上帝：从证明到相遇？——从托马斯到别尔嘉耶夫",
+   "category": "article",
+   "weight": 1,
+   "year": 1999,
+   "time_label": "1999 年发表",
+   "kind": "论文",
+   "topics": [
+    "宗教与信仰"
+   ],
+   "level": "进阶",
+   "headings": [],
+   "summary": "",
+   "chars": 12531,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/4.如何理解上帝：从证明到相遇？——从托马斯到别尔嘉耶夫.md",
+   "original_path": "作品markdown格式/知网收录文章/4.如何理解上帝：从证明到相遇？——从托马斯到别尔嘉耶夫.md",
+   "library_code": null,
+   "publication": "如何理解上帝：从证明到相遇？——从托马斯到别尔嘉耶夫"
+  },
+  {
+   "code": "a03",
+   "title": "反思和怀疑：科学的真正品质",
+   "category": "article",
+   "weight": 1,
+   "year": 1999,
+   "time_label": "1999 年发表",
+   "kind": "文章及访谈",
+   "topics": [
+    "哲学方法与思想史"
+   ],
+   "level": "入门",
+   "headings": [],
+   "summary": "",
+   "chars": 450,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/3.反思和怀疑：科学的真正品质.md",
+   "original_path": "作品markdown格式/知网收录文章/3.反思和怀疑：科学的真正品质.md",
+   "library_code": "03_001",
+   "publication": "反思和怀疑：科学的真正品质"
+  },
+  {
+   "code": "a02",
+   "title": "真理的本质与本质的真理——论海德格尔的真理观",
+   "category": "article",
+   "weight": 1,
+   "year": 1999,
+   "time_label": "1999 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学",
+    "哲学方法与思想史"
+   ],
+   "level": "专题精读",
+   "headings": [
+    "一、传统真理观的核心：真理的本质就是符合",
+    "二、自由与真理",
+    "三、本质的真理"
+   ],
+   "summary": "",
+   "chars": 14662,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/2.真理的本质与本质的真理——论海德格尔的真理观.md",
+   "original_path": "作品markdown格式/知网收录文章/2.真理的本质与本质的真理——论海德格尔的真理观.md",
+   "library_code": null,
+   "publication": "真理的本质与本质的真理——论海德格尔的真理观"
+  },
+  {
+   "code": "a01",
+   "title": "论“是”",
+   "category": "article",
+   "weight": 1,
+   "year": 1997,
+   "time_label": "1997 年发表",
+   "kind": "论文",
+   "topics": [
+    "存在与第一哲学"
+   ],
+   "level": "专题精读",
+   "headings": [],
+   "summary": "",
+   "chars": 13011,
+   "pack": "corpus-main.zip",
+   "member": "作品markdown格式/知网收录文章/1.论“是”.md",
+   "original_path": "作品markdown格式/知网收录文章/1.论“是”.md",
+   "library_code": null,
+   "publication": "论“是”"
+  }
+ ]
+}
